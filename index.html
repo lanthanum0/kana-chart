@@ -44,13 +44,18 @@
   .dot.k { background: #2273a3; }
 
   .toolbar { text-align: center; margin-bottom: 20px; }
-  .btn {
-    font: inherit; font-size: 13px; color: #fff; background: var(--accent);
-    border: none; border-radius: 999px; padding: 8px 18px; cursor: pointer;
-    box-shadow: 0 4px 12px rgba(181,67,63,.28); transition: transform .15s, box-shadow .15s;
+  .seg {
+    display: inline-flex; background: #fff; border: 1px solid var(--line);
+    border-radius: 999px; padding: 3px; gap: 2px;
+    box-shadow: 0 1px 2px rgba(0,0,0,.05);
   }
-  .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(181,67,63,.34); }
-  .btn:active { transform: translateY(0); }
+  .seg-btn {
+    font: inherit; font-size: 13px; color: #6b6b76; background: transparent;
+    border: none; border-radius: 999px; padding: 7px 16px; cursor: pointer;
+    transition: background .15s, color .15s;
+  }
+  .seg-btn:hover { background: rgba(0,0,0,.05); }
+  .seg-btn:active { background: rgba(0,0,0,.09); }
 
   .grid {
     display: grid;
@@ -162,7 +167,13 @@
     </div>
   </header>
 
-  <div class="toolbar"><button class="btn" id="reset">全部重置</button></div>
+  <div class="toolbar">
+    <div class="seg">
+      <button class="seg-btn" id="setR">罗马音</button>
+      <button class="seg-btn" id="setH">平假名</button>
+      <button class="seg-btn" id="setK">片假名</button>
+    </div>
+  </div>
 
   <div id="chart"></div>
 
@@ -329,13 +340,11 @@ function setFace(card, which, mode, ch) {
   face.querySelector(".tag").textContent = MODE_META[mode].tag;
 }
 
-function cycle(card) {
-  closePopup();
+function flipTo(card, ns) {
   if (card.dataset.busy === "1") return;
+  if (cardState.get(card) === ns) return;
   card.dataset.busy = "1";
   const inner = card.querySelector(".card-inner");
-  const s = cardState.get(card);
-  const ns = (s + 1) % 3;
   const mode = STATE_ORDER[ns];
   const ch = KANA[card.dataset.key][mode];
 
@@ -356,6 +365,11 @@ function cycle(card) {
     card.dataset.busy = "0";
   };
   inner.addEventListener("transitionend", onEnd);
+}
+
+function cycle(card) {
+  closePopup();
+  flipTo(card, (cardState.get(card) + 1) % 3);
 }
 
 function wordsHtml(list) {
@@ -392,23 +406,16 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePopup
 window.addEventListener("scroll", closePopup, true);
 window.addEventListener("resize", closePopup);
 
-document.getElementById("reset").addEventListener("click", () => {
-  document.querySelectorAll(".kana").forEach((card) => {
-    const key = card.dataset.key;
-    const inner = card.querySelector(".card-inner");
-    setFace(card, ".face-front", "r", KANA[key].r);
-    setFace(card, ".face-back", "h", KANA[key].h);
-    inner.style.transition = "none";
-    card.classList.remove("is-flipped");
-    void inner.offsetWidth;
-    inner.style.transition = "";
-    card.style.setProperty("--accent", MODE_META.r.accent);
-    card.style.setProperty("--badge", MODE_META.r.badge);
-    cardState.set(card, 0);
-    card.dataset.busy = "0";
-  });
+function setAll(ns) {
   closePopup();
-});
+  [...document.querySelectorAll(".kana")].forEach((card, i) => {
+    setTimeout(() => flipTo(card, ns), i * 14);
+  });
+}
+
+document.getElementById("setR").addEventListener("click", () => setAll(0));
+document.getElementById("setH").addEventListener("click", () => setAll(1));
+document.getElementById("setK").addEventListener("click", () => setAll(2));
 
 // --- render ---
 const grid = document.createElement("div");
