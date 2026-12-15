@@ -351,6 +351,12 @@
     <div class="dlg-title" id="dlgTitle"></div>
     <div class="dlg-meta" id="dlgMeta"></div>
   </header>
+  <div class="toolbar">
+    <div class="seg">
+      <button class="seg-btn" id="rubyAllBtn">全部注音</button>
+      <button class="seg-btn" id="clearAllBtn">全部清除</button>
+    </div>
+  </div>
   <div id="lessonBody"><div class="dlg-empty">加载教材数据中…</div></div>
 </div>
 </div>
@@ -802,6 +808,25 @@ function applyBubbleMode(bubble, mode) {
   else if (mode === "grammar") { st.grammar = !st.grammar; if (st.grammar) st.zh = false; }
   renderBubble(bubble);
 }
+
+function rubyAll() {
+  document.querySelectorAll("#lessonBody .bubble").forEach((b) => {
+    b._st.ruby = true;
+    b._st.zh = false;
+    renderBubble(b);
+  });
+}
+
+function clearAll() {
+  document.querySelectorAll("#lessonBody .bubble").forEach((b) => {
+    b._st.zh = b._st.ruby = b._st.grammar = false;
+    renderBubble(b);
+  });
+  document.querySelectorAll("#lessonBody .dlg-sec").forEach((sec) => closeGrammarPanel(sec));
+}
+
+document.getElementById("rubyAllBtn").addEventListener("click", rubyAll);
+document.getElementById("clearAllBtn").addEventListener("click", clearAll);
 
 function findMatches(jp) {
   const lesson = lessonMap[currentLessonId];
