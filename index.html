@@ -606,9 +606,8 @@ function showView(name) {
   navItems.forEach((n) => n.classList.toggle("active", n.dataset.view === name));
   document.getElementById("navCatalog").classList.toggle("show", name === "dialogue");
   closeSidebar();
-  if (name === "dialogue" && !currentLessonId) loadFirstLesson();
 }
-navItems.forEach((n) => n.addEventListener("click", () => showView(n.dataset.view)));
+navItems.forEach((n) => n.addEventListener("click", () => navigate(n.dataset.view)));
 
 // --- render ---
 const grid = document.createElement("div");
@@ -671,9 +670,7 @@ async function loadTextbookData() {
     lessonMap[l.id] = await r.json();
   }));
   renderCatalog();
-  if (document.getElementById("view-dialogue").classList.contains("active") && !currentLessonId) {
-    loadFirstLesson();
-  }
+  applyRoute();
 }
 
 function renderCatalog() {
@@ -695,20 +692,12 @@ function renderCatalog() {
       leaf.className = "cat-leaf";
       leaf.textContent = ls.title;
       leaf.dataset.lesson = ls.id;
-      leaf.addEventListener("click", () => loadLesson(ls.id));
+      leaf.addEventListener("click", () => navigate("dialogue", ls.id));
       tbBody.appendChild(leaf);
     });
     tbGroup.appendChild(tbBody);
     catEl.appendChild(tbGroup);
   });
-}
-
-function loadFirstLesson() {
-  const tb = catalogData && catalogData.textbooks[0];
-  if (!tb || !tb.lessons[0]) return;
-  const data = lessonMap[tb.lessons[0].id];
-  if (!data || !data.dialogues[0]) return;
-  loadLesson(tb.lessons[0].id);
 }
 
 function loadLesson(lessonId) {
@@ -972,7 +961,45 @@ function attachBubbleGestures(bubble) {
   bubble.addEventListener("pointerleave", cancel);
 }
 
+// --- 路由（hash 路由：/#/视图 与 /#/dialogue/课时） ---
+function parseRoute() {
+  const parts = location.hash.replace(/^#/, "").split("/").filter(Boolean);
+  if (parts[0] === "dialogue") return { view: "dialogue", lessonId: parts[1] || null };
+  return { view: "kana", lessonId: null };
+}
+
+function firstLessonId() {
+  const tb = catalogData && catalogData.textbooks[0];
+  if (!tb || !tb.lessons[0]) return null;
+  return tb.lessons[0].id;
+}
+
+function navigate(view, lessonId) {
+  const h = "#/" + view + (lessonId ? "/" + lessonId : "");
+  if (location.hash === h) { applyRoute(); return; }
+  location.hash = h;
+}
+
+function applyRoute() {
+  const r = parseRoute();
+  if (r.view === "dialogue") {
+    let id = r.lessonId;
+    if (!id || !lessonMap[id]) id = firstLessonId();
+    if (id && lessonMap[id]) {
+      if (currentLessonId !== id) loadLesson(id);
+      else showView("dialogue");
+    } else {
+      showView("dialogue");
+    }
+  } else {
+    showView("kana");
+  }
+}
+
+window.addEventListener("hashchange", applyRoute);
+
 loadTextbookData().catch(() => { document.getElementById("catalog").textContent = "目录加载失败"; });
+applyRoute();
 </script>
 </body>
 </html>
