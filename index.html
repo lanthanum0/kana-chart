@@ -128,6 +128,7 @@
     box-shadow: 0 0 0 1px #f4c94f inset;
   }
   .gram-hl:active { background: #ffd34d; }
+  .gram-hl.selected { background: #e89b1a; box-shadow: 0 0 0 1px #b57d0f inset; color: #241a00; font-weight: 600; }
   .grammar-panel { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
   .grammar-panel[hidden] { display: none; }
   .gram-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
@@ -649,7 +650,7 @@ const grammarMap = {};
 const lessonMap = {};
 let catalogData = null;
 let currentLessonId = null;
-let dlgMode = null; // null | "grammar" | "zh" | "ruby"
+let analysisTarget = null; // 长按/右键「解析」所作用的气泡
 
 function escapeHtml(s) {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -702,7 +703,6 @@ function renderCatalog() {
 
 function loadLesson(lessonId) {
   currentLessonId = lessonId;
-  dlgMode = null;
   closeAnalysisMenu();
   document.querySelectorAll(".cat-leaf").forEach((l) =>
     l.classList.toggle("active", l.dataset.lesson === lessonId));
@@ -756,24 +756,50 @@ function renderLine(line, sec) {
   row.className = "row " + (line.speaker === "乙" ? "right" : "left");
   const bubble = document.createElement("div");
   bubble.className = "bubble";
-
-  if (dlgMode === "zh") {
-    bubble.textContent = line.zh;
-    bubble.classList.add("flip");
-  } else if (dlgMode === "ruby") {
-    bubble.innerHTML = renderRuby(line.jp, line.ruby || []);
-  } else if (dlgMode === "grammar") {
-    bubble.innerHTML = renderGrammar(line.jp);
-    bubble.querySelectorAll(".gram-hl").forEach((hl) => {
-      hl.addEventListener("click", () => toggleGrammarPanel(sec, hl.dataset.gid));
-    });
-  } else {
-    bubble.textContent = line.jp;
-  }
-
+  bubble._line = line;
+  bubble._sec = sec;
+  bubble._st = { zh: false, ruby: false, grammar: false };
+  renderBubble(bubble);
   attachBubbleGestures(bubble);
   row.appendChild(bubble);
   return row;
+}
+
+function renderBubble(bubble) {
+  const line = bubble._line;
+  const sec = bubble._sec;
+  const st = bubble._st;
+  const selEl = bubble.querySelector(".gram-hl.selected");
+  const selGid = selEl ? selEl.dataset.gid : null;
+
+  if (st.zh) {
+    bubble.textContent = line.zh;
+    bubble.classList.add("flip");
+    if (selGid) closeGrammarPanel(sec);
+    return;
+  }
+  bubble.classList.remove("flip");
+  bubble.innerHTML = renderLineText(line.jp, line.ruby || [], st.ruby, st.grammar);
+  if (st.grammar) {
+    bubble.querySelectorAll(".gram-hl").forEach((hl) => {
+      if (selGid && hl.dataset.gid === selGid) hl.classList.add("selected");
+      hl.addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleGrammarPanel(sec, hl);
+      });
+    });
+  } else if (selGid) {
+    closeGrammarPanel(sec);
+  }
+}
+
+function applyBubbleMode(bubble, mode) {
+  const st = bubble._st;
+  if (mode === "none") { st.zh = st.ruby = st.grammar = false; }
+  else if (mode === "zh") { st.zh = !st.zh; if (st.zh) { st.ruby = false; st.grammar = false; } }
+  else if (mode === "ruby") { st.ruby = !st.ruby; if (st.ruby) st.zh = false; }
+  else if (mode === "grammar") { st.grammar = !st.grammar; if (st.grammar) st.zh = false; }
+  renderBubble(bubble);
 }
 
 function findMatches(jp) {
@@ -803,39 +829,45 @@ function findMatches(jp) {
   return picked;
 }
 
-function renderGrammar(jp) {
-  const matches = findMatches(jp);
-  if (!matches.length) return escapeHtml(jp);
-  let html = "";
-  let pos = 0;
-  for (const m of matches) {
-    html += escapeHtml(jp.slice(pos, m.start));
-    html += `<span class="gram-hl" data-gid="${m.gid}">${escapeHtml(jp.slice(m.start, m.end))}</span>`;
-    pos = m.end;
+function renderLineText(jp, ruby, withRuby, withGrammar) {
+  const items = [];
+  if (withGrammar) {
+    findMatches(jp).forEach((m) => items.push({ s: m.start, e: m.end, kind: "g", gid: m.gid }));
   }
-  html += escapeHtml(jp.slice(pos));
-  return html;
+  if (withRuby) {
+    ruby.forEach((r) => {
+      const s = jp.indexOf(r.base);
+      if (s !== -1) items.push({ s, e: s + r.base.length, kind: "r", reading: r.reading });
+    });
+  }
+  items.sort((a, b) => a.s - b.s || (b.e - b.s) - (a.e - a.s));
+  let out = "";
+  let pos = 0;
+  for (const it of items) {
+    if (it.s < pos) continue;
+    if (it.s > pos) out += escapeHtml(jp.slice(pos, it.s));
+    const text = jp.slice(it.s, it.e);
+    if (it.kind === "g") {
+      out += `<span class="gram-hl" data-gid="${it.gid}">${escapeHtml(text)}</span>`;
+    } else {
+      out += `<ruby>${escapeHtml(text)}<rt>${escapeHtml(it.reading)}</rt></ruby>`;
+    }
+    pos = it.e;
+  }
+  out += escapeHtml(jp.slice(pos));
+  return out;
 }
 
-function renderRuby(jp, ruby) {
-  let s = escapeHtml(jp);
-  const tokens = [];
-  ruby.forEach((r, i) => {
-    const b = escapeHtml(r.base);
-    const idx = s.indexOf(b);
-    if (idx === -1) return;
-    const tk = "@@R" + i + "@@";
-    s = s.slice(0, idx) + tk + s.slice(idx + b.length);
-    tokens.push([tk, `<ruby>${b}<rt>${escapeHtml(r.reading)}</rt></ruby>`]);
-  });
-  tokens.forEach(([tk, h]) => { s = s.split(tk).join(h); });
-  return s;
-}
-
-function toggleGrammarPanel(sec, gid) {
+function toggleGrammarPanel(sec, hl) {
+  const gid = hl.dataset.gid;
   const panel = sec.querySelector(".grammar-panel");
-  if (!panel.hidden && panel.dataset.gid === gid) { closeGrammarPanel(sec); return; }
+  if (!panel.hidden && panel.dataset.gid === gid && hl.classList.contains("selected")) {
+    closeGrammarPanel(sec);
+    return;
+  }
   openGrammarPanel(sec, gid);
+  sec.querySelectorAll(".gram-hl.selected").forEach((x) => x.classList.remove("selected"));
+  hl.classList.add("selected");
 }
 
 function openGrammarPanel(sec, gid) {
@@ -863,6 +895,7 @@ function closeGrammarPanel(sec) {
   panel.innerHTML = "";
   panel.hidden = true;
   delete panel.dataset.gid;
+  sec.querySelectorAll(".gram-hl.selected").forEach((x) => x.classList.remove("selected"));
 }
 
 function renderGrammarCard(g) {
@@ -914,7 +947,8 @@ analysisMenu.innerHTML = `
 `;
 document.body.appendChild(analysisMenu);
 
-function openAnalysisMenu(x, y) {
+function openAnalysisMenu(x, y, target) {
+  analysisTarget = target;
   analysisMenu.hidden = false;
   const w = analysisMenu.offsetWidth, h = analysisMenu.offsetHeight, pad = 10;
   let left = x + 14, top = y + 14;
@@ -930,9 +964,9 @@ function closeAnalysisMenu() { analysisMenu.hidden = true; }
 analysisMenu.addEventListener("click", (e) => {
   const btn = e.target.closest("button");
   if (!btn) return;
-  dlgMode = (btn.dataset.mode === "none") ? null : btn.dataset.mode;
+  const target = analysisTarget;
   closeAnalysisMenu();
-  renderLesson();
+  if (target) applyBubbleMode(target, btn.dataset.mode);
 });
 
 document.addEventListener("click", (e) => { if (!analysisMenu.contains(e.target)) closeAnalysisMenu(); });
@@ -942,14 +976,14 @@ function attachBubbleGestures(bubble) {
   bubble.addEventListener("contextmenu", (e) => {
     e.preventDefault(); e.stopPropagation();
     if (timer) { clearTimeout(timer); timer = null; }
-    if (!suppress) openAnalysisMenu(e.clientX, e.clientY);
+    if (!suppress) openAnalysisMenu(e.clientX, e.clientY, bubble);
     suppress = true;
   });
   bubble.addEventListener("pointerdown", (e) => {
     suppress = false;
     if (e.pointerType !== "touch") return;
     px = e.clientX; py = e.clientY;
-    timer = setTimeout(() => { timer = null; suppress = true; openAnalysisMenu(px, py); }, 500);
+    timer = setTimeout(() => { timer = null; suppress = true; openAnalysisMenu(px, py, bubble); }, 500);
   });
   bubble.addEventListener("pointermove", (e) => {
     if (!timer) return;
