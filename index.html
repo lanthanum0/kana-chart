@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>五十音図 · 翻转卡</title>
+<style>
+  :root {
+    --bg: #f6f2ec;
+    --card-bg: #ffffff;
+    --ink: #2b2b33;
+    --muted: #8a8a94;
+    --line: #e8e2d8;
+    --accent: #b5433f;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans",
+                 "Yu Gothic", "Noto Sans JP", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    min-height: 100vh;
+    padding: 34px 20px 72px;
+  }
+
+  .wrap { max-width: 760px; margin: 0 auto; }
+
+  header { text-align: center; margin-bottom: 26px; }
+  h1 { font-size: 30px; letter-spacing: 4px; margin: 0 0 6px; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0; }
+
+  .legend {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+    align-items: center; margin: 18px auto 6px; font-size: 12.5px; color: #5c5c66;
+  }
+  .legend .chip {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px;
+  }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  .dot.r { background: #5b6472; }
+  .dot.h { background: #c2403a; }
+  .dot.k { background: #2273a3; }
+
+  .toolbar { text-align: center; margin-bottom: 20px; }
+  .btn {
+    font: inherit; font-size: 13px; color: #fff; background: var(--accent);
+    border: none; border-radius: 999px; padding: 8px 18px; cursor: pointer;
+    box-shadow: 0 4px 12px rgba(181,67,63,.28); transition: transform .15s, box-shadow .15s;
+  }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(181,67,63,.34); }
+  .btn:active { transform: translateY(0); }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 56px repeat(5, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .head, .row-label {
+    display: flex; align-items: center; justify-content: center;
+    color: var(--muted); font-weight: 600; font-size: 14px; user-select: none;
+  }
+  .row-label { flex-direction: column; line-height: 1.15; }
+  .rl-kana { color: #7a7470; font-size: 15px; }
+  .rl-rom { font-size: 11px; color: #b4ada4; }
+  .empty-cell {
+    border: 1px dashed var(--line); border-radius: 14px;
+    background: rgba(0,0,0,.02); min-height: 80px;
+  }
+
+  .kana {
+    position: relative; padding: 0; border: 1px solid var(--line); border-radius: 14px;
+    background: var(--card-bg); cursor: pointer; font: inherit;
+    perspective: 700px; -webkit-perspective: 700px;
+    aspect-ratio: 1 / 1.12; min-height: 96px; width: 100%;
+    box-shadow: 0 1px 2px rgba(0,0,0,.05);
+    transition: box-shadow .2s, transform .2s, border-color .2s;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .kana:hover { box-shadow: 0 7px 20px rgba(0,0,0,.11); transform: translateY(-2px); border-color: #d9cfc0; }
+  .kana:focus-visible { outline: 3px solid rgba(181,67,63,.4); outline-offset: 2px; }
+
+  .card-inner {
+    position: absolute; inset: 0; display: block;
+    transform-style: preserve-3d; -webkit-transform-style: preserve-3d;
+    transition: transform .5s cubic-bezier(.4,.2,.2,1);
+  }
+  .kana.is-flipped .card-inner { transform: rotateY(180deg); }
+
+  .face {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; border-radius: 14px;
+    background: var(--card-bg);
+    backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  }
+  .face-back { transform: rotateY(180deg); }
+  .face .char {
+    font-size: clamp(26px, 5vw, 40px); font-weight: 700; color: var(--accent); line-height: 1;
+  }
+  .face .tag {
+    margin-top: 9px; font-size: 10px; letter-spacing: .5px;
+    color: var(--accent); background: var(--badge); padding: 2px 9px; border-radius: 999px;
+  }
+
+  .special {
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    margin-top: 18px;
+  }
+  .special .kana { width: 84px; min-height: 84px; aspect-ratio: 1 / 1.12; }
+
+  .popup {
+    position: fixed; z-index: 50; width: 320px; max-width: calc(100vw - 24px);
+    background: #26262e; color: #f5f3ef; border-radius: 14px;
+    box-shadow: 0 18px 44px rgba(0,0,0,.30); padding: 16px 16px 14px;
+    font-size: 13px; animation: pop .16s ease;
+  }
+  @keyframes pop { from { opacity: 0; transform: translateY(4px) scale(.98); } to { opacity: 1; transform: none; } }
+  .pop-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 13px; }
+  .pop-kana { font-size: 24px; font-weight: 700; }
+  .pop-roma { color: #a9a7b8; font-size: 12px; }
+  .sec { margin-bottom: 13px; }
+  .sec:last-child { margin-bottom: 0; }
+  .sec-title { font-size: 11px; letter-spacing: 1px; margin-bottom: 6px; }
+  .sec-h .sec-title { color: #e07a6f; }
+  .sec-k .sec-title { color: #6fb3d9; }
+  .word { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px dashed rgba(255,255,255,.09); }
+  .word:last-child { border-bottom: none; }
+  .word .jp { font-weight: 600; white-space: nowrap; }
+  .word .zh { color: #c9c7d6; text-align: right; }
+  .empty { color: #8f8da0; font-size: 12px; }
+  .note {
+    margin-top: 11px; padding: 8px 10px; background: rgba(255,255,255,.06);
+    border-radius: 8px; color: #e8c9a8; font-size: 12px; line-height: 1.55;
+  }
+  .hint { text-align: center; color: #a39c92; font-size: 12px; margin-top: 26px; line-height: 1.7; }
+
+  @media (max-width: 560px) {
+    body { padding: 22px 10px 48px; }
+    .grid { grid-template-columns: 36px repeat(5, minmax(0, 1fr)); gap: 5px; }
+    .kana { min-height: 62px; border-radius: 10px; }
+    .empty-cell { min-height: 62px; border-radius: 10px; }
+    .face .char { font-size: 21px; }
+    .face .tag { font-size: 8px; margin-top: 5px; padding: 1px 6px; }
+    .special .kana { width: 62px; min-height: 62px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>五十音図</h1>
+    <p class="sub">ローマ字 · ひらがな · カタカナ</p>
+    <div class="legend">
+      <span class="chip"><span class="dot r"></span>ローマ字</span>
+      <span class="chip"><span class="dot h"></span>ひらがな</span>
+      <span class="chip"><span class="dot k"></span>カタカナ</span>
+    </div>
+  </header>
+
+  <div class="toolbar"><button class="btn" id="reset">全部重置</button></div>
+
+  <div id="chart"></div>
+
+  <p class="hint">
+    单击卡片：ローマ字 → ひらがな → カタカナ（循环）<br>
+    右键 / 触控板双指点按：查看该假名的常用单词
+  </p>
+</div>
+
+<div class="popup" id="popup" hidden></div>
+
+<script>
+const KANA = {
+  a:   { r:"a",   h:"あ", k:"ア", hw:[["ありがとう","谢谢"],["あめ","雨 / 糖"],["あさ","早晨"]], kw:[["アメリカ","美国"],["アイス","冰淇淋"],["アニメ","动画片"]] },
+  i:   { r:"i",   h:"い", k:"イ", hw:[["いちご","草莓"],["いぬ","狗"],["いえ","家"]], kw:[["イタリア","意大利"],["インク","墨水"],["イメージ","印象 / 形象"]] },
+  u:   { r:"u",   h:"う", k:"ウ", hw:[["うみ","海"],["うた","歌"],["うし","牛"]], kw:[["ウイルス","病毒"],["ウイスキー","威士忌"],["ウェブ","网页"]] },
+  e:   { r:"e",   h:"え", k:"エ", hw:[["えき","车站"],["えんぴつ","铅笔"],["えいが","电影"]], kw:[["エアコン","空调"],["エレベーター","电梯"],["エンジン","发动机"]] },
+  o:   { r:"o",   h:"お", k:"オ", hw:[["おにぎり","饭团"],["おちゃ","茶"],["おおきい","大的"]], kw:[["オレンジ","橙子 / 橙色"],["オフィス","办公室"],["オーケストラ","管弦乐团"]] },
+
+  ka:  { r:"ka",  h:"か", k:"カ", hw:[["かわ","河"],["かさ","伞"],["かばん","包"]], kw:[["カメラ","照相机"],["カレー","咖喱"],["カード","卡片"]] },
+  ki:  { r:"ki",  h:"き", k:"キ", hw:[["き","树"],["きのう","昨天"],["きく","听"]], kw:[["キス","接吻"],["キロ","公斤 / 千米"],["キーボード","键盘"]] },
+  ku:  { r:"ku",  h:"く", k:"ク", hw:[["くつ","鞋"],["くるま","汽车"],["くも","云 / 蜘蛛"]], kw:[["クラス","班级"],["クリーム","奶油"],["クッキー","曲奇饼"]] },
+  ke:  { r:"ke",  h:"け", k:"ケ", hw:[["けさ","今天早晨"],["けしき","风景"],["けいさつ","警察"]], kw:[["ケーキ","蛋糕"],["ケース","盒子 / 箱子"],["ケチャップ","番茄酱"]] },
+  ko:  { r:"ko",  h:"こ", k:"コ", hw:[["こども","孩子"],["ことば","词语 / 语言"],["こおり","冰"]], kw:[["コーヒー","咖啡"],["コート","外套"],["コンピューター","电脑"]] },
+
+  sa:  { r:"sa",  h:"さ", k:"サ", hw:[["さかな","鱼"],["さくら","樱花"],["さむい","冷的"]], kw:[["サラダ","沙拉"],["サッカー","足球"],["サンドイッチ","三明治"]] },
+  shi: { r:"shi", h:"し", k:"シ", hw:[["しお","盐"],["しごと","工作"],["しんぶん","报纸"]], kw:[["シャツ","衬衫"],["シャワー","淋浴"],["シーズン","季节"]] },
+  su:  { r:"su",  h:"す", k:"ス", hw:[["すし","寿司"],["すき","喜欢"],["すみません","对不起"]], kw:[["スーパー","超市"],["スプーン","勺子"],["スポーツ","运动"]] },
+  se:  { r:"se",  h:"せ", k:"セ", hw:[["せんせい","老师"],["せかい","世界"],["せまい","狭窄的"]], kw:[["セーター","毛衣"],["セット","一套 / 套装"],["センター","中心"]] },
+  so:  { r:"so",  h:"そ", k:"ソ", hw:[["そら","天空"],["そば","旁边 / 荞麦面"],["そと","外面"]], kw:[["ソファ","沙发"],["ソース","酱汁"],["ソーセージ","香肠"]] },
+
+  ta:  { r:"ta",  h:"た", k:"タ", hw:[["たまご","鸡蛋"],["たべる","吃"],["たかい","高的 / 贵的"]], kw:[["タクシー","出租车"],["タオル","毛巾"],["タバコ","香烟"]] },
+  chi: { r:"chi", h:"ち", k:"チ", hw:[["ちいさい","小的"],["ちず","地图"],["ちかてつ","地铁"]], kw:[["チーズ","奶酪"],["チョコレート","巧克力"],["チーム","队伍"]] },
+  tsu: { r:"tsu", h:"つ", k:"ツ", hw:[["つき","月亮"],["つくえ","桌子"],["つめたい","冷的"]], kw:[["ツアー","旅游"],["ツナ","金枪鱼"],["ツール","工具"]] },
+  te:  { r:"te",  h:"て", k:"テ", hw:[["て","手"],["てんき","天气"],["てがみ","信"]], kw:[["テレビ","电视"],["テスト","测验 / 测试"],["テーブル","桌子"]] },
+  to:  { r:"to",  h:"と", k:"ト", hw:[["とり","鸟"],["とけい","钟表"],["ともだち","朋友"]], kw:[["トイレ","厕所"],["トマト","西红柿"],["トラック","卡车"]] },
+
+  na:  { r:"na",  h:"な", k:"ナ", hw:[["なつ","夏天"],["なまえ","名字"],["なに","什么"]], kw:[["ナイフ","小刀"],["ナンバー","号码"],["ナポリタン","那不勒斯意面"]] },
+  ni:  { r:"ni",  h:"に", k:"ニ", hw:[["にく","肉"],["にほん","日本"],["にわ","院子"]], kw:[["ニュース","新闻"],["ニューヨーク","纽约"],["ニット","针织品"]] },
+  nu:  { r:"nu",  h:"ぬ", k:"ヌ", hw:[["ぬの","布"],["ぬる","涂 / 抹"],["ぬま","沼泽"]], kw:[["ヌードル","面条"],["ヌガー","牛轧糖"]] },
+  ne:  { r:"ne",  h:"ね", k:"ネ", hw:[["ねこ","猫"],["ねむる","睡觉"],["ねつ","发烧 / 热度"]], kw:[["ネット","网络"],["ネクタイ","领带"],["ネックレス","项链"]] },
+  no:  { r:"no",  h:"の", k:"ノ", hw:[["のりもの","交通工具"],["のみもの","饮料"],["のうぎょう","农业"]], kw:[["ノート","笔记本"],["ノック","敲门"],["ノルウェー","挪威"]] },
+
+  ha:  { r:"ha",  h:"は", k:"ハ", hw:[["はな","花"],["はし","筷子 / 桥"],["はる","春天"]], kw:[["ハンバーガー","汉堡包"],["ハンカチ","手帕"],["ハート","心"]], note:"は 作助词时读 wa，如「わたしは」（我是…）。" },
+  hi:  { r:"hi",  h:"ひ", k:"ヒ", hw:[["ひと","人"],["ひこうき","飞机"],["ひる","白天 / 中午"]], kw:[["ヒーター","暖气"],["ヒント","提示"],["ヒーロー","英雄"]] },
+  fu:  { r:"fu",  h:"ふ", k:"フ", hw:[["ふゆ","冬天"],["ふね","船"],["ふとん","被子"]], kw:[["フォーク","叉子"],["フランス","法国"],["フルーツ","水果"]] },
+  he:  { r:"he",  h:"へ", k:"ヘ", hw:[["へや","房间"],["へび","蛇"],["へた","不擅长"]], kw:[["ヘア","头发"],["ヘルメット","头盔"],["ヘリコプター","直升机"]], note:"へ 作助词时读 e，表示方向，如「がっこうへ」（往学校）。" },
+  ho:  { r:"ho",  h:"ほ", k:"ホ", hw:[["ほん","书"],["ほし","星星"],["ほしい","想要的"]], kw:[["ホテル","旅馆 / 酒店"],["ホーム","月台 / 站台"],["ホワイト","白色"]] },
+
+  ma:  { r:"ma",  h:"ま", k:"マ", hw:[["まち","城市 / 街道"],["まど","窗户"],["まいにち","每天"]], kw:[["マンガ","漫画"],["マスク","口罩"],["マーケット","市场"]] },
+  mi:  { r:"mi",  h:"み", k:"ミ", hw:[["みず","水"],["みみ","耳朵"],["みなみ","南"]], kw:[["ミルク","牛奶"],["ミシン","缝纫机"],["ミュージック","音乐"]] },
+  mu:  { r:"mu",  h:"む", k:"ム", hw:[["むし","虫子"],["むら","村庄"],["むずかしい","难的"]], kw:[["ムード","气氛 / 情绪"],["ムービー","电影"]] },
+  me:  { r:"me",  h:"め", k:"メ", hw:[["め","眼睛"],["めがね","眼镜"],["めん","面条"]], kw:[["メニュー","菜单"],["メール","邮件"],["メロン","甜瓜"]] },
+  mo:  { r:"mo",  h:"も", k:"モ", hw:[["もの","东西"],["もり","森林"],["もち","年糕"]], kw:[["モニター","显示器"],["モーター","马达"],["モデル","模特 / 模型"]] },
+
+  ya:  { r:"ya",  h:"や", k:"ヤ", hw:[["やま","山"],["やさい","蔬菜"],["やすみ","休息"]], kw:[["ヤクルト","养乐多"],["ヤフー","雅虎"]] },
+  yu:  { r:"yu",  h:"ゆ", k:"ユ", hw:[["ゆき","雪"],["ゆめ","梦"],["ゆうびん","邮政"]], kw:[["ユーザー","用户"],["ユニフォーム","制服"],["ユーモア","幽默"]] },
+  yo:  { r:"yo",  h:"よ", k:"ヨ", hw:[["よる","夜晚"],["よむ","读"],["ようふく","西服"]], kw:[["ヨーグルト","酸奶"],["ヨット","帆船"],["ヨーロッパ","欧洲"]] },
+
+  ra:  { r:"ra",  h:"ら", k:"ラ", hw:[["らいねん","明年"],["らいしゅう","下周"],["らっかせい","花生"]], kw:[["ラーメン","拉面"],["ラジオ","收音机"],["ランチ","午餐"]] },
+  ri:  { r:"ri",  h:"り", k:"リ", hw:[["りんご","苹果"],["りょこう","旅行"],["りょうり","料理"]], kw:[["リーダー","领导人"],["リスト","清单"],["リモコン","遥控器"]] },
+  ru:  { r:"ru",  h:"る", k:"ル", hw:[["るす","不在家"],["るすばん","看家"]], kw:[["ルール","规则"],["ルーム","房间"],["ルビー","红宝石"]] },
+  re:  { r:"re",  h:"れ", k:"レ", hw:[["れきし","历史"],["れんしゅう","练习"],["れい","零 / 例子"]], kw:[["レストラン","餐厅"],["レモン","柠檬"],["レコード","唱片 / 记录"]] },
+  ro:  { r:"ro",  h:"ろ", k:"ロ", hw:[["ろく","六"],["ろうそく","蜡烛"]], kw:[["ロボット","机器人"],["ロンドン","伦敦"],["ロック","摇滚 / 锁"]] },
+
+  wa:  { r:"wa",  h:"わ", k:"ワ", hw:[["わたし","我"],["わるい","坏的"],["わかる","明白 / 理解"]], kw:[["ワイン","葡萄酒"],["ワイシャツ","衬衫"],["ワクチン","疫苗"]] },
+  wo:  { r:"wo",  h:"を", k:"ヲ", hw:[["ほんを よむ","读书"],["みずを のむ","喝水"],["テレビを みる","看电视"]], kw:[], note:"を 是宾格助词（读作 o），本身不构成单词；片假名 ヲ 在现代日语中几乎不用。" },
+  n:   { r:"n",   h:"ん", k:"ン", hw:[["にほん","日本"],["ほん","书"],["みかん","橘子"]], kw:[["パン","面包"],["ペン","钢笔"],["ラーメン","拉面"]], note:"ん 是拨音（鼻音），不出现在词首，多作词尾。" }
+};
+
+const ROWS = [
+  { kana:"あ", rom:"a", cells:["a","i","u","e","o"] },
+  { kana:"か", rom:"k", cells:["ka","ki","ku","ke","ko"] },
+  { kana:"さ", rom:"s", cells:["sa","shi","su","se","so"] },
+  { kana:"た", rom:"t", cells:["ta","chi","tsu","te","to"] },
+  { kana:"な", rom:"n", cells:["na","ni","nu","ne","no"] },
+  { kana:"は", rom:"h", cells:["ha","hi","fu","he","ho"] },
+  { kana:"ま", rom:"m", cells:["ma","mi","mu","me","mo"] },
+  { kana:"や", rom:"y", cells:["ya",null,"yu",null,"yo"] },
+  { kana:"ら", rom:"r", cells:["ra","ri","ru","re","ro"] },
+  { kana:"わ", rom:"w", cells:["wa",null,null,null,"wo"] }
+];
+
+const STATE_ORDER = ["r", "h", "k"];
+const MODE_META = {
+  r: { tag:"ローマ字", accent:"#5b6472", badge:"#eef1f5" },
+  h: { tag:"ひらがな", accent:"#c2403a", badge:"#fbeae7" },
+  k: { tag:"カタカナ", accent:"#2273a3", badge:"#e4f0f8" }
+};
+
+const chart = document.getElementById("chart");
+const popup = document.getElementById("popup");
+const cardState = new Map();
+
+function makeFace(mode, ch) {
+  const face = document.createElement("span");
+  face.className = "face" + (mode === "r" ? " face-front" : " face-back");
+  const char = document.createElement("span"); char.className = "char"; char.textContent = ch;
+  const tag = document.createElement("span"); tag.className = "tag"; tag.textContent = MODE_META[mode].tag;
+  face.append(char, tag);
+  return face;
+}
+
+function makeCard(key) {
+  const info = KANA[key];
+  const card = document.createElement("button");
+  card.type = "button";
+  card.className = "kana";
+  card.dataset.key = key;
+  card.style.setProperty("--accent", MODE_META.r.accent);
+  card.style.setProperty("--badge", MODE_META.r.badge);
+  card.setAttribute("aria-label", info.r);
+
+  const inner = document.createElement("span");
+  inner.className = "card-inner";
+  inner.append(makeFace("r", info.r), makeFace("h", info.h));
+  card.append(inner);
+
+  cardState.set(card, 0);
+
+  card.addEventListener("click", () => cycle(card));
+  card.addEventListener("contextmenu", (e) => {
+    e.preventDefault(); e.stopPropagation();
+    openPopup(card, e.clientX, e.clientY);
+  });
+  return card;
+}
+
+function setFace(card, which, mode, ch) {
+  const face = card.querySelector(which);
+  face.querySelector(".char").textContent = ch;
+  face.querySelector(".tag").textContent = MODE_META[mode].tag;
+}
+
+function cycle(card) {
+  closePopup();
+  if (card.dataset.busy === "1") return;
+  card.dataset.busy = "1";
+  const inner = card.querySelector(".card-inner");
+  const s = cardState.get(card);
+  const ns = (s + 1) % 3;
+  const mode = STATE_ORDER[ns];
+  const ch = KANA[card.dataset.key][mode];
+
+  setFace(card, ".face-back", mode, ch);
+  card.style.setProperty("--accent", MODE_META[mode].accent);
+  card.style.setProperty("--badge", MODE_META[mode].badge);
+  card.classList.add("is-flipped");
+
+  const onEnd = (ev) => {
+    if (ev.propertyName !== "transform") return;
+    inner.removeEventListener("transitionend", onEnd);
+    setFace(card, ".face-front", mode, ch);
+    inner.style.transition = "none";
+    card.classList.remove("is-flipped");
+    void inner.offsetWidth;
+    inner.style.transition = "";
+    cardState.set(card, ns);
+    card.dataset.busy = "0";
+  };
+  inner.addEventListener("transitionend", onEnd);
+}
+
+function wordsHtml(list) {
+  return list.map(([jp, zh]) =>
+    `<div class="word"><span class="jp">${jp}</span><span class="zh">${zh}</span></div>`
+  ).join("");
+}
+
+function openPopup(card, x, y) {
+  const info = KANA[card.dataset.key];
+  let html = `<div class="pop-head"><span class="pop-kana">${info.h}　${info.k}</span><span class="pop-roma">${info.r}</span></div>`;
+  html += `<div class="sec sec-h"><div class="sec-title">平假名 · 和语 / 语法</div>` + wordsHtml(info.hw) + `</div>`;
+  html += `<div class="sec sec-k"><div class="sec-title">片假名 · 外来语</div>` +
+    (info.kw.length ? wordsHtml(info.kw) : `<div class="empty">现代日语中很少使用</div>`) + `</div>`;
+  if (info.note) html += `<div class="note">${info.note}</div>`;
+
+  popup.innerHTML = html;
+  popup.hidden = false;
+
+  const pw = popup.offsetWidth, ph = popup.offsetHeight, pad = 10;
+  let left = x + 14, top = y + 14;
+  if (left + pw > window.innerWidth - pad) left = x - pw - 14;
+  if (top + ph > window.innerHeight - pad) top = window.innerHeight - ph - pad;
+  if (left < pad) left = pad;
+  if (top < pad) top = pad;
+  popup.style.left = left + "px";
+  popup.style.top = top + "px";
+}
+
+function closePopup() { popup.hidden = true; }
+
+document.addEventListener("click", (e) => { if (!popup.contains(e.target)) closePopup(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePopup(); });
+window.addEventListener("scroll", closePopup, true);
+window.addEventListener("resize", closePopup);
+
+document.getElementById("reset").addEventListener("click", () => {
+  document.querySelectorAll(".kana").forEach((card) => {
+    const key = card.dataset.key;
+    const inner = card.querySelector(".card-inner");
+    setFace(card, ".face-front", "r", KANA[key].r);
+    setFace(card, ".face-back", "h", KANA[key].h);
+    inner.style.transition = "none";
+    card.classList.remove("is-flipped");
+    void inner.offsetWidth;
+    inner.style.transition = "";
+    card.style.setProperty("--accent", MODE_META.r.accent);
+    card.style.setProperty("--badge", MODE_META.r.badge);
+    cardState.set(card, 0);
+    card.dataset.busy = "0";
+  });
+  closePopup();
+});
+
+// --- render ---
+const grid = document.createElement("div");
+grid.className = "grid";
+
+const corner = document.createElement("div");
+grid.appendChild(corner);
+["a","i","u","e","o"].forEach((v) => {
+  const h = document.createElement("div");
+  h.className = "head"; h.textContent = v;
+  grid.appendChild(h);
+});
+
+ROWS.forEach((row) => {
+  const label = document.createElement("div");
+  label.className = "row-label";
+  label.innerHTML = `<span class="rl-kana">${row.kana}</span><span class="rl-rom">${row.rom}</span>`;
+  grid.appendChild(label);
+
+  row.cells.forEach((key) => {
+    if (key) grid.appendChild(makeCard(key));
+    else {
+      const e = document.createElement("div");
+      e.className = "empty-cell";
+      grid.appendChild(e);
+    }
+  });
+});
+
+chart.appendChild(grid);
+
+const special = document.createElement("div");
+special.className = "special";
+special.appendChild(makeCard("n"));
+chart.appendChild(special);
+</script>
+</body>
+</html>
