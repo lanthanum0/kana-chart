@@ -77,6 +77,10 @@
     box-shadow: 0 1px 2px rgba(0,0,0,.05);
     transition: box-shadow .2s, transform .2s, border-color .2s;
     -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+    touch-action: manipulation;
   }
   .kana:hover { box-shadow: 0 7px 20px rgba(0,0,0,.11); transform: translateY(-2px); border-color: #d9cfc0; }
   .kana:focus-visible { outline: 3px solid rgba(181,67,63,.4); outline-offset: 2px; }
@@ -164,7 +168,7 @@
 
   <p class="hint">
     单击卡片：ローマ字 → ひらがな → カタカナ（循环）<br>
-    右键 / 触控板双指点按：查看该假名的常用单词
+    长按（手机）/ 右键（桌面）：查看该假名的常用单词
   </p>
 </div>
 
@@ -279,11 +283,43 @@ function makeCard(key) {
 
   cardState.set(card, 0);
 
-  card.addEventListener("click", () => cycle(card));
+  let pressTimer = null, suppressClick = false, pressX = 0, pressY = 0;
+
+  card.addEventListener("click", () => {
+    if (suppressClick) { suppressClick = false; return; }
+    cycle(card);
+  });
+
   card.addEventListener("contextmenu", (e) => {
     e.preventDefault(); e.stopPropagation();
-    openPopup(card, e.clientX, e.clientY);
+    if (pressTimer) { clearTimeout(pressTimer); pressTimer = null; }
+    if (!suppressClick) openPopup(card, e.clientX, e.clientY);
+    suppressClick = true;
   });
+
+  card.addEventListener("pointerdown", (e) => {
+    suppressClick = false;
+    if (e.pointerType !== "touch") return;
+    pressX = e.clientX; pressY = e.clientY;
+    pressTimer = setTimeout(() => {
+      pressTimer = null;
+      suppressClick = true;
+      openPopup(card, pressX, pressY);
+    }, 500);
+  });
+
+  card.addEventListener("pointermove", (e) => {
+    if (!pressTimer) return;
+    if (Math.abs(e.clientX - pressX) > 10 || Math.abs(e.clientY - pressY) > 10) {
+      clearTimeout(pressTimer); pressTimer = null;
+    }
+  });
+
+  const cancelPress = () => { if (pressTimer) { clearTimeout(pressTimer); pressTimer = null; } };
+  card.addEventListener("pointerup", cancelPress);
+  card.addEventListener("pointercancel", cancelPress);
+  card.addEventListener("pointerleave", cancelPress);
+
   return card;
 }
 
