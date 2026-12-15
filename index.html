@@ -135,6 +135,7 @@
   .gram-card h4 { margin: 0 0 6px; font-size: 16px; }
   .gram-card .struct { font-size: 15px; font-weight: 600; color: var(--accent); margin-bottom: 8px; }
   .gram-card .expl { font-size: 13.5px; color: #444; line-height: 1.7; margin-bottom: 10px; }
+  .gram-card .ex-label { font-size: 12px; font-weight: 600; color: var(--muted); margin: 10px 0 4px; }
   .gram-card .ex { font-size: 13px; color: #555; margin: 4px 0; }
   .gram-card .ex .jp { font-weight: 600; }
   .gram-card .ex .zh { color: var(--muted); margin-left: 8px; }
@@ -914,6 +915,10 @@ function renderGrammarCard(g) {
   card.appendChild(expl);
   if (g.examples && g.examples.length) {
     const exs = document.createElement("div");
+    const exLabel = document.createElement("div");
+    exLabel.className = "ex-label";
+    exLabel.textContent = "例句";
+    exs.appendChild(exLabel);
     g.examples.forEach((ex) => {
       const p = document.createElement("div");
       p.className = "ex";
