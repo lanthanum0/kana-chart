@@ -68,6 +68,8 @@
 
   /* --- 教材目录（侧栏树） --- */
   .nav-section { font-size: 11px; letter-spacing: 1px; color: var(--muted); padding: 12px 12px 4px; text-transform: uppercase; }
+  .nav-catalog { display: none; padding-left: 6px; margin-left: 12px; border-left: 1px solid var(--line); }
+  .nav-catalog.show { display: block; }
   .cat-head {
     width: 100%; text-align: left; font: inherit; font-size: 13px; color: var(--ink);
     background: transparent; border: none; border-radius: 10px; cursor: pointer;
@@ -76,13 +78,13 @@
   .cat-head:hover { background: #f3efe8; }
   .cat-head::before { content: "▸"; font-size: 10px; color: var(--muted); transition: transform .15s; }
   .cat-group.open > .cat-head::before { transform: rotate(90deg); }
-  .cat-lesson { padding-left: 26px; font-size: 12.5px; color: #555; }
+  .cat-lesson { padding-left: 18px; font-size: 12.5px; color: #555; }
   .cat-body { display: none; }
   .cat-group.open > .cat-body { display: block; }
   .cat-leaf {
     width: 100%; text-align: left; font: inherit; font-size: 12.5px; color: #666;
     background: transparent; border: none; border-radius: 10px; cursor: pointer;
-    padding: 7px 12px 7px 40px;
+    padding: 7px 12px 7px 30px;
   }
   .cat-leaf:hover { background: #f3efe8; }
   .cat-leaf.active { color: var(--accent); font-weight: 600; }
@@ -132,6 +134,15 @@
     font-size: 12px; color: #7a5c1e; background: #fdf3df; padding: 8px 10px;
     border-radius: 8px; margin-top: 10px; line-height: 1.55;
   }
+  .gram-panel-head {
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 13px; font-weight: 600; color: var(--muted); letter-spacing: 1px;
+  }
+  .gram-close {
+    border: none; background: transparent; font-size: 20px; cursor: pointer;
+    color: var(--muted); line-height: 1; padding: 2px 6px; border-radius: 6px;
+  }
+  .gram-close:hover { background: #f3efe8; }
   .dlg-menu {
     position: fixed; z-index: 70; background: #26262e; color: #f5f3ef; border-radius: 12px;
     box-shadow: 0 14px 34px rgba(0,0,0,.30); padding: 6px; min-width: 150px;
@@ -288,9 +299,10 @@
   <nav class="nav">
     <div class="nav-section">视图</div>
     <button class="nav-item active" data-view="kana">五十音図</button>
-    <button class="nav-item" data-view="dialogue">标准日本语·对话学习</button>
-    <div class="nav-section">教材目录</div>
-    <div id="catalog"></div>
+    <button class="nav-item" data-view="dialogue" id="dialogueNav">标准日本语·对话学习</button>
+    <div class="nav-catalog" id="navCatalog">
+      <div id="catalog"></div>
+    </div>
   </nav>
 </aside>
 <main class="main">
@@ -586,6 +598,7 @@ const navItems = document.querySelectorAll(".nav-item");
 function showView(name) {
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + name));
   navItems.forEach((n) => n.classList.toggle("active", n.dataset.view === name));
+  document.getElementById("navCatalog").classList.toggle("show", name === "dialogue");
   closeSidebar();
   if (name === "dialogue" && !currentDialogueId) loadFirstDialogue();
 }
@@ -633,6 +646,7 @@ let catalogData = null;
 let currentLessonId = null;
 let currentDialogueId = null;
 let dlgMode = null; // null | "grammar" | "zh" | "ruby"
+let activeGrammarGid = null;
 
 function escapeHtml(s) {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -734,9 +748,7 @@ function renderDialogue() {
   chat.innerHTML = "";
   dlg.lines.forEach((line) => chat.appendChild(renderLine(line)));
 
-  const panel = document.getElementById("grammarPanel");
-  panel.innerHTML = "";
-  panel.hidden = true;
+  closeGrammarPanel();
 }
 
 function renderLine(line) {
@@ -753,7 +765,7 @@ function renderLine(line) {
   } else if (dlgMode === "grammar") {
     bubble.innerHTML = renderGrammar(line.jp);
     bubble.querySelectorAll(".gram-hl").forEach((hl) => {
-      hl.addEventListener("click", () => showGrammarPanel(line));
+      hl.addEventListener("click", () => toggleGrammarPanel(hl.dataset.gid));
     });
   } else {
     bubble.textContent = line.jp;
@@ -820,16 +832,37 @@ function renderRuby(jp, ruby) {
   return s;
 }
 
-function showGrammarPanel(line) {
-  const matches = findMatches(line.jp);
-  const gids = [...new Set(matches.map((m) => m.gid))];
+function toggleGrammarPanel(gid) {
+  const panel = document.getElementById("grammarPanel");
+  if (!panel.hidden && activeGrammarGid === gid) { closeGrammarPanel(); return; }
+  openGrammarPanel(gid);
+}
+
+function openGrammarPanel(gid) {
   const panel = document.getElementById("grammarPanel");
   panel.innerHTML = "";
-  gids.forEach((gid) => {
-    const g = grammarMap[gid];
-    if (g) panel.appendChild(renderGrammarCard(g));
-  });
+  const head = document.createElement("div");
+  head.className = "gram-panel-head";
+  const title = document.createElement("span");
+  title.textContent = "语法解析";
+  const closeBtn = document.createElement("button");
+  closeBtn.className = "gram-close";
+  closeBtn.setAttribute("aria-label", "关闭");
+  closeBtn.textContent = "×";
+  closeBtn.addEventListener("click", closeGrammarPanel);
+  head.append(title, closeBtn);
+  panel.appendChild(head);
+  const g = grammarMap[gid];
+  if (g) panel.appendChild(renderGrammarCard(g));
   panel.hidden = false;
+  activeGrammarGid = gid;
+}
+
+function closeGrammarPanel() {
+  activeGrammarGid = null;
+  const panel = document.getElementById("grammarPanel");
+  panel.innerHTML = "";
+  panel.hidden = true;
 }
 
 function renderGrammarCard(g) {
@@ -874,10 +907,10 @@ analysisMenu.className = "dlg-menu";
 analysisMenu.hidden = true;
 analysisMenu.innerHTML = `
   <div class="dlg-menu-title">解析方式</div>
-  <button data-mode="grammar">语法（高亮命中）</button>
-  <button data-mode="zh">中文释义（翻转）</button>
+  <button data-mode="grammar">语法</button>
+  <button data-mode="zh">中文释义</button>
   <button data-mode="ruby">假名注音</button>
-  <button data-mode="none">仅日文（关闭）</button>
+  <button data-mode="none">仅日文</button>
 `;
 document.body.appendChild(analysisMenu);
 
