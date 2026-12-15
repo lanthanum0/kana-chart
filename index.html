@@ -977,27 +977,20 @@ analysisMenu.addEventListener("click", (e) => {
 document.addEventListener("click", (e) => { if (!analysisMenu.contains(e.target)) closeAnalysisMenu(); });
 
 function attachBubbleGestures(bubble) {
-  let timer = null, suppress = false, px = 0, py = 0;
   bubble.addEventListener("contextmenu", (e) => {
     e.preventDefault(); e.stopPropagation();
-    if (timer) { clearTimeout(timer); timer = null; }
-    if (!suppress) openAnalysisMenu(e.clientX, e.clientY, bubble);
-    suppress = true;
+    openAnalysisMenu(e.clientX, e.clientY, bubble);
   });
-  bubble.addEventListener("pointerdown", (e) => {
-    suppress = false;
-    if (e.pointerType !== "touch") return;
-    px = e.clientX; py = e.clientY;
-    timer = setTimeout(() => { timer = null; suppress = true; openAnalysisMenu(px, py, bubble); }, 500);
+  let lastTap = 0;
+  bubble.addEventListener("click", (e) => {
+    const now = Date.now();
+    if (now - lastTap < 300) {
+      lastTap = 0;
+      openAnalysisMenu(e.clientX, e.clientY, bubble);
+    } else {
+      lastTap = now;
+    }
   });
-  bubble.addEventListener("pointermove", (e) => {
-    if (!timer) return;
-    if (Math.abs(e.clientX - px) > 10 || Math.abs(e.clientY - py) > 10) { clearTimeout(timer); timer = null; }
-  });
-  const cancel = () => { if (timer) { clearTimeout(timer); timer = null; } };
-  bubble.addEventListener("pointerup", cancel);
-  bubble.addEventListener("pointercancel", cancel);
-  bubble.addEventListener("pointerleave", cancel);
 }
 
 // --- 路由（hash 路由：/#/视图 与 /#/dialogue/课时） ---
