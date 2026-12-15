@@ -66,6 +66,86 @@
   .view { display: none; }
   .view.active { display: block; }
 
+  /* --- 教材目录（侧栏树） --- */
+  .nav-section { font-size: 11px; letter-spacing: 1px; color: var(--muted); padding: 12px 12px 4px; text-transform: uppercase; }
+  .cat-head {
+    width: 100%; text-align: left; font: inherit; font-size: 13px; color: var(--ink);
+    background: transparent; border: none; border-radius: 10px; cursor: pointer;
+    padding: 8px 12px; display: flex; align-items: center; gap: 6px;
+  }
+  .cat-head:hover { background: #f3efe8; }
+  .cat-head::before { content: "▸"; font-size: 10px; color: var(--muted); transition: transform .15s; }
+  .cat-group.open > .cat-head::before { transform: rotate(90deg); }
+  .cat-lesson { padding-left: 26px; font-size: 12.5px; color: #555; }
+  .cat-body { display: none; }
+  .cat-group.open > .cat-body { display: block; }
+  .cat-leaf {
+    width: 100%; text-align: left; font: inherit; font-size: 12.5px; color: #666;
+    background: transparent; border: none; border-radius: 10px; cursor: pointer;
+    padding: 7px 12px 7px 40px;
+  }
+  .cat-leaf:hover { background: #f3efe8; }
+  .cat-leaf.active { color: var(--accent); font-weight: 600; }
+
+  /* --- 对话学习视图 --- */
+  .dlg-wrap { max-width: 680px; margin: 0 auto; }
+  .dlg-head { text-align: center; margin-bottom: 18px; }
+  .dlg-crumb { font-size: 13px; color: var(--muted); }
+  .dlg-title { font-size: 21px; font-weight: 700; margin: 4px 0 2px; letter-spacing: 1px; }
+  .dlg-meta { font-size: 12px; color: var(--muted); }
+  .chat {
+    display: flex; flex-direction: column; gap: 10px;
+    padding: 18px 14px; background: #ece5dd; border-radius: 18px; min-height: 300px;
+    border: 1px solid var(--line);
+  }
+  .dlg-empty { color: var(--muted); font-size: 13px; text-align: center; padding: 44px 0; }
+  .row { display: flex; }
+  .row.left { justify-content: flex-start; }
+  .row.right { justify-content: flex-end; }
+  .bubble {
+    max-width: 78%; padding: 10px 14px; border-radius: 16px; font-size: 15px;
+    line-height: 1.7; position: relative; box-shadow: 0 1px 2px rgba(0,0,0,.06);
+    word-break: break-word; -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none; user-select: none; touch-action: manipulation;
+  }
+  .row.left .bubble { background: #fff; border-bottom-left-radius: 4px; }
+  .row.right .bubble { background: #dcf8c6; border-bottom-right-radius: 4px; }
+  .bubble ruby { ruby-align: center; }
+  .bubble rt { font-size: .6em; color: #8a8a94; }
+  @keyframes flipIn { from { transform: perspective(600px) rotateY(-70deg); opacity: 0; } to { transform: none; opacity: 1; } }
+  .bubble.flip { animation: flipIn .3s ease; }
+  .gram-hl {
+    background: #ffe08a; border-radius: 5px; padding: 0 2px; cursor: pointer;
+    box-shadow: 0 0 0 1px #f4c94f inset;
+  }
+  .gram-hl:active { background: #ffd34d; }
+  .grammar-panel { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .grammar-panel[hidden] { display: none; }
+  .gram-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+  .gram-card h4 { margin: 0 0 6px; font-size: 16px; }
+  .gram-card .struct { font-size: 15px; font-weight: 600; color: var(--accent); margin-bottom: 8px; }
+  .gram-card .expl { font-size: 13.5px; color: #444; line-height: 1.7; margin-bottom: 10px; }
+  .gram-card .ex { font-size: 13px; color: #555; margin: 4px 0; }
+  .gram-card .ex .jp { font-weight: 600; }
+  .gram-card .ex .zh { color: var(--muted); margin-left: 8px; }
+  .gram-card .note {
+    font-size: 12px; color: #7a5c1e; background: #fdf3df; padding: 8px 10px;
+    border-radius: 8px; margin-top: 10px; line-height: 1.55;
+  }
+  .dlg-menu {
+    position: fixed; z-index: 70; background: #26262e; color: #f5f3ef; border-radius: 12px;
+    box-shadow: 0 14px 34px rgba(0,0,0,.30); padding: 6px; min-width: 150px;
+    font-size: 13px; animation: pop .16s ease;
+  }
+  .dlg-menu[hidden] { display: none; }
+  .dlg-menu-title { padding: 6px 10px 4px; color: #8f8da0; font-size: 11px; letter-spacing: 1px; }
+  .dlg-menu button {
+    display: block; width: 100%; text-align: left; font: inherit; font-size: 13px;
+    color: #f5f3ef; background: transparent; border: none; border-radius: 8px;
+    padding: 8px 10px; cursor: pointer;
+  }
+  .dlg-menu button:hover { background: rgba(255,255,255,.08); }
+
   .wrap { max-width: 760px; margin: 0 auto; }
 
   header { text-align: center; margin-bottom: 26px; }
@@ -202,11 +282,15 @@
 <div class="backdrop" id="backdrop"></div>
 <aside class="sidebar" id="sidebar">
   <div class="sidebar-head">
-    <span class="sidebar-title">视图</span>
+    <span class="sidebar-title">导航</span>
     <button class="sidebar-close" id="sidebarClose" aria-label="关闭导航">×</button>
   </div>
   <nav class="nav">
+    <div class="nav-section">视图</div>
     <button class="nav-item active" data-view="kana">五十音図</button>
+    <button class="nav-item" data-view="dialogue">标准日本语·对话学习</button>
+    <div class="nav-section">教材目录</div>
+    <div id="catalog"></div>
   </nav>
 </aside>
 <main class="main">
@@ -236,6 +320,18 @@
     单击卡片：ローマ字 → ひらがな → カタカナ（循环）<br>
     长按（手机）/ 右键（桌面）：查看该假名的常用单词
   </p>
+</div>
+</div>
+
+<div class="view" id="view-dialogue">
+<div class="dlg-wrap">
+  <header class="dlg-head">
+    <div class="dlg-crumb" id="dlgCrumb"></div>
+    <div class="dlg-title" id="dlgTitle"></div>
+    <div class="dlg-meta" id="dlgMeta"></div>
+  </header>
+  <div class="chat" id="chat"><div class="dlg-empty">加载教材数据中…</div></div>
+  <div class="grammar-panel" id="grammarPanel" hidden></div>
 </div>
 </div>
 </main>
@@ -459,7 +555,7 @@ function openPopup(card, x, y) {
 function closePopup() { popup.hidden = true; }
 
 document.addEventListener("click", (e) => { if (!popup.contains(e.target)) closePopup(); });
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closePopup(); closeSidebar(); } });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closePopup(); closeSidebar(); closeAnalysisMenu(); } });
 window.addEventListener("scroll", closePopup, true);
 window.addEventListener("resize", closePopup);
 
@@ -491,6 +587,7 @@ function showView(name) {
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + name));
   navItems.forEach((n) => n.classList.toggle("active", n.dataset.view === name));
   closeSidebar();
+  if (name === "dialogue" && !currentDialogueId) loadFirstDialogue();
 }
 navItems.forEach((n) => n.addEventListener("click", () => showView(n.dataset.view)));
 
@@ -528,6 +625,310 @@ const special = document.createElement("div");
 special.className = "special";
 special.appendChild(makeCard("n"));
 chart.appendChild(special);
+
+// --- 对话学习视图 ---
+const grammarMap = {};
+const lessonMap = {};
+let catalogData = null;
+let currentLessonId = null;
+let currentDialogueId = null;
+let dlgMode = null; // null | "grammar" | "zh" | "ruby"
+
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+async function loadTextbookData() {
+  const [catRes, gramRes] = await Promise.all([
+    fetch("jp-textbook-json/catalog.json"),
+    fetch("jp-textbook-json/grammar.json")
+  ]);
+  catalogData = await catRes.json();
+  const gram = await gramRes.json();
+  gram.grammar.forEach((g) => { grammarMap[g.id] = g; });
+
+  const lessons = catalogData.textbooks.flatMap((t) => t.lessons);
+  await Promise.all(lessons.map(async (l) => {
+    const r = await fetch("jp-textbook-json/" + l.file);
+    lessonMap[l.id] = await r.json();
+  }));
+  renderCatalog();
+  if (document.getElementById("view-dialogue").classList.contains("active") && !currentDialogueId) {
+    loadFirstDialogue();
+  }
+}
+
+function renderCatalog() {
+  const catEl = document.getElementById("catalog");
+  catEl.innerHTML = "";
+  catalogData.textbooks.forEach((tb) => {
+    const tbGroup = document.createElement("div");
+    tbGroup.className = "cat-group open";
+    const tbHead = document.createElement("button");
+    tbHead.className = "cat-head";
+    tbHead.textContent = tb.title;
+    tbHead.addEventListener("click", () => tbGroup.classList.toggle("open"));
+    tbGroup.appendChild(tbHead);
+
+    const tbBody = document.createElement("div");
+    tbBody.className = "cat-body";
+    tb.lessons.forEach((ls) => {
+      const lsGroup = document.createElement("div");
+      lsGroup.className = "cat-group open";
+      const lsHead = document.createElement("button");
+      lsHead.className = "cat-head cat-lesson";
+      lsHead.textContent = ls.title;
+      lsHead.addEventListener("click", () => lsGroup.classList.toggle("open"));
+      lsGroup.appendChild(lsHead);
+
+      const lsBody = document.createElement("div");
+      lsBody.className = "cat-body";
+      const data = lessonMap[ls.id];
+      if (data) data.dialogues.forEach((d) => {
+        const leaf = document.createElement("button");
+        leaf.className = "cat-leaf";
+        leaf.textContent = d.title;
+        leaf.dataset.lesson = ls.id;
+        leaf.dataset.dlg = d.id;
+        leaf.addEventListener("click", () => loadDialogue(ls.id, d.id));
+        lsBody.appendChild(leaf);
+      });
+      lsGroup.appendChild(lsBody);
+      tbBody.appendChild(lsGroup);
+    });
+    tbGroup.appendChild(tbBody);
+    catEl.appendChild(tbGroup);
+  });
+}
+
+function loadFirstDialogue() {
+  const tb = catalogData && catalogData.textbooks[0];
+  if (!tb || !tb.lessons[0]) return;
+  const ls = tb.lessons[0];
+  const data = lessonMap[ls.id];
+  if (!data || !data.dialogues[0]) return;
+  loadDialogue(ls.id, data.dialogues[0].id);
+}
+
+function loadDialogue(lessonId, dlgId) {
+  currentLessonId = lessonId;
+  currentDialogueId = dlgId;
+  dlgMode = null;
+  closeAnalysisMenu();
+  document.querySelectorAll(".cat-leaf").forEach((l) =>
+    l.classList.toggle("active", l.dataset.lesson === lessonId && l.dataset.dlg === dlgId));
+  renderDialogue();
+  showView("dialogue");
+}
+
+function renderDialogue() {
+  const lesson = lessonMap[currentLessonId];
+  const dlg = lesson.dialogues.find((d) => d.id === currentDialogueId);
+  const tb = catalogData.textbooks.find((t) => t.lessons.some((l) => l.id === currentLessonId));
+
+  document.getElementById("dlgCrumb").textContent = (tb ? tb.title + " · " : "") + (lesson.meta.lesson || "");
+  document.getElementById("dlgTitle").textContent = dlg.title;
+  document.getElementById("dlgMeta").textContent = "第 " + dlg.page + " 页";
+
+  const chat = document.getElementById("chat");
+  chat.innerHTML = "";
+  dlg.lines.forEach((line) => chat.appendChild(renderLine(line)));
+
+  const panel = document.getElementById("grammarPanel");
+  panel.innerHTML = "";
+  panel.hidden = true;
+}
+
+function renderLine(line) {
+  const row = document.createElement("div");
+  row.className = "row " + (line.speaker === "乙" ? "right" : "left");
+  const bubble = document.createElement("div");
+  bubble.className = "bubble";
+
+  if (dlgMode === "zh") {
+    bubble.textContent = line.zh;
+    bubble.classList.add("flip");
+  } else if (dlgMode === "ruby") {
+    bubble.innerHTML = renderRuby(line.jp, line.ruby || []);
+  } else if (dlgMode === "grammar") {
+    bubble.innerHTML = renderGrammar(line.jp);
+    bubble.querySelectorAll(".gram-hl").forEach((hl) => {
+      hl.addEventListener("click", () => showGrammarPanel(line));
+    });
+  } else {
+    bubble.textContent = line.jp;
+  }
+
+  attachBubbleGestures(bubble);
+  row.appendChild(bubble);
+  return row;
+}
+
+function findMatches(jp) {
+  const lesson = lessonMap[currentLessonId];
+  const gids = (lesson && lesson.grammar_ids) || Object.keys(grammarMap);
+  const all = [];
+  gids.forEach((gid) => {
+    const g = grammarMap[gid];
+    if (!g) return;
+    (g.hit_words || []).forEach((word) => {
+      let idx = jp.indexOf(word);
+      while (idx !== -1) {
+        all.push({ start: idx, end: idx + word.length, gid });
+        idx = jp.indexOf(word, idx + 1);
+      }
+    });
+  });
+  all.sort((a, b) => (b.end - b.start) - (a.end - a.start) || a.start - b.start);
+  const picked = [];
+  const used = new Set();
+  for (const m of all) {
+    let ok = true;
+    for (let i = m.start; i < m.end; i++) { if (used.has(i)) { ok = false; break; } }
+    if (ok) { picked.push(m); for (let i = m.start; i < m.end; i++) used.add(i); }
+  }
+  picked.sort((a, b) => a.start - b.start);
+  return picked;
+}
+
+function renderGrammar(jp) {
+  const matches = findMatches(jp);
+  if (!matches.length) return escapeHtml(jp);
+  let html = "";
+  let pos = 0;
+  for (const m of matches) {
+    html += escapeHtml(jp.slice(pos, m.start));
+    html += `<span class="gram-hl" data-gid="${m.gid}">${escapeHtml(jp.slice(m.start, m.end))}</span>`;
+    pos = m.end;
+  }
+  html += escapeHtml(jp.slice(pos));
+  return html;
+}
+
+function renderRuby(jp, ruby) {
+  let s = escapeHtml(jp);
+  const tokens = [];
+  ruby.forEach((r, i) => {
+    const b = escapeHtml(r.base);
+    const idx = s.indexOf(b);
+    if (idx === -1) return;
+    const tk = "@@R" + i + "@@";
+    s = s.slice(0, idx) + tk + s.slice(idx + b.length);
+    tokens.push([tk, `<ruby>${b}<rt>${escapeHtml(r.reading)}</rt></ruby>`]);
+  });
+  tokens.forEach(([tk, h]) => { s = s.split(tk).join(h); });
+  return s;
+}
+
+function showGrammarPanel(line) {
+  const matches = findMatches(line.jp);
+  const gids = [...new Set(matches.map((m) => m.gid))];
+  const panel = document.getElementById("grammarPanel");
+  panel.innerHTML = "";
+  gids.forEach((gid) => {
+    const g = grammarMap[gid];
+    if (g) panel.appendChild(renderGrammarCard(g));
+  });
+  panel.hidden = false;
+}
+
+function renderGrammarCard(g) {
+  const card = document.createElement("div");
+  card.className = "gram-card";
+  const title = document.createElement("h4");
+  title.textContent = g.title;
+  card.appendChild(title);
+  const struct = document.createElement("div");
+  struct.className = "struct";
+  struct.textContent = g.structure;
+  card.appendChild(struct);
+  const expl = document.createElement("div");
+  expl.className = "expl";
+  expl.textContent = g.explanation;
+  card.appendChild(expl);
+  if (g.examples && g.examples.length) {
+    const exs = document.createElement("div");
+    g.examples.forEach((ex) => {
+      const p = document.createElement("div");
+      p.className = "ex";
+      const jp = document.createElement("span");
+      jp.className = "jp"; jp.textContent = ex.jp;
+      const zh = document.createElement("span");
+      zh.className = "zh"; zh.textContent = ex.zh;
+      p.append(jp, zh);
+      exs.appendChild(p);
+    });
+    card.appendChild(exs);
+  }
+  if (g.notes) {
+    const note = document.createElement("div");
+    note.className = "note";
+    note.textContent = g.notes;
+    card.appendChild(note);
+  }
+  return card;
+}
+
+const analysisMenu = document.createElement("div");
+analysisMenu.className = "dlg-menu";
+analysisMenu.hidden = true;
+analysisMenu.innerHTML = `
+  <div class="dlg-menu-title">解析方式</div>
+  <button data-mode="grammar">语法（高亮命中）</button>
+  <button data-mode="zh">中文释义（翻转）</button>
+  <button data-mode="ruby">假名注音</button>
+  <button data-mode="none">仅日文（关闭）</button>
+`;
+document.body.appendChild(analysisMenu);
+
+function openAnalysisMenu(x, y) {
+  analysisMenu.hidden = false;
+  const w = analysisMenu.offsetWidth, h = analysisMenu.offsetHeight, pad = 10;
+  let left = x + 14, top = y + 14;
+  if (left + w > window.innerWidth - pad) left = x - w - 14;
+  if (top + h > window.innerHeight - pad) top = window.innerHeight - h - pad;
+  if (left < pad) left = pad;
+  if (top < pad) top = pad;
+  analysisMenu.style.left = left + "px";
+  analysisMenu.style.top = top + "px";
+}
+function closeAnalysisMenu() { analysisMenu.hidden = true; }
+
+analysisMenu.addEventListener("click", (e) => {
+  const btn = e.target.closest("button");
+  if (!btn) return;
+  dlgMode = (btn.dataset.mode === "none") ? null : btn.dataset.mode;
+  closeAnalysisMenu();
+  renderDialogue();
+});
+
+document.addEventListener("click", (e) => { if (!analysisMenu.contains(e.target)) closeAnalysisMenu(); });
+
+function attachBubbleGestures(bubble) {
+  let timer = null, suppress = false, px = 0, py = 0;
+  bubble.addEventListener("contextmenu", (e) => {
+    e.preventDefault(); e.stopPropagation();
+    if (timer) { clearTimeout(timer); timer = null; }
+    if (!suppress) openAnalysisMenu(e.clientX, e.clientY);
+    suppress = true;
+  });
+  bubble.addEventListener("pointerdown", (e) => {
+    suppress = false;
+    if (e.pointerType !== "touch") return;
+    px = e.clientX; py = e.clientY;
+    timer = setTimeout(() => { timer = null; suppress = true; openAnalysisMenu(px, py); }, 500);
+  });
+  bubble.addEventListener("pointermove", (e) => {
+    if (!timer) return;
+    if (Math.abs(e.clientX - px) > 10 || Math.abs(e.clientY - py) > 10) { clearTimeout(timer); timer = null; }
+  });
+  const cancel = () => { if (timer) { clearTimeout(timer); timer = null; } };
+  bubble.addEventListener("pointerup", cancel);
+  bubble.addEventListener("pointercancel", cancel);
+  bubble.addEventListener("pointerleave", cancel);
+}
+
+loadTextbookData().catch(() => { document.getElementById("catalog").textContent = "目录加载失败"; });
 </script>
 </body>
 </html>

@@ -1,0 +1,15 @@
+{
+  "textbooks": [
+    {
+      "id": "shin-nihongo-1",
+      "title": "新版中日交流标准日本语 初级 上册",
+      "lessons": [
+        {
+          "id": "lesson01",
+          "file": "lesson01.json",
+          "title": "第1课 李さんは中国人です"
+        }
+      ]
+    }
+  ]
+}
