@@ -116,7 +116,6 @@
   .line-col { display: flex; flex-direction: column; max-width: 78%; }
   .row.left .line-col { align-items: flex-start; }
   .row.right .line-col { align-items: flex-end; }
-  .speaker { font-size: 11px; color: var(--muted); margin: 0 4px 3px; }
   .avatar { width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 15px; line-height: 1; flex-shrink: 0; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
   .bubble {
     max-width: 100%; padding: 10px 14px; border-radius: 16px; font-size: 15px; cursor: pointer;
@@ -932,12 +931,6 @@ function renderLine(line, sec, side) {
 
   const col = document.createElement("div");
   col.className = "line-col";
-  if (line.speaker) {
-    const nm = document.createElement("div");
-    nm.className = "speaker";
-    nm.textContent = line.speaker;
-    col.appendChild(nm);
-  }
 
   const bubble = document.createElement("div");
   bubble.className = "bubble";
