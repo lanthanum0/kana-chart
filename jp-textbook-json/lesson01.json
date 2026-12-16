@@ -5,9 +5,11 @@
     "pdf_pages": [
       39,
       40,
+      41,
       42,
       43,
-      44
+      44,
+      48
     ],
     "generated_at": "2026-12-15"
   },
@@ -367,6 +369,856 @@
           ]
         }
       ]
+    }
+  ],
+  "words": [
+    {
+      "word": "中国",
+      "reading": "ちゅうごく",
+      "pos": "专",
+      "meaning": "中国",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "中国人",
+      "reading": "ちゅうごくじん",
+      "pos": "名",
+      "meaning": "中国人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "中国語",
+      "reading": "ちゅうごくご",
+      "pos": null,
+      "meaning": "汉语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "日本",
+      "reading": "にほん",
+      "pos": null,
+      "meaning": "日本",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "日本人",
+      "reading": "にほんじん",
+      "pos": "名",
+      "meaning": "日本人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "日本語",
+      "reading": "にほんご",
+      "pos": null,
+      "meaning": "日语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "アメリカ",
+      "reading": null,
+      "pos": null,
+      "meaning": "美国",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "アメリカ人",
+      "reading": "アメリカじん",
+      "pos": null,
+      "meaning": "美国人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "英語",
+      "reading": "えいご",
+      "pos": null,
+      "meaning": "英语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "イギリス",
+      "reading": null,
+      "pos": null,
+      "meaning": "英国",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "イギリス人",
+      "reading": "イギリスじん",
+      "pos": null,
+      "meaning": "英国人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "イタリア",
+      "reading": null,
+      "pos": null,
+      "meaning": "意大利",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "イタリア人",
+      "reading": "イタリアじん",
+      "pos": null,
+      "meaning": "意大利人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "イタリア語",
+      "reading": "イタリアご",
+      "pos": null,
+      "meaning": "意大利语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "インド",
+      "reading": null,
+      "pos": null,
+      "meaning": "印度",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "インド人",
+      "reading": "インドじん",
+      "pos": null,
+      "meaning": "印度人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ヒンディー語",
+      "reading": "ヒンディーご",
+      "pos": null,
+      "meaning": "印地语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "オーストラリア",
+      "reading": null,
+      "pos": null,
+      "meaning": "澳大利亚",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "オーストラリア人",
+      "reading": "オーストラリアじん",
+      "pos": null,
+      "meaning": "澳大利亚人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "韓国",
+      "reading": "かんこく",
+      "pos": null,
+      "meaning": "韩国",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "韓国人",
+      "reading": "かんこくじん",
+      "pos": "名",
+      "meaning": "韩国人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "韓国語",
+      "reading": "かんこくご",
+      "pos": null,
+      "meaning": "韩语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "スペイン",
+      "reading": null,
+      "pos": null,
+      "meaning": "西班牙",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "スペイン人",
+      "reading": "スペインじん",
+      "pos": null,
+      "meaning": "西班牙人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "スペイン語",
+      "reading": "スペインご",
+      "pos": null,
+      "meaning": "西班牙语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "タイ",
+      "reading": null,
+      "pos": null,
+      "meaning": "泰国",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "タイ人",
+      "reading": "タイじん",
+      "pos": null,
+      "meaning": "泰国人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "タイ語",
+      "reading": "タイご",
+      "pos": null,
+      "meaning": "泰语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ドイツ",
+      "reading": null,
+      "pos": null,
+      "meaning": "德国",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ドイツ人",
+      "reading": "ドイツじん",
+      "pos": null,
+      "meaning": "德国人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ドイツ語",
+      "reading": "ドイツご",
+      "pos": null,
+      "meaning": "德语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ブラジル",
+      "reading": null,
+      "pos": null,
+      "meaning": "巴西",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ブラジル人",
+      "reading": "ブラジルじん",
+      "pos": null,
+      "meaning": "巴西人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ポルトガル語",
+      "reading": "ポルトガルご",
+      "pos": null,
+      "meaning": "葡萄牙语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "フランス",
+      "reading": null,
+      "pos": null,
+      "meaning": "法国",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "フランス人",
+      "reading": "フランスじん",
+      "pos": null,
+      "meaning": "法国人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "フランス語",
+      "reading": "フランスご",
+      "pos": null,
+      "meaning": "法语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ベトナム",
+      "reading": null,
+      "pos": null,
+      "meaning": "越南",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ベトナム人",
+      "reading": "ベトナムじん",
+      "pos": null,
+      "meaning": "越南人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ベトナム語",
+      "reading": "ベトナムご",
+      "pos": null,
+      "meaning": "越南语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "メキシコ",
+      "reading": null,
+      "pos": null,
+      "meaning": "墨西哥",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "メキシコ人",
+      "reading": "メキシコじん",
+      "pos": null,
+      "meaning": "墨西哥人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ロシア",
+      "reading": null,
+      "pos": null,
+      "meaning": "俄罗斯",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ロシア人",
+      "reading": "ロシアじん",
+      "pos": null,
+      "meaning": "俄罗斯人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "ロシア語",
+      "reading": "ロシアご",
+      "pos": null,
+      "meaning": "俄语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "外国",
+      "reading": "がいこく",
+      "pos": null,
+      "meaning": "外国",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "外国人",
+      "reading": "がいこくじん",
+      "pos": null,
+      "meaning": "外国人",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "外国語",
+      "reading": "がいこくご",
+      "pos": null,
+      "meaning": "外语",
+      "page": 41,
+      "category": "国家／人／语言"
+    },
+    {
+      "word": "アジア",
+      "reading": null,
+      "pos": null,
+      "meaning": "亚洲",
+      "page": 41,
+      "category": "大陆／大洲"
+    },
+    {
+      "word": "ヨーロッパ",
+      "reading": null,
+      "pos": null,
+      "meaning": "欧洲",
+      "page": 41,
+      "category": "大陆／大洲"
+    },
+    {
+      "word": "北アメリカ",
+      "reading": "きたアメリカ",
+      "pos": null,
+      "meaning": "北美洲",
+      "page": 41,
+      "category": "大陆／大洲"
+    },
+    {
+      "word": "オーストラリア",
+      "reading": null,
+      "pos": null,
+      "meaning": "澳洲",
+      "page": 41,
+      "category": "大陆／大洲"
+    },
+    {
+      "word": "アフリカ",
+      "reading": null,
+      "pos": null,
+      "meaning": "非洲",
+      "page": 41,
+      "category": "大陆／大洲"
+    },
+    {
+      "word": "南アメリカ",
+      "reading": "みなみアメリカ",
+      "pos": null,
+      "meaning": "南美洲",
+      "page": 41,
+      "category": "大陆／大洲"
+    },
+    {
+      "word": "～人",
+      "reading": "じん",
+      "pos": "名",
+      "meaning": "美国人",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "学生",
+      "reading": "がくせい",
+      "pos": "名",
+      "meaning": "（大）学生",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "先生",
+      "reading": "せんせい",
+      "pos": "名",
+      "meaning": "老师",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "留学生",
+      "reading": "りゅうがくせい",
+      "pos": "名",
+      "meaning": "留学生",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "教授",
+      "reading": "きょうじゅ",
+      "pos": "名",
+      "meaning": "教授",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "社員",
+      "reading": "しゃいん",
+      "pos": "名",
+      "meaning": "职员",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "会社員",
+      "reading": "かいしゃいん",
+      "pos": "名",
+      "meaning": "公司职员",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "店員",
+      "reading": "てんいん",
+      "pos": "名",
+      "meaning": "店员",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "研修生",
+      "reading": "けんしゅうせい",
+      "pos": "名",
+      "meaning": "进修生",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "企業",
+      "reading": "きぎょう",
+      "pos": "名",
+      "meaning": "企业",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "大学",
+      "reading": "だいがく",
+      "pos": "名",
+      "meaning": "大学",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "父",
+      "reading": "ちち",
+      "pos": "名",
+      "meaning": "（我）父亲",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "課長",
+      "reading": "かちょう",
+      "pos": "名",
+      "meaning": "科长",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "社長",
+      "reading": "しゃちょう",
+      "pos": "名",
+      "meaning": "总经理，社长",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "出迎え",
+      "reading": "でむかえ",
+      "pos": "名",
+      "meaning": "迎接",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "あの人",
+      "reading": "あのひと",
+      "pos": "名",
+      "meaning": "那个人",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "わたし",
+      "reading": null,
+      "pos": "代",
+      "meaning": "我",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "あなた",
+      "reading": null,
+      "pos": "代",
+      "meaning": "你",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "どうも",
+      "reading": null,
+      "pos": "副",
+      "meaning": "非常，很",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "はい",
+      "reading": null,
+      "pos": "叹",
+      "meaning": "哎，是（应答）；是的",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "いいえ",
+      "reading": null,
+      "pos": "叹",
+      "meaning": "不，不是",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "あっ",
+      "reading": null,
+      "pos": "叹",
+      "meaning": "哎，哎呀",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "李",
+      "reading": "り",
+      "pos": "专",
+      "meaning": "李",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "王",
+      "reading": "おう",
+      "pos": "专",
+      "meaning": "王",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "張",
+      "reading": "ちょう",
+      "pos": "专",
+      "meaning": "张",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "森",
+      "reading": "もり",
+      "pos": "专",
+      "meaning": "森",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "林",
+      "reading": "はやし",
+      "pos": "专",
+      "meaning": "林",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "小野",
+      "reading": "おの",
+      "pos": "专",
+      "meaning": "小野",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "吉田",
+      "reading": "よしだ",
+      "pos": "专",
+      "meaning": "吉田",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "田中",
+      "reading": "たなか",
+      "pos": "专",
+      "meaning": "田中",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "中村",
+      "reading": "なかむら",
+      "pos": "专",
+      "meaning": "中村",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "太郎",
+      "reading": "たろう",
+      "pos": "专",
+      "meaning": "太郎",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "金",
+      "reading": "キム",
+      "pos": "专",
+      "meaning": "金",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "デュポン",
+      "reading": null,
+      "pos": "专",
+      "meaning": "迪蓬",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "スミス",
+      "reading": null,
+      "pos": "专",
+      "meaning": "史密斯",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "ジョンソン",
+      "reading": null,
+      "pos": "专",
+      "meaning": "约翰逊",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "東京大学",
+      "reading": "とうきょうだいがく",
+      "pos": "专",
+      "meaning": "东京大学",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "北京大学",
+      "reading": "ペキンだいがく",
+      "pos": "专",
+      "meaning": "北京大学",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "JC企画",
+      "reading": "ジェーシーきかく",
+      "pos": "专",
+      "meaning": "JC策划公司",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "北京旅行社",
+      "reading": "ペキンりょこうしゃ",
+      "pos": "专",
+      "meaning": "北京旅行社",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "日中商事",
+      "reading": "にっちゅうしょうじ",
+      "pos": "专",
+      "meaning": "日中商社",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "こんにちは",
+      "reading": null,
+      "pos": null,
+      "meaning": "你好",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "すみません",
+      "reading": null,
+      "pos": null,
+      "meaning": "对不起，请问",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "どうぞ",
+      "reading": null,
+      "pos": null,
+      "meaning": "请",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "～お願いします",
+      "reading": "よろしくおねがいします",
+      "pos": null,
+      "meaning": "请多关照",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "はじめまして",
+      "reading": null,
+      "pos": null,
+      "meaning": "初次见面",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "こちらこそ",
+      "reading": null,
+      "pos": null,
+      "meaning": "我才要（请您～）",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "そうです",
+      "reading": null,
+      "pos": null,
+      "meaning": "是（这样）",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "ちがいます",
+      "reading": null,
+      "pos": null,
+      "meaning": "不是",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "分かりません",
+      "reading": "わかりません",
+      "pos": null,
+      "meaning": "不知道",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "どうもすみません",
+      "reading": null,
+      "pos": null,
+      "meaning": "实在对不起",
+      "page": 48,
+      "category": null
+    },
+    {
+      "word": "～さん／～ちゃん／～君",
+      "reading": null,
+      "pos": null,
+      "meaning": null,
+      "page": 48,
+      "category": null
     }
   ],
   "grammar_ids": [
