@@ -8,6 +8,11 @@
           "id": "lesson01",
           "file": "lesson01.json",
           "title": "第1课 李さんは中国人です"
+        },
+        {
+          "id": "lesson02",
+          "file": "lesson02.json",
+          "title": "第2课 これは本です"
         }
       ]
     }

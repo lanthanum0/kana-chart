@@ -1,0 +1,782 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册（第二版）",
+    "lesson": "第2课 これは本です（这是书）",
+    "pdf_pages": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      58
+    ],
+    "generated_at": "2026-12-16"
+  },
+  "dialogues": [
+    {
+      "id": "lesson2-d1",
+      "page": 49,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "これは本です。",
+          "zh": null,
+          "reading": "これはほんです",
+          "ruby": [
+            {
+              "base": "本",
+              "reading": "ほん"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "それはかばんですか。",
+          "zh": null,
+          "reading": "それはかばんですか",
+          "ruby": []
+        },
+        {
+          "speaker": null,
+          "jp": "あれはだれの傘ですか。",
+          "zh": null,
+          "reading": "あれはだれのかさですか",
+          "ruby": [
+            {
+              "base": "傘",
+              "reading": "かさ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "このカメラはスミスさんのです。",
+          "zh": null,
+          "reading": "このカメラはスミスさんのです",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson2-d2",
+      "page": 49,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "これはテレビですか。",
+          "zh": null,
+          "reading": "これはテレビですか",
+          "ruby": []
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ、それはテレビではありません。パソコンです。",
+          "zh": null,
+          "reading": "いいえ、それはテレビではありません。パソコンです",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson2-d3",
+      "page": 49,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "それは何ですか。",
+          "zh": null,
+          "reading": "それはなんですか",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なん"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "これは日本語の本です。",
+          "zh": null,
+          "reading": "これはにほんごのほんです",
+          "ruby": [
+            {
+              "base": "日本語",
+              "reading": "にほんご"
+            },
+            {
+              "base": "本",
+              "reading": "ほん"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson2-d4",
+      "page": 49,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "森さんのかばんはどれですか。",
+          "zh": null,
+          "reading": "もりさんのかばんはどれですか",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "あのかばんです。",
+          "zh": null,
+          "reading": "あのかばんです",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson2-d5",
+      "page": 49,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "そのノートはだれのですか。",
+          "zh": null,
+          "reading": "そのノートはだれのですか",
+          "ruby": []
+        },
+        {
+          "speaker": "乙",
+          "jp": "わたしのです。",
+          "zh": null,
+          "reading": "わたしのです",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson2-d6",
+      "page": 54,
+      "title": "应用课文 家族の写真",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "李さん、それは何ですか。",
+          "zh": null,
+          "reading": "りさん、それはなんですか",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "これですか。家族の写真です。",
+          "zh": null,
+          "reading": "これですか。かぞくのしゃしんです",
+          "ruby": [
+            {
+              "base": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "base": "写真",
+              "reading": "しゃしん"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "この方はどなたですか。",
+          "zh": null,
+          "reading": "このかたはどなたですか",
+          "ruby": [
+            {
+              "base": "方",
+              "reading": "かた"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "わたしの母です。",
+          "zh": null,
+          "reading": "わたしのははです",
+          "ruby": [
+            {
+              "base": "母",
+              "reading": "はは"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "お母さんはおいくつですか。",
+          "zh": null,
+          "reading": "おかあさんはおいくつですか",
+          "ruby": [
+            {
+              "base": "母",
+              "reading": "かあ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "52歳です。",
+          "zh": null,
+          "reading": "ごじゅうにさいです",
+          "ruby": [
+            {
+              "base": "52歳",
+              "reading": "ごじゅうにさい"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "小野さん、これ、どうぞ。",
+          "zh": null,
+          "reading": "おのさん、これ、どうぞ",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "えっ、何ですか。",
+          "zh": null,
+          "reading": "えっ、なんですか",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なん"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "お土産です。",
+          "zh": null,
+          "reading": "おみやげです",
+          "ruby": [
+            {
+              "base": "土産",
+              "reading": "みやげ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "わあ、シルクのハンカチですか。",
+          "zh": null,
+          "reading": "わあ、シルクのハンカチですか",
+          "ruby": []
+        },
+        {
+          "speaker": "李",
+          "jp": "ええ。スワトウのハンカチです。",
+          "zh": null,
+          "reading": "ええ。スワトウのハンカチです",
+          "ruby": []
+        },
+        {
+          "speaker": "李",
+          "jp": "中国の名産品です。",
+          "zh": null,
+          "reading": "ちゅうごくのめいさんひんです",
+          "ruby": [
+            {
+              "base": "中国",
+              "reading": "ちゅうごく"
+            },
+            {
+              "base": "名産品",
+              "reading": "めいさんひん"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "どうもありがとうございます。",
+          "zh": null,
+          "reading": "どうもありがとうございます",
+          "ruby": []
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 58,
+      "word": "本",
+      "reading": "ほん",
+      "pos": "名",
+      "meaning": "书",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "かばん",
+      "reading": "かばん",
+      "pos": "名",
+      "meaning": "包，公文包",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "ノート",
+      "reading": "ノート",
+      "pos": "名",
+      "meaning": "笔记本，本子",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "鉛筆",
+      "reading": "えんぴつ",
+      "pos": "名",
+      "meaning": "铅笔",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "傘",
+      "reading": "かさ",
+      "pos": "名",
+      "meaning": "伞",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "靴",
+      "reading": "くつ",
+      "pos": "名",
+      "meaning": "鞋",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "新聞",
+      "reading": "しんぶん",
+      "pos": "名",
+      "meaning": "报纸",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "雑誌",
+      "reading": "ざっし",
+      "pos": "名",
+      "meaning": "杂志",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "辞書",
+      "reading": "じしょ",
+      "pos": "名",
+      "meaning": "词典",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "カメラ",
+      "reading": "カメラ",
+      "pos": "名",
+      "meaning": "照相机",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "テレビ",
+      "reading": "テレビ",
+      "pos": "名",
+      "meaning": "电视机",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "パソコン",
+      "reading": "パソコン",
+      "pos": "名",
+      "meaning": "个人电脑",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "ラジオ",
+      "reading": "ラジオ",
+      "pos": "名",
+      "meaning": "收音机",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "電話",
+      "reading": "でんわ",
+      "pos": "名",
+      "meaning": "电话",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "机",
+      "reading": "つくえ",
+      "pos": "名",
+      "meaning": "桌子，书桌",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "いす",
+      "reading": "いす",
+      "pos": "名",
+      "meaning": "椅子",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "かぎ",
+      "reading": "かぎ",
+      "pos": "名",
+      "meaning": "钥匙，锁",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "時計",
+      "reading": "とけい",
+      "pos": "名",
+      "meaning": "钟，表",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "手帳",
+      "reading": "てちょう",
+      "pos": "名",
+      "meaning": "记事本",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "写真",
+      "reading": "しゃしん",
+      "pos": "名",
+      "meaning": "照片",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "車",
+      "reading": "くるま",
+      "pos": "名",
+      "meaning": "车",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "自転車",
+      "reading": "じてんしゃ",
+      "pos": "名",
+      "meaning": "自行车",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "お土産",
+      "reading": "おみやげ",
+      "pos": "名",
+      "meaning": "礼物",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "名産品",
+      "reading": "めいさんひん",
+      "pos": "名",
+      "meaning": "特产，名产",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "シルク",
+      "reading": "シルク",
+      "pos": "名",
+      "meaning": "丝绸",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "ハンカチ",
+      "reading": "ハンカチ",
+      "pos": "名",
+      "meaning": "手绢",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "会社",
+      "reading": "かいしゃ",
+      "pos": "名",
+      "meaning": "公司",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "方",
+      "reading": "かた",
+      "pos": "名",
+      "meaning": "（敬称）位，人",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "人",
+      "reading": "ひと",
+      "pos": "名",
+      "meaning": "人",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "家族",
+      "reading": "かぞく",
+      "pos": "名",
+      "meaning": "家人，家属",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "母",
+      "reading": "はは",
+      "pos": "名",
+      "meaning": "（我）母亲",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "お母さん",
+      "reading": "おかあさん",
+      "pos": "名",
+      "meaning": "母亲",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "日本語",
+      "reading": "にほんご",
+      "pos": "名",
+      "meaning": "日语",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "中国語",
+      "reading": "ちゅうごくご",
+      "pos": "名",
+      "meaning": "汉语，中文",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "これ",
+      "reading": "これ",
+      "pos": "代",
+      "meaning": "这，这个",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "それ",
+      "reading": "それ",
+      "pos": "代",
+      "meaning": "那，那个",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "あれ",
+      "reading": "あれ",
+      "pos": "代",
+      "meaning": "那，那个",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "どれ",
+      "reading": "どれ",
+      "pos": "疑",
+      "meaning": "哪个",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "何",
+      "reading": "なん",
+      "pos": "疑",
+      "meaning": "什么",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "だれ",
+      "reading": "だれ",
+      "pos": "疑",
+      "meaning": "谁",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "どなた",
+      "reading": "どなた",
+      "pos": "疑",
+      "meaning": "哪位",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "この",
+      "reading": "この",
+      "pos": "连体",
+      "meaning": "这，这个",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "その",
+      "reading": "その",
+      "pos": "连体",
+      "meaning": "那，那个",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "あの",
+      "reading": "あの",
+      "pos": "连体",
+      "meaning": "那，那个",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "どの",
+      "reading": "どの",
+      "pos": "连体",
+      "meaning": "哪个",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "えっ",
+      "reading": "えっ",
+      "pos": "叹",
+      "meaning": "啊",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "わあ",
+      "reading": "わあ",
+      "pos": "叹",
+      "meaning": "哇",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "ええ",
+      "reading": "ええ",
+      "pos": "叹",
+      "meaning": "（应答）嗯，是",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "長島",
+      "reading": "ながしま",
+      "pos": "专",
+      "meaning": "长岛",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "日本",
+      "reading": "にほん",
+      "pos": "专",
+      "meaning": "日本",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "スワトウ",
+      "reading": "スワトウ",
+      "pos": "专",
+      "meaning": "汕头",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "ロンドン",
+      "reading": "ロンドン",
+      "pos": "专",
+      "meaning": "伦敦",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "ありがとうございます",
+      "reading": "ありがとうございます",
+      "pos": null,
+      "meaning": "谢谢",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "おいくつ",
+      "reading": "おいくつ",
+      "pos": null,
+      "meaning": "多大",
+      "category": null
+    },
+    {
+      "page": 58,
+      "word": "何歳",
+      "reading": "なんさい",
+      "pos": null,
+      "meaning": "多大",
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "kore-sore-are",
+    "dare-nani-question",
+    "no-belonging",
+    "kono-sono-ano",
+    "dore-dono",
+    "numbers-below-100"
+  ],
+  "expression_ids": [
+    "polite-language-kata",
+    "asking-age",
+    "douzo",
+    "e-wa-interjection",
+    "hai-ee",
+    "loanwords",
+    "doumo-arigatou",
+    "kinship-terms"
+  ]
+}
