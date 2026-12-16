@@ -87,6 +87,8 @@
   }
   .cat-leaf:hover { background: #f3efe8; }
   .cat-leaf.active { color: var(--accent); font-weight: 600; }
+  .cat-group .cat-group > .cat-head { padding-left: 22px; }
+  .cat-group .cat-group > .cat-body > .cat-leaf { padding-left: 36px; }
 
   /* --- 对话学习视图 --- */
   .dlg-wrap { max-width: 680px; margin: 0 auto; }
@@ -108,14 +110,14 @@
   }
   .dlg-sec-title { font-size: 15px; font-weight: 700; }
   .dlg-sec-page { font-size: 12px; color: var(--muted); }
-  .row { display: flex; }
+  .row { display: flex; align-items: flex-end; gap: 8px; }
   .row.left { justify-content: flex-start; }
   .row.right { justify-content: flex-end; }
   .line-col { display: flex; flex-direction: column; max-width: 78%; }
   .row.left .line-col { align-items: flex-start; }
   .row.right .line-col { align-items: flex-end; }
-  .speaker { display: flex; align-items: center; gap: 5px; font-size: 11px; color: var(--muted); margin: 0 4px 3px; }
-  .avatar { width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; line-height: 1; flex-shrink: 0; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+  .speaker { font-size: 11px; color: var(--muted); margin: 0 4px 3px; }
+  .avatar { width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 15px; line-height: 1; flex-shrink: 0; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
   .bubble {
     max-width: 100%; padding: 10px 14px; border-radius: 16px; font-size: 15px; cursor: pointer;
     line-height: 1.7; position: relative; box-shadow: 0 1px 2px rgba(0,0,0,.06);
@@ -170,6 +172,31 @@
     padding: 8px 10px; cursor: pointer;
   }
   .dlg-menu button:hover { background: rgba(255,255,255,.08); }
+
+  /* --- 单词视图 --- */
+  .word-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+  }
+  .wcard {
+    position: relative; padding: 0; border: 1px solid var(--line); border-radius: 14px;
+    background: var(--card-bg); cursor: pointer; font: inherit;
+    perspective: 700px; -webkit-perspective: 700px;
+    min-height: 120px; width: 100%;
+    box-shadow: 0 1px 2px rgba(0,0,0,.05);
+    transition: box-shadow .2s, transform .2s, border-color .2s;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none; -webkit-user-select: none; user-select: none;
+    touch-action: manipulation;
+  }
+  .wcard:hover { box-shadow: 0 7px 20px rgba(0,0,0,.11); transform: translateY(-2px); border-color: #d9cfc0; }
+  .wcard.is-flipped .card-inner { transform: rotateY(180deg); }
+  .wcard .face { padding: 12px; }
+  .w-main { font-size: 19px; font-weight: 700; color: var(--accent); line-height: 1.3; text-align: center; word-break: break-word; }
+  .w-reading { font-size: 14px; color: #2273a3; margin-bottom: 6px; }
+  .w-meaning { font-size: 15px; font-weight: 600; color: var(--ink); text-align: center; line-height: 1.4; word-break: break-word; }
+  .w-pos { margin-top: 7px; font-size: 10px; color: var(--muted); background: #f0ece3; padding: 2px 9px; border-radius: 999px; }
 
   .wrap { max-width: 760px; margin: 0 auto; }
 
@@ -363,6 +390,18 @@
     </div>
   </div>
   <div id="lessonBody"><div class="dlg-empty">加载教材数据中…</div></div>
+</div>
+</div>
+
+<div class="view" id="view-words">
+<div class="wrap">
+  <header class="dlg-head">
+    <div class="dlg-crumb" id="wordCrumb"></div>
+    <div class="dlg-title" id="wordTitle"></div>
+    <div class="dlg-meta" id="wordMeta"></div>
+  </header>
+  <div id="wordBody"><div class="dlg-empty">加载教材数据中…</div></div>
+  <p class="hint">单击卡片：单词 ↔ 读音 · 释义</p>
 </div>
 </div>
 </main>
@@ -615,9 +654,10 @@ backdrop.addEventListener("click", closeSidebar);
 
 const navItems = document.querySelectorAll(".nav-item");
 function showView(name) {
+  const navName = name === "words" ? "dialogue" : name;
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + name));
-  navItems.forEach((n) => n.classList.toggle("active", n.dataset.view === name));
-  document.getElementById("navCatalog").classList.toggle("show", name === "dialogue");
+  navItems.forEach((n) => n.classList.toggle("active", n.dataset.view === navName));
+  document.getElementById("navCatalog").classList.toggle("show", name === "dialogue" || name === "words");
   closeSidebar();
 }
 navItems.forEach((n) => n.addEventListener("click", () => navigate(n.dataset.view)));
@@ -662,6 +702,7 @@ const grammarMap = {};
 const lessonMap = {};
 let catalogData = null;
 let currentLessonId = null;
+let currentWordsId = null;
 let analysisTarget = null; // 长按/右键「解析」所作用的气泡
 
 function escapeHtml(s) {
@@ -701,25 +742,130 @@ function renderCatalog() {
     const tbBody = document.createElement("div");
     tbBody.className = "cat-body";
     tb.lessons.forEach((ls) => {
-      const leaf = document.createElement("button");
-      leaf.className = "cat-leaf";
-      leaf.textContent = ls.title;
-      leaf.dataset.lesson = ls.id;
-      leaf.addEventListener("click", () => navigate("dialogue", ls.id));
-      tbBody.appendChild(leaf);
+      const lsGroup = document.createElement("div");
+      lsGroup.className = "cat-group open";
+      const lsHead = document.createElement("button");
+      lsHead.className = "cat-head";
+      lsHead.textContent = ls.title;
+      lsHead.addEventListener("click", () => lsGroup.classList.toggle("open"));
+      lsGroup.appendChild(lsHead);
+
+      const lsBody = document.createElement("div");
+      lsBody.className = "cat-body";
+
+      const dlgLeaf = document.createElement("button");
+      dlgLeaf.className = "cat-leaf";
+      dlgLeaf.textContent = "对话学习";
+      dlgLeaf.dataset.lesson = ls.id;
+      dlgLeaf.dataset.mode = "dialogue";
+      dlgLeaf.addEventListener("click", () => navigate("dialogue", ls.id));
+      lsBody.appendChild(dlgLeaf);
+
+      const num = (ls.title.match(/第\d+课/) || ["单词"])[0];
+      const wordLeaf = document.createElement("button");
+      wordLeaf.className = "cat-leaf";
+      wordLeaf.textContent = num + "·单词";
+      wordLeaf.dataset.lesson = ls.id;
+      wordLeaf.dataset.mode = "words";
+      wordLeaf.addEventListener("click", () => navigate("words", ls.id));
+      lsBody.appendChild(wordLeaf);
+
+      lsGroup.appendChild(lsBody);
+      tbBody.appendChild(lsGroup);
     });
     tbGroup.appendChild(tbBody);
     catEl.appendChild(tbGroup);
   });
 }
 
+function markActiveLeaf(lessonId, mode) {
+  document.querySelectorAll(".cat-leaf").forEach((l) =>
+    l.classList.toggle("active", l.dataset.lesson === lessonId && l.dataset.mode === mode));
+}
+
 function loadLesson(lessonId) {
   currentLessonId = lessonId;
   closeAnalysisMenu();
-  document.querySelectorAll(".cat-leaf").forEach((l) =>
-    l.classList.toggle("active", l.dataset.lesson === lessonId));
+  markActiveLeaf(lessonId, "dialogue");
   renderLesson();
   showView("dialogue");
+}
+
+function loadWords(lessonId) {
+  currentWordsId = lessonId;
+  closeAnalysisMenu();
+  markActiveLeaf(lessonId, "words");
+  renderWords(lessonId);
+  showView("words");
+}
+
+function renderWords(lessonId) {
+  const lesson = lessonMap[lessonId];
+  const tb = catalogData.textbooks.find((t) => t.lessons.some((l) => l.id === lessonId));
+  const words = lesson.words || [];
+
+  document.getElementById("wordCrumb").textContent = tb ? tb.title : "";
+  document.getElementById("wordTitle").textContent = (lesson.meta.lesson || "") + " · 单词";
+  document.getElementById("wordMeta").textContent = "共 " + words.length + " 个单词";
+
+  const body = document.getElementById("wordBody");
+  body.innerHTML = "";
+  if (!words.length) {
+    const e = document.createElement("div");
+    e.className = "dlg-empty";
+    e.textContent = "该课暂无单词";
+    body.appendChild(e);
+    return;
+  }
+  const grid = document.createElement("div");
+  grid.className = "word-grid";
+  words.forEach((w) => grid.appendChild(makeWordCard(w)));
+  body.appendChild(grid);
+}
+
+function makeWordCard(w) {
+  const card = document.createElement("button");
+  card.type = "button";
+  card.className = "wcard";
+
+  const inner = document.createElement("span");
+  inner.className = "card-inner";
+
+  const front = document.createElement("span");
+  front.className = "face face-front";
+  const wMain = document.createElement("span");
+  wMain.className = "w-main";
+  wMain.textContent = w.word;
+  front.appendChild(wMain);
+  if (w.pos) {
+    const pos = document.createElement("span");
+    pos.className = "w-pos";
+    pos.textContent = w.pos;
+    front.appendChild(pos);
+  }
+
+  const back = document.createElement("span");
+  back.className = "face face-back";
+  const reading = document.createElement("span");
+  reading.className = "w-reading";
+  reading.textContent = w.reading || "";
+  back.appendChild(reading);
+  const meaning = document.createElement("span");
+  meaning.className = "w-meaning";
+  meaning.textContent = w.meaning || "";
+  back.appendChild(meaning);
+  if (w.pos) {
+    const pos2 = document.createElement("span");
+    pos2.className = "w-pos";
+    pos2.textContent = w.pos;
+    back.appendChild(pos2);
+  }
+
+  inner.append(front, back);
+  card.appendChild(inner);
+
+  card.addEventListener("click", () => card.classList.toggle("is-flipped"));
+  return card;
 }
 
 function renderLesson() {
@@ -783,22 +929,16 @@ function speakerAvatar(speaker) {
 function renderLine(line, sec, side) {
   const row = document.createElement("div");
   row.className = "row " + (side || "left");
+
   const col = document.createElement("div");
   col.className = "line-col";
   if (line.speaker) {
-    const sp = document.createElement("div");
-    sp.className = "speaker";
-    const av = document.createElement("span");
-    av.className = "avatar";
-    const a = speakerAvatar(line.speaker);
-    av.style.background = a.color;
-    av.textContent = a.icon;
-    const nm = document.createElement("span");
+    const nm = document.createElement("div");
+    nm.className = "speaker";
     nm.textContent = line.speaker;
-    sp.appendChild(av);
-    sp.appendChild(nm);
-    col.appendChild(sp);
+    col.appendChild(nm);
   }
+
   const bubble = document.createElement("div");
   bubble.className = "bubble";
   bubble._line = line;
@@ -807,7 +947,19 @@ function renderLine(line, sec, side) {
   renderBubble(bubble);
   attachBubbleGestures(bubble);
   col.appendChild(bubble);
-  row.appendChild(col);
+
+  if (line.speaker) {
+    const av = document.createElement("span");
+    av.className = "avatar";
+    const a = speakerAvatar(line.speaker);
+    av.style.background = a.color;
+    av.textContent = a.icon;
+    if (side === "right") { row.appendChild(col); row.appendChild(av); }
+    else { row.appendChild(av); row.appendChild(col); }
+  } else {
+    row.appendChild(col);
+  }
+
   return row;
 }
 
@@ -1062,6 +1214,7 @@ function attachBubbleGestures(bubble) {
 function parseRoute() {
   const parts = location.hash.replace(/^#/, "").split("/").filter(Boolean);
   if (parts[0] === "dialogue") return { view: "dialogue", lessonId: parts[1] || null };
+  if (parts[0] === "words") return { view: "words", lessonId: parts[1] || null };
   return { view: "kana", lessonId: null };
 }
 
@@ -1087,6 +1240,15 @@ function applyRoute() {
       else showView("dialogue");
     } else {
       showView("dialogue");
+    }
+  } else if (r.view === "words") {
+    let id = r.lessonId;
+    if (!id || !lessonMap[id]) id = firstLessonId();
+    if (id && lessonMap[id]) {
+      if (currentWordsId !== id) loadWords(id);
+      else showView("words");
+    } else {
+      showView("words");
     }
   } else {
     showView("kana");
