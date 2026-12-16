@@ -111,8 +111,13 @@
   .row { display: flex; }
   .row.left { justify-content: flex-start; }
   .row.right { justify-content: flex-end; }
+  .line-col { display: flex; flex-direction: column; max-width: 78%; }
+  .row.left .line-col { align-items: flex-start; }
+  .row.right .line-col { align-items: flex-end; }
+  .speaker { display: flex; align-items: center; gap: 5px; font-size: 11px; color: var(--muted); margin: 0 4px 3px; }
+  .avatar { width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; line-height: 1; flex-shrink: 0; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
   .bubble {
-    max-width: 78%; padding: 10px 14px; border-radius: 16px; font-size: 15px; cursor: pointer;
+    max-width: 100%; padding: 10px 14px; border-radius: 16px; font-size: 15px; cursor: pointer;
     line-height: 1.7; position: relative; box-shadow: 0 1px 2px rgba(0,0,0,.06);
     word-break: break-word; -webkit-tap-highlight-color: transparent;
     -webkit-touch-callout: none; user-select: none; touch-action: manipulation;
@@ -747,7 +752,14 @@ function renderDialogueSection(d) {
 
   const chat = document.createElement("div");
   chat.className = "chat";
-  d.lines.forEach((line) => chat.appendChild(renderLine(line, sec)));
+  // 按首次出现顺序分配左右：第一个说话人在左，其余说话人在右
+  const sides = new Map();
+  d.lines.forEach((line) => {
+    if (line.speaker != null && !sides.has(line.speaker)) {
+      sides.set(line.speaker, sides.size === 0 ? "left" : "right");
+    }
+  });
+  d.lines.forEach((line) => chat.appendChild(renderLine(line, sec, sides.get(line.speaker) || "left")));
   sec.appendChild(chat);
 
   const panel = document.createElement("div");
@@ -758,9 +770,35 @@ function renderDialogueSection(d) {
   return sec;
 }
 
-function renderLine(line, sec) {
+const AVATAR_ICONS = ["🐱","🐶","🦊","🐰","🐻","🐼","🐨","🦁","🐯","🐸","🐵","🐷","🐹","🐭","🦉","🐙"];
+const AVATAR_COLORS = ["#e57373","#64b5f6","#81c784","#ffb74d","#ba68c8","#4db6ac","#f06292","#7986cb","#4fc3f7","#aed581","#ff8a65","#9575cd"];
+function speakerAvatar(speaker) {
+  let h = 0;
+  for (let i = 0; i < speaker.length; i++) h = (h * 31 + speaker.charCodeAt(i)) >>> 0;
+  const icon = AVATAR_ICONS[h % AVATAR_ICONS.length];
+  const color = AVATAR_COLORS[Math.floor(h / AVATAR_ICONS.length) % AVATAR_COLORS.length];
+  return { icon, color };
+}
+
+function renderLine(line, sec, side) {
   const row = document.createElement("div");
-  row.className = "row " + (line.speaker === "乙" ? "right" : "left");
+  row.className = "row " + (side || "left");
+  const col = document.createElement("div");
+  col.className = "line-col";
+  if (line.speaker) {
+    const sp = document.createElement("div");
+    sp.className = "speaker";
+    const av = document.createElement("span");
+    av.className = "avatar";
+    const a = speakerAvatar(line.speaker);
+    av.style.background = a.color;
+    av.textContent = a.icon;
+    const nm = document.createElement("span");
+    nm.textContent = line.speaker;
+    sp.appendChild(av);
+    sp.appendChild(nm);
+    col.appendChild(sp);
+  }
   const bubble = document.createElement("div");
   bubble.className = "bubble";
   bubble._line = line;
@@ -768,7 +806,8 @@ function renderLine(line, sec) {
   bubble._st = { zh: false, ruby: false, grammar: false };
   renderBubble(bubble);
   attachBubbleGestures(bubble);
-  row.appendChild(bubble);
+  col.appendChild(bubble);
+  row.appendChild(col);
   return row;
 }
 
