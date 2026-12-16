@@ -310,6 +310,10 @@
   .word:last-child { border-bottom: none; }
   .word .jp { font-weight: 600; white-space: nowrap; }
   .word .zh { color: #c9c7d6; text-align: right; }
+  .ex-row { padding: 5px 0; border-bottom: 1px dashed rgba(255,255,255,.09); }
+  .ex-row:last-child { border-bottom: none; }
+  .ex-row .jp { display: block; font-weight: 600; line-height: 1.4; }
+  .ex-row .zh { display: block; color: #c9c7d6; font-size: 12px; margin-top: 2px; line-height: 1.45; }
   .empty { color: #8f8da0; font-size: 12px; }
   .note {
     margin-top: 11px; padding: 8px 10px; background: rgba(255,255,255,.06);
@@ -400,7 +404,7 @@
     <div class="dlg-meta" id="wordMeta"></div>
   </header>
   <div id="wordBody"><div class="dlg-empty">加载教材数据中…</div></div>
-  <p class="hint">单击卡片：单词 ↔ 读音 · 释义</p>
+  <p class="hint">单击卡片：单词 ↔ 读音 · 释义　·　右键/长按：查看例句</p>
 </div>
 </div>
 </main>
@@ -700,6 +704,7 @@ chart.appendChild(special);
 const grammarMap = {};
 const lessonMap = {};
 let catalogData = null;
+let expressionList = [];
 let currentLessonId = null;
 let currentWordsId = null;
 let analysisTarget = null; // 长按/右键「解析」所作用的气泡
@@ -709,13 +714,16 @@ function escapeHtml(s) {
 }
 
 async function loadTextbookData() {
-  const [catRes, gramRes] = await Promise.all([
+  const [catRes, gramRes, exprRes] = await Promise.all([
     fetch("jp-textbook-json/catalog.json"),
-    fetch("jp-textbook-json/grammar.json")
+    fetch("jp-textbook-json/grammar.json"),
+    fetch("jp-textbook-json/expressions.json")
   ]);
   catalogData = await catRes.json();
   const gram = await gramRes.json();
   gram.grammar.forEach((g) => { grammarMap[g.id] = g; });
+  const expr = await exprRes.json();
+  expressionList = expr.expressions || [];
 
   const lessons = catalogData.textbooks.flatMap((t) => t.lessons);
   await Promise.all(lessons.map(async (l) => {
@@ -822,6 +830,48 @@ function renderWords(lessonId) {
   body.appendChild(grid);
 }
 
+function normStr(s) { return (s || "").replace(/\s+/g, ""); }
+
+function expressionsForWord(w) {
+  const nw = normStr(w.word);
+  const out = [];
+  expressionList.forEach((e) => {
+    const title = normStr(e.title);
+    const hits = (e.hit_words || []).map(normStr).filter(Boolean);
+    if (title === nw || hits.some((h) => nw.includes(h) || h.includes(nw))) out.push(e);
+  });
+  return out;
+}
+
+function openWordPopup(w, x, y) {
+  const exprs = expressionsForWord(w);
+  const examples = [];
+  exprs.forEach((e) => (e.examples || []).forEach((ex) => examples.push(ex)));
+
+  let html = `<div class="pop-head"><span class="pop-kana">${escapeHtml(w.word)}</span>` +
+    (w.reading ? `<span class="pop-roma">${escapeHtml(w.reading)}</span>` : "") + `</div>`;
+
+  html += `<div class="sec sec-h"><div class="sec-title">例句</div>` +
+    (examples.length
+      ? examples.map((ex) => `<div class="ex-row"><span class="jp">${escapeHtml(ex.jp)}</span><span class="zh">${escapeHtml(ex.zh)}</span></div>`).join("")
+      : `<div class="empty">该词暂无例句</div>`) +
+    `</div>`;
+
+  exprs.forEach((e) => { if (e.explanation) html += `<div class="note">${escapeHtml(e.explanation)}</div>`; });
+
+  popup.innerHTML = html;
+  popup.hidden = false;
+
+  const pw = popup.offsetWidth, ph = popup.offsetHeight, pad = 10;
+  let left = x + 14, top = y + 14;
+  if (left + pw > window.innerWidth - pad) left = x - pw - 14;
+  if (top + ph > window.innerHeight - pad) top = window.innerHeight - ph - pad;
+  if (left < pad) left = pad;
+  if (top < pad) top = pad;
+  popup.style.left = left + "px";
+  popup.style.top = top + "px";
+}
+
 function makeWordCard(w) {
   const card = document.createElement("button");
   card.type = "button";
@@ -863,7 +913,43 @@ function makeWordCard(w) {
   inner.append(front, back);
   card.appendChild(inner);
 
-  card.addEventListener("click", () => card.classList.toggle("is-flipped"));
+  let pressTimer = null, suppressClick = false, pressX = 0, pressY = 0;
+
+  card.addEventListener("click", () => {
+    if (suppressClick) { suppressClick = false; return; }
+    card.classList.toggle("is-flipped");
+  });
+
+  card.addEventListener("contextmenu", (e) => {
+    e.preventDefault(); e.stopPropagation();
+    if (pressTimer) { clearTimeout(pressTimer); pressTimer = null; }
+    if (!suppressClick) openWordPopup(w, e.clientX, e.clientY);
+    suppressClick = true;
+  });
+
+  card.addEventListener("pointerdown", (e) => {
+    suppressClick = false;
+    if (e.pointerType !== "touch") return;
+    pressX = e.clientX; pressY = e.clientY;
+    pressTimer = setTimeout(() => {
+      pressTimer = null;
+      suppressClick = true;
+      openWordPopup(w, pressX, pressY);
+    }, 500);
+  });
+
+  card.addEventListener("pointermove", (e) => {
+    if (!pressTimer) return;
+    if (Math.abs(e.clientX - pressX) > 10 || Math.abs(e.clientY - pressY) > 10) {
+      clearTimeout(pressTimer); pressTimer = null;
+    }
+  });
+
+  const cancelPress = () => { if (pressTimer) { clearTimeout(pressTimer); pressTimer = null; } };
+  card.addEventListener("pointerup", cancelPress);
+  card.addEventListener("pointercancel", cancelPress);
+  card.addEventListener("pointerleave", cancelPress);
+
   return card;
 }
 
