@@ -22,40 +22,44 @@
         {
           "speaker": null,
           "jp": "これは本です。",
-          "zh": null,
+          "zh": "这是书。",
           "reading": "これはほんです",
           "ruby": [
             {
               "base": "本",
               "reading": "ほん"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": null,
           "jp": "それはかばんですか。",
-          "zh": null,
+          "zh": "那是包吗？",
           "reading": "それはかばんですか",
-          "ruby": []
+          "ruby": [],
+          "zh_source": "ai"
         },
         {
           "speaker": null,
           "jp": "あれはだれの傘ですか。",
-          "zh": null,
+          "zh": "那是谁的伞？",
           "reading": "あれはだれのかさですか",
           "ruby": [
             {
               "base": "傘",
               "reading": "かさ"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": null,
           "jp": "このカメラはスミスさんのです。",
-          "zh": null,
+          "zh": "这个照相机是史密斯先生的。",
           "reading": "このカメラはスミスさんのです",
-          "ruby": []
+          "ruby": [],
+          "zh_source": "ai"
         }
       ]
     },
@@ -67,16 +71,18 @@
         {
           "speaker": "甲",
           "jp": "これはテレビですか。",
-          "zh": null,
+          "zh": "这是电视机吗？",
           "reading": "これはテレビですか",
-          "ruby": []
+          "ruby": [],
+          "zh_source": "ai"
         },
         {
           "speaker": "乙",
           "jp": "いいえ、それはテレビではありません。パソコンです。",
-          "zh": null,
+          "zh": "不，那不是电视机，是电脑。",
           "reading": "いいえ、それはテレビではありません。パソコンです",
-          "ruby": []
+          "ruby": [],
+          "zh_source": "ai"
         }
       ]
     },
@@ -88,19 +94,20 @@
         {
           "speaker": "甲",
           "jp": "それは何ですか。",
-          "zh": null,
+          "zh": "那是什么？",
           "reading": "それはなんですか",
           "ruby": [
             {
               "base": "何",
               "reading": "なん"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "乙",
           "jp": "これは日本語の本です。",
-          "zh": null,
+          "zh": "这是日语书。",
           "reading": "これはにほんごのほんです",
           "ruby": [
             {
@@ -111,7 +118,8 @@
               "base": "本",
               "reading": "ほん"
             }
-          ]
+          ],
+          "zh_source": "ai"
         }
       ]
     },
@@ -123,21 +131,23 @@
         {
           "speaker": "甲",
           "jp": "森さんのかばんはどれですか。",
-          "zh": null,
+          "zh": "森先生的包是哪一个？",
           "reading": "もりさんのかばんはどれですか",
           "ruby": [
             {
               "base": "森",
               "reading": "もり"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "乙",
           "jp": "あのかばんです。",
-          "zh": null,
+          "zh": "是那个包。",
           "reading": "あのかばんです",
-          "ruby": []
+          "ruby": [],
+          "zh_source": "ai"
         }
       ]
     },
@@ -149,16 +159,18 @@
         {
           "speaker": "甲",
           "jp": "そのノートはだれのですか。",
-          "zh": null,
+          "zh": "那个笔记本是谁的？",
           "reading": "そのノートはだれのですか",
-          "ruby": []
+          "ruby": [],
+          "zh_source": "ai"
         },
         {
           "speaker": "乙",
           "jp": "わたしのです。",
-          "zh": null,
+          "zh": "是我的。",
           "reading": "わたしのです",
-          "ruby": []
+          "ruby": [],
+          "zh_source": "ai"
         }
       ]
     },
@@ -170,19 +182,20 @@
         {
           "speaker": "小野",
           "jp": "李さん、それは何ですか。",
-          "zh": null,
+          "zh": "小李，那是什么？",
           "reading": "りさん、それはなんですか",
           "ruby": [
             {
               "base": "李",
               "reading": "り"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "李",
           "jp": "これですか。家族の写真です。",
-          "zh": null,
+          "zh": "这个吗？是我家人的照片。",
           "reading": "これですか。かぞくのしゃしんです",
           "ruby": [
             {
@@ -193,110 +206,120 @@
               "base": "写真",
               "reading": "しゃしん"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "小野",
           "jp": "この方はどなたですか。",
-          "zh": null,
+          "zh": "这位是谁？",
           "reading": "このかたはどなたですか",
           "ruby": [
             {
               "base": "方",
               "reading": "かた"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "李",
           "jp": "わたしの母です。",
-          "zh": null,
+          "zh": "是我的母亲。",
           "reading": "わたしのははです",
           "ruby": [
             {
               "base": "母",
               "reading": "はは"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "小野",
           "jp": "お母さんはおいくつですか。",
-          "zh": null,
+          "zh": "你母亲多大年纪了？",
           "reading": "おかあさんはおいくつですか",
           "ruby": [
             {
               "base": "母",
               "reading": "かあ"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "李",
           "jp": "52歳です。",
-          "zh": null,
+          "zh": "52岁。",
           "reading": "ごじゅうにさいです",
           "ruby": [
             {
               "base": "52歳",
               "reading": "ごじゅうにさい"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "李",
           "jp": "小野さん、これ、どうぞ。",
-          "zh": null,
+          "zh": "小野女士，这个请收下。",
           "reading": "おのさん、これ、どうぞ",
           "ruby": [
             {
               "base": "小野",
               "reading": "おの"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "小野",
           "jp": "えっ、何ですか。",
-          "zh": null,
+          "zh": "咦，是什么？",
           "reading": "えっ、なんですか",
           "ruby": [
             {
               "base": "何",
               "reading": "なん"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "李",
           "jp": "お土産です。",
-          "zh": null,
+          "zh": "是礼物。",
           "reading": "おみやげです",
           "ruby": [
             {
               "base": "土産",
               "reading": "みやげ"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "小野",
           "jp": "わあ、シルクのハンカチですか。",
-          "zh": null,
+          "zh": "哇，是真丝手绢啊。",
           "reading": "わあ、シルクのハンカチですか",
-          "ruby": []
+          "ruby": [],
+          "zh_source": "ai"
         },
         {
           "speaker": "李",
           "jp": "ええ。スワトウのハンカチです。",
-          "zh": null,
+          "zh": "嗯，是汕头的手绢。",
           "reading": "ええ。スワトウのハンカチです",
-          "ruby": []
+          "ruby": [],
+          "zh_source": "ai"
         },
         {
           "speaker": "李",
           "jp": "中国の名産品です。",
-          "zh": null,
+          "zh": "是中国的名特产。",
           "reading": "ちゅうごくのめいさんひんです",
           "ruby": [
             {
@@ -307,14 +330,16 @@
               "base": "名産品",
               "reading": "めいさんひん"
             }
-          ]
+          ],
+          "zh_source": "ai"
         },
         {
           "speaker": "小野",
           "jp": "どうもありがとうございます。",
-          "zh": null,
+          "zh": "非常感谢。",
           "reading": "どうもありがとうございます",
-          "ruby": []
+          "ruby": [],
+          "zh_source": "ai"
         }
       ]
     }

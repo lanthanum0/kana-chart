@@ -129,6 +129,11 @@
   .bubble rt { font-size: .6em; color: #8a8a94; }
   @keyframes flipIn { from { transform: perspective(600px) rotateY(-70deg); opacity: 0; } to { transform: none; opacity: 1; } }
   .bubble.flip { animation: flipIn .3s ease; }
+  .zh-ai-badge {
+    display: inline-block; margin-left: 8px; padding: 1px 6px;
+    font-size: 10px; line-height: 1.5; color: #9a6b1f;
+    background: rgba(154,107,31,.12); border-radius: 6px; vertical-align: middle;
+  }
   .gram-hl {
     background: #ffe08a; border-radius: 5px; padding: 0 2px; cursor: pointer;
     box-shadow: 0 0 0 1px #f4c94f inset;
@@ -1050,8 +1055,18 @@ function renderBubble(bubble) {
   const selGid = selEl ? selEl.dataset.gid : null;
 
   if (st.zh) {
-    bubble.textContent = line.zh;
+    bubble.textContent = "";
     bubble.classList.add("flip");
+    const zhText = document.createElement("span");
+    zhText.className = "zh-text";
+    zhText.textContent = line.zh || "";
+    bubble.appendChild(zhText);
+    if (line.zh_source === "ai") {
+      const badge = document.createElement("span");
+      badge.className = "zh-ai-badge";
+      badge.textContent = "AI译";
+      bubble.appendChild(badge);
+    }
     if (selGid) closeGrammarPanel(sec);
     return;
   }
