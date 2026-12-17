@@ -70,6 +70,7 @@
   .nav-section { font-size: 11px; letter-spacing: 1px; color: var(--muted); padding: 12px 12px 4px; text-transform: uppercase; }
   .nav-catalog { display: none; padding-left: 6px; margin-left: 12px; border-left: 1px solid var(--line); }
   .nav-catalog.show { display: block; }
+  .nav-item.sub { font-size: 13px; padding: 9px 12px; }
   .cat-head {
     width: 100%; text-align: left; font: inherit; font-size: 13px; color: var(--ink);
     background: transparent; border: none; border-radius: 10px; cursor: pointer;
@@ -353,7 +354,9 @@
   <nav class="nav">
     <div class="nav-section">视图</div>
     <button class="nav-item active" data-view="kana">五十音図</button>
-    <button class="nav-item" data-view="alphabet">英文字母</button>
+    <div class="nav-catalog show" id="kanaCatalog">
+      <button class="nav-item sub" data-view="alphabet">英文字母</button>
+    </div>
     <button class="nav-item" data-view="dialogue" id="dialogueNav">标准日本语·对话学习</button>
     <div class="nav-catalog" id="navCatalog">
       <div id="catalog"></div>
@@ -683,6 +686,7 @@ function showView(name) {
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + name));
   navItems.forEach((n) => n.classList.toggle("active", n.dataset.view === navName));
   document.getElementById("navCatalog").classList.toggle("show", name === "dialogue" || name === "words");
+  document.getElementById("kanaCatalog").classList.toggle("show", name === "kana" || name === "alphabet");
   closeSidebar();
 }
 navItems.forEach((n) => n.addEventListener("click", () => navigate(n.dataset.view)));
