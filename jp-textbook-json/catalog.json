@@ -18,6 +18,11 @@
           "id": "lesson03",
           "file": "lesson03.json",
           "title": "第3课 ここはデパートです"
+        },
+        {
+          "id": "lesson04",
+          "file": "lesson04.json",
+          "title": "第4课 部屋に机といすがあります"
         }
       ]
     }

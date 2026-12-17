@@ -1,0 +1,922 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册（第二版）",
+    "lesson": "第4课 部屋に机といすがあります（房间里有桌子和椅子）",
+    "pdf_pages": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      78
+    ],
+    "generated_at": "2026-12-17"
+  },
+  "dialogues": [
+    {
+      "id": "lesson4-d1",
+      "page": 69,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "部屋に机といすがあります。",
+          "zh": "房间里有桌子和椅子。",
+          "zh_source": "ai",
+          "reading": "へやにつくえといすがあります",
+          "ruby": [
+            {
+              "base": "部屋",
+              "reading": "へや"
+            },
+            {
+              "base": "机",
+              "reading": "つくえ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "机の上に猫がいます。",
+          "zh": "桌子上有只猫。",
+          "zh_source": "ai",
+          "reading": "つくえのうえにねこがいます",
+          "ruby": [
+            {
+              "base": "机",
+              "reading": "つくえ"
+            },
+            {
+              "base": "上",
+              "reading": "うえ"
+            },
+            {
+              "base": "猫",
+              "reading": "ねこ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "売店は駅の外にあります。",
+          "zh": "小卖部在车站外面。",
+          "zh_source": "ai",
+          "reading": "ばいてんはえきのそとにあります",
+          "ruby": [
+            {
+              "base": "売店",
+              "reading": "ばいてん"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            },
+            {
+              "base": "外",
+              "reading": "そと"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "吉田さんは庭にいます。",
+          "zh": "吉田先生在院子里。",
+          "zh_source": "ai",
+          "reading": "よしださんはにわにいます",
+          "ruby": [
+            {
+              "base": "吉田",
+              "reading": "よしだ"
+            },
+            {
+              "base": "庭",
+              "reading": "にわ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson4-d2",
+      "page": 69,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "その箱の中に何がありますか。",
+          "zh": "那个盒子里有什么？",
+          "zh_source": "ai",
+          "reading": "そのはこのなかになにがありますか",
+          "ruby": [
+            {
+              "base": "箱",
+              "reading": "はこ"
+            },
+            {
+              "base": "中",
+              "reading": "なか"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "時計と眼鏡があります。",
+          "zh": "有表和眼镜。",
+          "zh_source": "ai",
+          "reading": "とけいとめがねがあります",
+          "ruby": [
+            {
+              "base": "時計",
+              "reading": "とけい"
+            },
+            {
+              "base": "眼鏡",
+              "reading": "めがね"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson4-d3",
+      "page": 69,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "部屋にだれがいますか。",
+          "zh": "房间里有谁？",
+          "zh_source": "ai",
+          "reading": "へやにだれがいますか",
+          "ruby": [
+            {
+              "base": "部屋",
+              "reading": "へや"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "だれもいません。",
+          "zh": "谁也没有。",
+          "zh_source": "ai",
+          "reading": "だれもいません",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson4-d4",
+      "page": 69,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "小野さんの家はどこにありますか。",
+          "zh": "小野女士的家在哪里？",
+          "zh_source": "ai",
+          "reading": "おのさんのいえはどこにありますか",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "家",
+              "reading": "いえ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "横浜にあります。",
+          "zh": "在横滨。",
+          "zh_source": "ai",
+          "reading": "よこはまにあります",
+          "ruby": [
+            {
+              "base": "横浜",
+              "reading": "よこはま"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson4-d5",
+      "page": 69,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "あそこに犬がいますね。",
+          "zh": "那里有条狗啊。",
+          "zh_source": "ai",
+          "reading": "あそこにいぬがいますね",
+          "ruby": [
+            {
+              "base": "犬",
+              "reading": "いぬ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ、わたしの犬です。",
+          "zh": "是啊，是我的狗。",
+          "zh_source": "ai",
+          "reading": "ええ、わたしのいぬです",
+          "ruby": [
+            {
+              "base": "犬",
+              "reading": "いぬ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson4-d6",
+      "page": 74,
+      "title": "应用课文 会社の場所",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "小野さん、会社はどこにありますか。",
+          "zh": "小野女士，公司在哪里？",
+          "zh_source": "ai",
+          "reading": "おのさん、かいしゃはどこにありますか",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええと、ここです。",
+          "zh": "嗯……在这里。",
+          "zh_source": "ai",
+          "reading": "ええと、ここです",
+          "ruby": []
+        },
+        {
+          "speaker": "李",
+          "jp": "近くに駅がありますか。",
+          "zh": "附近有车站吗？",
+          "zh_source": "ai",
+          "reading": "ちかくにえきがありますか",
+          "ruby": [
+            {
+              "base": "近",
+              "reading": "ちか"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ。JRと地下鉄の駅があります。",
+          "zh": "有。有JR和地铁的车站。",
+          "zh_source": "ai",
+          "reading": "ええ。ジェーアールとちかてつのえきがあります",
+          "ruby": [
+            {
+              "base": "JR",
+              "reading": "ジェーアール"
+            },
+            {
+              "base": "地下鉄",
+              "reading": "ちかてつ"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "JRの駅はここです。",
+          "zh": "JR车站在这里。",
+          "zh_source": "ai",
+          "reading": "ジェーアールのえきはここです",
+          "ruby": [
+            {
+              "base": "JR",
+              "reading": "ジェーアール"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "地下鉄の駅はここですね。",
+          "zh": "地铁车站在这里吧。",
+          "zh_source": "ai",
+          "reading": "ちかてつのえきはここですね",
+          "ruby": [
+            {
+              "base": "地下鉄",
+              "reading": "ちかてつ"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ、そうです。JRの駅の隣に地下鉄の駅があります。",
+          "zh": "是的。JR车站的旁边有地铁车站。",
+          "zh_source": "ai",
+          "reading": "ええ、そうです。ジェーアールのえきのとなりにちかてつのえきがあります",
+          "ruby": [
+            {
+              "base": "JR",
+              "reading": "ジェーアール"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            },
+            {
+              "base": "隣",
+              "reading": "となり"
+            },
+            {
+              "base": "地下鉄",
+              "reading": "ちかてつ"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "小野さんの家はどちらですか。",
+          "zh": "小野女士的家在哪里？",
+          "zh_source": "ai",
+          "reading": "おのさんのいえはどちらですか",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "家",
+              "reading": "いえ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "わたしの家は横浜です。",
+          "zh": "我的家在横滨。",
+          "zh_source": "ai",
+          "reading": "わたしのいえはよこはまです",
+          "ruby": [
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "横浜",
+              "reading": "よこはま"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ご家族も横浜ですか。",
+          "zh": "家人也在横滨吗？",
+          "zh_source": "ai",
+          "reading": "ごかぞくもよこはまですか",
+          "ruby": [
+            {
+              "base": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "base": "横浜",
+              "reading": "よこはま"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "いいえ、わたしは一人暮らしです。",
+          "zh": "不，我一个人住。",
+          "zh_source": "ai",
+          "reading": "いいえ、わたしはひとりぐらしです",
+          "ruby": [
+            {
+              "base": "一人",
+              "reading": "ひとり"
+            },
+            {
+              "base": "暮",
+              "reading": "ぐら"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ご両親はどちらですか。",
+          "zh": "您父母在哪里？",
+          "zh_source": "ai",
+          "reading": "ごりょうしんはどちらですか",
+          "ruby": [
+            {
+              "base": "両親",
+              "reading": "りょうしん"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "両親は名古屋にいます。",
+          "zh": "父母在名古屋。",
+          "zh_source": "ai",
+          "reading": "りょうしんはなごやにいます",
+          "ruby": [
+            {
+              "base": "両親",
+              "reading": "りょうしん"
+            },
+            {
+              "base": "名古屋",
+              "reading": "なごや"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ご兄弟は？",
+          "zh": "您兄弟姐妹呢？",
+          "zh_source": "ai",
+          "reading": "ごきょうだいは",
+          "ruby": [
+            {
+              "base": "兄弟",
+              "reading": "きょうだい"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "大阪に妹がいます。",
+          "zh": "妹妹在大阪。",
+          "zh_source": "ai",
+          "reading": "おおさかにいもうとがいます",
+          "ruby": [
+            {
+              "base": "大阪",
+              "reading": "おおさか"
+            },
+            {
+              "base": "妹",
+              "reading": "いもうと"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 78,
+      "word": "部屋",
+      "reading": "へや",
+      "pos": "名",
+      "meaning": "房间，屋子",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "庭",
+      "reading": "にわ",
+      "pos": "名",
+      "meaning": "院子",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "家",
+      "reading": "いえ",
+      "pos": "名",
+      "meaning": "家",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "居間",
+      "reading": "いま",
+      "pos": "名",
+      "meaning": "起居室",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "冷蔵庫",
+      "reading": "れいぞうこ",
+      "pos": "名",
+      "meaning": "冰箱",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "壁",
+      "reading": "かべ",
+      "pos": "名",
+      "meaning": "墙壁",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "スイッチ",
+      "reading": "スイッチ",
+      "pos": "名",
+      "meaning": "开关",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "本棚",
+      "reading": "ほんだな",
+      "pos": "名",
+      "meaning": "书架",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "ベッド",
+      "reading": "ベッド",
+      "pos": "名",
+      "meaning": "床",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "猫",
+      "reading": "ねこ",
+      "pos": "名",
+      "meaning": "猫",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "犬",
+      "reading": "いぬ",
+      "pos": "名",
+      "meaning": "狗",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "箱",
+      "reading": "はこ",
+      "pos": "名",
+      "meaning": "盒子，箱子",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "眼鏡",
+      "reading": "めがね",
+      "pos": "名",
+      "meaning": "眼镜",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "ビデオ",
+      "reading": "ビデオ",
+      "pos": "名",
+      "meaning": "录像机",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "サッカーボール",
+      "reading": "サッカーボール",
+      "pos": "名",
+      "meaning": "足球",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "ビール",
+      "reading": "ビール",
+      "pos": "名",
+      "meaning": "啤酒",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "ウイスキー",
+      "reading": "ウイスキー",
+      "pos": "名",
+      "meaning": "威士忌",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "子供",
+      "reading": "こども",
+      "pos": "名",
+      "meaning": "孩子，小孩",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "兄弟",
+      "reading": "きょうだい",
+      "pos": "名",
+      "meaning": "兄弟姐妹",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "両親",
+      "reading": "りょうしん",
+      "pos": "名",
+      "meaning": "父母，双亲",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "妹",
+      "reading": "いもうと",
+      "pos": "名",
+      "meaning": "妹妹",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "男",
+      "reading": "おとこ",
+      "pos": "名",
+      "meaning": "男",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "女",
+      "reading": "おんな",
+      "pos": "名",
+      "meaning": "女",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "生徒",
+      "reading": "せいと",
+      "pos": "名",
+      "meaning": "学生",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "上",
+      "reading": "うえ",
+      "pos": "名",
+      "meaning": "上面",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "外",
+      "reading": "そと",
+      "pos": "名",
+      "meaning": "外面",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "中",
+      "reading": "なか",
+      "pos": "名",
+      "meaning": "里面，内部，中间",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "下",
+      "reading": "した",
+      "pos": "名",
+      "meaning": "下面",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "前",
+      "reading": "まえ",
+      "pos": "名",
+      "meaning": "前，前面",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "後ろ",
+      "reading": "うしろ",
+      "pos": "名",
+      "meaning": "后，后面",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "近く",
+      "reading": "ちかく",
+      "pos": "名",
+      "meaning": "附近，近旁",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "場所",
+      "reading": "ばしょ",
+      "pos": "名",
+      "meaning": "所在地，地方，场所",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "教室",
+      "reading": "きょうしつ",
+      "pos": "名",
+      "meaning": "教室",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "会議室",
+      "reading": "かいぎしつ",
+      "pos": "名",
+      "meaning": "会议室",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "図書室",
+      "reading": "としょしつ",
+      "pos": "名",
+      "meaning": "图书室",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "公園",
+      "reading": "こうえん",
+      "pos": "名",
+      "meaning": "公园",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "花屋",
+      "reading": "はなや",
+      "pos": "名",
+      "meaning": "花店",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "売店",
+      "reading": "ばいてん",
+      "pos": "名",
+      "meaning": "小卖部，售货亭",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "駅",
+      "reading": "えき",
+      "pos": "名",
+      "meaning": "车站",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "地下鉄",
+      "reading": "ちかてつ",
+      "pos": "名",
+      "meaning": "地铁",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "木",
+      "reading": "き",
+      "pos": "名",
+      "meaning": "树，树木",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "一人暮らし",
+      "reading": "ひとりぐらし",
+      "pos": "名",
+      "meaning": "单身生活",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "あります",
+      "reading": "あります",
+      "pos": "动1",
+      "meaning": "有，在（非意志者）",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "います",
+      "reading": "います",
+      "pos": "动2",
+      "meaning": "有，在（具意志者）",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "ええと",
+      "reading": "ええと",
+      "pos": "叹",
+      "meaning": "啊，嗯",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "横浜",
+      "reading": "よこはま",
+      "pos": "专",
+      "meaning": "横滨",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "名古屋",
+      "reading": "なごや",
+      "pos": "专",
+      "meaning": "名古屋",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "大阪",
+      "reading": "おおさか",
+      "pos": "专",
+      "meaning": "大阪",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "JR",
+      "reading": "ジェーアール",
+      "pos": "专",
+      "meaning": "JR",
+      "category": null
+    },
+    {
+      "page": 78,
+      "word": "ご〜",
+      "reading": "ご〜",
+      "pos": null,
+      "meaning": null,
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "arimasu-imasu",
+    "to-parallel",
+    "position-words",
+    "ne-confirmation",
+    "interrogative-mo-negative"
+  ],
+  "expression_ids": [
+    "ue-range",
+    "eeto",
+    "go-family-polite",
+    "kyoudai",
+    "jr-chikatetsu",
+    "hitorigurashi"
+  ]
+}
