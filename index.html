@@ -433,6 +433,8 @@
   <div class="toolbar">
     <div class="seg">
       <button class="seg-btn" id="rubyAllBtn">全部注音</button>
+      <button class="seg-btn" id="grammarAllBtn">全部语法</button>
+      <button class="seg-btn" id="wordAllBtn">全部单词</button>
       <button class="seg-btn" id="clearAllBtn">全部清除</button>
     </div>
   </div>
@@ -1225,13 +1227,16 @@ function applyBubbleMode(bubble, mode) {
   renderBubble(bubble);
 }
 
-function rubyAll() {
+function allMode(mode) {
   document.querySelectorAll("#lessonBody .bubble").forEach((b) => {
-    b._st.ruby = true;
+    b._st[mode] = true;
     b._st.zh = false;
     renderBubble(b);
   });
 }
+function rubyAll() { allMode("ruby"); }
+function grammarAll() { allMode("grammar"); }
+function wordAll() { allMode("word"); }
 
 function clearAll() {
   document.querySelectorAll("#lessonBody .bubble").forEach((b) => {
@@ -1242,6 +1247,8 @@ function clearAll() {
 }
 
 document.getElementById("rubyAllBtn").addEventListener("click", rubyAll);
+document.getElementById("grammarAllBtn").addEventListener("click", grammarAll);
+document.getElementById("wordAllBtn").addEventListener("click", wordAll);
 document.getElementById("clearAllBtn").addEventListener("click", clearAll);
 
 function findMatches(jp) {
