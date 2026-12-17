@@ -1,0 +1,750 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册（第二版）",
+    "lesson": "第3课 ここはデパートです（这里是百货商店）",
+    "pdf_pages": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      68
+    ],
+    "generated_at": "2026-12-17"
+  },
+  "dialogues": [
+    {
+      "id": "lesson3-d1",
+      "page": 59,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "ここはデパートです。",
+          "zh": "这里是百货商店。",
+          "zh_source": "ai",
+          "reading": "ここはデパートです",
+          "ruby": []
+        },
+        {
+          "speaker": null,
+          "jp": "食堂はデパートの7階です。",
+          "zh": "食堂在百货商店的7层。",
+          "zh_source": "ai",
+          "reading": "しょくどうはデパートのななかいです",
+          "ruby": [
+            {
+              "base": "食堂",
+              "reading": "しょくどう"
+            },
+            {
+              "base": "7階",
+              "reading": "ななかい"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "あそこもJC企画のビルです。",
+          "zh": "那里也是JC策划公司的大楼。",
+          "zh_source": "ai",
+          "reading": "あそこもジェーシーきかくのビルです",
+          "ruby": [
+            {
+              "base": "企画",
+              "reading": "きかく"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "かばん売り場は1階ですか、2階ですか。",
+          "zh": "卖包的柜台在1层还是2层？",
+          "zh_source": "ai",
+          "reading": "かばんうりばはいっかいですか、にかいですか",
+          "ruby": [
+            {
+              "base": "売り場",
+              "reading": "うりば"
+            },
+            {
+              "base": "1階",
+              "reading": "いっかい"
+            },
+            {
+              "base": "2階",
+              "reading": "にかい"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson3-d2",
+      "page": 59,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "トイレはどこですか。",
+          "zh": "厕所在哪里？",
+          "zh_source": "ai",
+          "reading": "トイレはどこですか",
+          "ruby": []
+        },
+        {
+          "speaker": "乙",
+          "jp": "あちらです。",
+          "zh": "在那边。",
+          "zh_source": "ai",
+          "reading": "あちらです",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson3-d3",
+      "page": 59,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "ここは郵便局ですか、銀行ですか。",
+          "zh": "这里是邮局还是银行？",
+          "zh_source": "ai",
+          "reading": "ここはゆうびんきょくですか、ぎんこうですか",
+          "ruby": [
+            {
+              "base": "郵便局",
+              "reading": "ゆうびんきょく"
+            },
+            {
+              "base": "銀行",
+              "reading": "ぎんこう"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "銀行です。",
+          "zh": "是银行。",
+          "zh_source": "ai",
+          "reading": "ぎんこうです",
+          "ruby": [
+            {
+              "base": "銀行",
+              "reading": "ぎんこう"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson3-d4",
+      "page": 59,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "これはいくらですか。",
+          "zh": "这个多少钱？",
+          "zh_source": "ai",
+          "reading": "これはいくらですか",
+          "ruby": []
+        },
+        {
+          "speaker": "乙",
+          "jp": "それは5,800円です。",
+          "zh": "那个是5800日元。",
+          "zh_source": "ai",
+          "reading": "それはごせんはっぴゃくえんです",
+          "ruby": [
+            {
+              "base": "5,800円",
+              "reading": "ごせんはっぴゃくえん"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson3-d5",
+      "page": 59,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "あれは？",
+          "zh": "那个呢？",
+          "zh_source": "ai",
+          "reading": "あれは",
+          "ruby": []
+        },
+        {
+          "speaker": "乙",
+          "jp": "あれも5,800円です。",
+          "zh": "那个也是5800日元。",
+          "zh_source": "ai",
+          "reading": "あれもごせんはっぴゃくえんです",
+          "ruby": [
+            {
+              "base": "5,800円",
+              "reading": "ごせんはっぴゃくえん"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson3-d6",
+      "page": 64,
+      "title": "应用课文 ホテルの周辺",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "ここはコンビニです。隣は喫茶店です。",
+          "zh": "这里是便利店。旁边是咖啡馆。",
+          "zh_source": "ai",
+          "reading": "ここはコンビニです。となりはきっさてんです",
+          "ruby": [
+            {
+              "base": "隣",
+              "reading": "となり"
+            },
+            {
+              "base": "喫茶店",
+              "reading": "きっさてん"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "あの建物はホテルですか、マンションですか。",
+          "zh": "那栋楼是宾馆还是公寓？",
+          "zh_source": "ai",
+          "reading": "あのたてものはホテルですか、マンションですか",
+          "ruby": [
+            {
+              "base": "建物",
+              "reading": "たてもの"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "あそこはマンションです。",
+          "zh": "那里是公寓。",
+          "zh_source": "ai",
+          "reading": "あそこはマンションです",
+          "ruby": []
+        },
+        {
+          "speaker": "李",
+          "jp": "あの建物は何ですか。",
+          "zh": "那栋楼是什么？",
+          "zh_source": "ai",
+          "reading": "あのたてものはなんですか",
+          "ruby": [
+            {
+              "base": "建物",
+              "reading": "たてもの"
+            },
+            {
+              "base": "何",
+              "reading": "なん"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "あそこもマンションです。",
+          "zh": "那里也是公寓。",
+          "zh_source": "ai",
+          "reading": "あそこもマンションです",
+          "ruby": []
+        },
+        {
+          "speaker": "李",
+          "jp": "マンションの隣は？",
+          "zh": "公寓的旁边呢？",
+          "zh_source": "ai",
+          "reading": "マンションのとなりは",
+          "ruby": [
+            {
+              "base": "隣",
+              "reading": "となり"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "マンションの隣は病院です。",
+          "zh": "公寓的旁边是医院。",
+          "zh_source": "ai",
+          "reading": "マンションのとなりはびょういんです",
+          "ruby": [
+            {
+              "base": "隣",
+              "reading": "となり"
+            },
+            {
+              "base": "病院",
+              "reading": "びょういん"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "本屋はどこですか。",
+          "zh": "书店在哪里？",
+          "zh_source": "ai",
+          "reading": "ほんやはどこですか",
+          "ruby": [
+            {
+              "base": "本屋",
+              "reading": "ほんや"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "そこです。そのビルの2階です。",
+          "zh": "在那里。那栋楼的2层。",
+          "zh_source": "ai",
+          "reading": "そこです。そのビルのにかいです",
+          "ruby": [
+            {
+              "base": "2階",
+              "reading": "にかい"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "あのう、東京の地図はどこですか。",
+          "zh": "请问，东京地图在哪里？",
+          "zh_source": "ai",
+          "reading": "あのう、とうきょうのちずはどこですか",
+          "ruby": [
+            {
+              "base": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "base": "地図",
+              "reading": "ちず"
+            }
+          ]
+        },
+        {
+          "speaker": "店員",
+          "jp": "地図ですか。そちらです。",
+          "zh": "地图吗？在那边。",
+          "zh_source": "ai",
+          "reading": "ちずですか。そちらです",
+          "ruby": [
+            {
+              "base": "地図",
+              "reading": "ちず"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "いくらですか。",
+          "zh": "多少钱？",
+          "zh_source": "ai",
+          "reading": "いくらですか",
+          "ruby": []
+        },
+        {
+          "speaker": "店員",
+          "jp": "500円です。",
+          "zh": "500日元。",
+          "zh_source": "ai",
+          "reading": "ごひゃくえんです",
+          "ruby": [
+            {
+              "base": "500円",
+              "reading": "ごひゃくえん"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 68,
+      "word": "デパート",
+      "reading": "デパート",
+      "pos": "名",
+      "meaning": "百货商店",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "食堂",
+      "reading": "しょくどう",
+      "pos": "名",
+      "meaning": "食堂",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "郵便局",
+      "reading": "ゆうびんきょく",
+      "pos": "名",
+      "meaning": "邮局",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "銀行",
+      "reading": "ぎんこう",
+      "pos": "名",
+      "meaning": "银行",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "図書館",
+      "reading": "としょかん",
+      "pos": "名",
+      "meaning": "图书馆",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "マンション",
+      "reading": "マンション",
+      "pos": "名",
+      "meaning": "（高级）公寓",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "ホテル",
+      "reading": "ホテル",
+      "pos": "名",
+      "meaning": "宾馆",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "コンビニ",
+      "reading": "コンビニ",
+      "pos": "名",
+      "meaning": "便利店",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "喫茶店",
+      "reading": "きっさてん",
+      "pos": "名",
+      "meaning": "咖啡馆",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "病院",
+      "reading": "びょういん",
+      "pos": "名",
+      "meaning": "医院",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "本屋",
+      "reading": "ほんや",
+      "pos": "名",
+      "meaning": "书店",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "レストラン",
+      "reading": "レストラン",
+      "pos": "名",
+      "meaning": "餐馆，西餐馆",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "ビル",
+      "reading": "ビル",
+      "pos": "名",
+      "meaning": "大楼，大厦",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "建物",
+      "reading": "たてもの",
+      "pos": "名",
+      "meaning": "大楼，建筑物",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "売り場",
+      "reading": "うりば",
+      "pos": "名",
+      "meaning": "柜台，出售处",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "トイレ",
+      "reading": "トイレ",
+      "pos": "名",
+      "meaning": "厕所，盥洗室",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "入り口",
+      "reading": "いりぐち",
+      "pos": "名",
+      "meaning": "入口",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "事務所",
+      "reading": "じむしょ",
+      "pos": "名",
+      "meaning": "事务所，办事处",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "受付",
+      "reading": "うけつけ",
+      "pos": "名",
+      "meaning": "接待处",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "バーゲン会場",
+      "reading": "バーゲンかいじょう",
+      "pos": "名",
+      "meaning": "降价处理大卖场",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "エスカレーター",
+      "reading": "エスカレーター",
+      "pos": "名",
+      "meaning": "自动扶梯",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "服",
+      "reading": "ふく",
+      "pos": "名",
+      "meaning": "衣服",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "コート",
+      "reading": "コート",
+      "pos": "名",
+      "meaning": "风衣，大衣",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "デジカメ",
+      "reading": "デジカメ",
+      "pos": "名",
+      "meaning": "数码相机",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "国",
+      "reading": "くに",
+      "pos": "名",
+      "meaning": "国，国家",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "地図",
+      "reading": "ちず",
+      "pos": "名",
+      "meaning": "地图",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "隣",
+      "reading": "となり",
+      "pos": "名",
+      "meaning": "旁边",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "周辺",
+      "reading": "しゅうへん",
+      "pos": "名",
+      "meaning": "附近，周边",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "今日",
+      "reading": "きょう",
+      "pos": "名",
+      "meaning": "今天",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "水曜日",
+      "reading": "すいようび",
+      "pos": "名",
+      "meaning": "星期三",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "木曜日",
+      "reading": "もくようび",
+      "pos": "名",
+      "meaning": "星期四",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "ここ",
+      "reading": "ここ",
+      "pos": "代",
+      "meaning": "这里，这儿",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "そこ",
+      "reading": "そこ",
+      "pos": "代",
+      "meaning": "那里，那儿",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "あそこ",
+      "reading": "あそこ",
+      "pos": "代",
+      "meaning": "那里，那儿",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "こちら",
+      "reading": "こちら",
+      "pos": "代",
+      "meaning": "这儿，这边",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "そちら",
+      "reading": "そちら",
+      "pos": "代",
+      "meaning": "那儿，那边",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "あちら",
+      "reading": "あちら",
+      "pos": "代",
+      "meaning": "那儿，那边",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "どこ",
+      "reading": "どこ",
+      "pos": "疑",
+      "meaning": "哪里，哪儿",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "どちら",
+      "reading": "どちら",
+      "pos": "疑",
+      "meaning": "哪儿，哪边",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "あのう",
+      "reading": "あのう",
+      "pos": "叹",
+      "meaning": "请问，对不起",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "上海",
+      "reading": "シャンハイ",
+      "pos": "专",
+      "meaning": "上海",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "東京",
+      "reading": "とうきょう",
+      "pos": "专",
+      "meaning": "东京",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "いくら",
+      "reading": "いくら",
+      "pos": null,
+      "meaning": "多少钱",
+      "category": null
+    },
+    {
+      "page": 68,
+      "word": "お～／～階／～円／～曜日",
+      "reading": null,
+      "pos": null,
+      "meaning": null,
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "koko-soko-asoko",
+    "place-desu",
+    "doko-question",
+    "mo-also",
+    "ka-ka-choice",
+    "ikura-question",
+    "numbers-above-100"
+  ],
+  "expression_ids": [
+    "kai-counter",
+    "predicate-omission",
+    "kochira-sochira-achira-dochira",
+    "okuni-kaisha-dochira",
+    "abbreviations",
+    "anoo-interjection",
+    "desuka-confirmation",
+    "english-alphabet"
+  ]
+}
