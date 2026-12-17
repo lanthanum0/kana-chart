@@ -1,0 +1,1467 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册（第二版）",
+    "lesson": "第5课 森さんは7時に起きます（森先生7点起床）",
+    "pdf_pages": [
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      94
+    ],
+    "generated_at": "2026-12-17"
+  },
+  "dialogues": [
+    {
+      "id": "lesson5-d1",
+      "page": 85,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "今4時です。",
+          "zh": "现在4点。",
+          "zh_source": "ai",
+          "reading": "いまよじです",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "4時",
+              "reading": "よじ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "森さんは7時に起きます。",
+          "zh": "森先生7点起床。",
+          "zh_source": "ai",
+          "reading": "もりさんはしちじにおきます",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "7時",
+              "reading": "しちじ"
+            },
+            {
+              "base": "起き",
+              "reading": "おき"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "森さんは先週休みました。",
+          "zh": "森先生上周休息了。",
+          "zh_source": "ai",
+          "reading": "もりさんはせんしゅうやすみました",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "先週",
+              "reading": "せんしゅう"
+            },
+            {
+              "base": "休み",
+              "reading": "やすみ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "わたしは昨日働きませんでした。",
+          "zh": "我昨天没有工作。",
+          "zh_source": "ai",
+          "reading": "わたしはきのうはたらきませんでした",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "働き",
+              "reading": "はたらき"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson5-d2",
+      "page": 85,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "毎日、何時に寝ますか。",
+          "zh": "每天几点睡觉？",
+          "zh_source": "ai",
+          "reading": "まいにち、なんじにねますか",
+          "ruby": [
+            {
+              "base": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            },
+            {
+              "base": "寝",
+              "reading": "ね"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "11時30分に寝ます。",
+          "zh": "11点30分睡觉。",
+          "zh_source": "ai",
+          "reading": "じゅういちじさんじゅっぷんにねます",
+          "ruby": [
+            {
+              "base": "11時30分",
+              "reading": "じゅういちじさんじゅっぷん"
+            },
+            {
+              "base": "寝",
+              "reading": "ね"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson5-d3",
+      "page": 85,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "昨日、何時から何時まで働きましたか。",
+          "zh": "昨天从几点工作到几点？",
+          "zh_source": "ai",
+          "reading": "きのう、なんじからなんじまではたらきましたか",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            },
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            },
+            {
+              "base": "働き",
+              "reading": "はたらき"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "9時から6時まで働きました。",
+          "zh": "从9点工作到6点。",
+          "zh_source": "ai",
+          "reading": "くじからろくじまではたらきました",
+          "ruby": [
+            {
+              "base": "9時",
+              "reading": "くじ"
+            },
+            {
+              "base": "6時",
+              "reading": "ろくじ"
+            },
+            {
+              "base": "働き",
+              "reading": "はたらき"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson5-d4",
+      "page": 85,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "先週休みましたか。",
+          "zh": "上周休息了吗？",
+          "zh_source": "ai",
+          "reading": "せんしゅうやすみましたか",
+          "ruby": [
+            {
+              "base": "先週",
+              "reading": "せんしゅう"
+            },
+            {
+              "base": "休み",
+              "reading": "やすみ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ、休みませんでした。",
+          "zh": "不，没有休息。",
+          "zh_source": "ai",
+          "reading": "いいえ、やすみませんでした",
+          "ruby": [
+            {
+              "base": "休み",
+              "reading": "やすみ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson5-d5",
+      "page": 85,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "試験はいつ始まりますか。",
+          "zh": "考试什么时候开始？",
+          "zh_source": "ai",
+          "reading": "しけんはいつはじまりますか",
+          "ruby": [
+            {
+              "base": "試験",
+              "reading": "しけん"
+            },
+            {
+              "base": "始まり",
+              "reading": "はじまり"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "来週の木曜日です。",
+          "zh": "下周四。",
+          "zh_source": "ai",
+          "reading": "らいしゅうのもくようびです",
+          "ruby": [
+            {
+              "base": "来週",
+              "reading": "らいしゅう"
+            },
+            {
+              "base": "木曜日",
+              "reading": "もくようび"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson5-d6",
+      "page": 90,
+      "title": "应用课文 遅刻",
+      "lines": [
+        {
+          "speaker": "吉田",
+          "jp": "小野さん、李さんの歓迎会はいつですか。",
+          "zh": "小野，小李的欢迎会是什么时候？",
+          "zh_source": "ai",
+          "reading": "おのさん、りさんのかんげいかいはいつですか",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "歓迎会",
+              "reading": "かんげいかい"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "あさっての夜です。",
+          "zh": "是后天晚上。",
+          "zh_source": "ai",
+          "reading": "あさってのよるです",
+          "ruby": [
+            {
+              "base": "夜",
+              "reading": "よる"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "何時からですか。",
+          "zh": "几点开始？",
+          "zh_source": "ai",
+          "reading": "なんじからですか",
+          "ruby": [
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "6時からです。",
+          "zh": "6点开始。",
+          "zh_source": "ai",
+          "reading": "ろくじからです",
+          "ruby": [
+            {
+              "base": "6時",
+              "reading": "ろくじ"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "森君、おはよう。今何時ですか。",
+          "zh": "森，早上好。现在几点了？",
+          "zh_source": "ai",
+          "reading": "もりくん、おはよう。いまなんじですか",
+          "ruby": [
+            {
+              "base": "森君",
+              "reading": "もりくん"
+            },
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "10時15分です。",
+          "zh": "10点15分。",
+          "zh_source": "ai",
+          "reading": "じゅうじじゅうごふんです",
+          "ruby": [
+            {
+              "base": "10時15分",
+              "reading": "じゅうじじゅうごふん"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "遅刻ですね。",
+          "zh": "你迟到了吧。",
+          "zh_source": "ai",
+          "reading": "ちこくですね",
+          "ruby": [
+            {
+              "base": "遅刻",
+              "reading": "ちこく"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "すみません、課長。今朝9時に起きました。",
+          "zh": "对不起，课长。我今天早晨9点起的床。",
+          "zh_source": "ai",
+          "reading": "すみません、かちょう。けさくじにおきました",
+          "ruby": [
+            {
+              "base": "課長",
+              "reading": "かちょう"
+            },
+            {
+              "base": "今朝",
+              "reading": "けさ"
+            },
+            {
+              "base": "9時",
+              "reading": "くじ"
+            },
+            {
+              "base": "起き",
+              "reading": "おき"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "森さんは毎朝何時に起きますか。",
+          "zh": "森，你每天早上几点起床？",
+          "zh_source": "ai",
+          "reading": "もりさんはまいあさなんじにおきますか",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "毎朝",
+              "reading": "まいあさ"
+            },
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            },
+            {
+              "base": "起き",
+              "reading": "おき"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "いつもは7時ごろです。李さんは？",
+          "zh": "一般是7点左右。你呢？",
+          "zh_source": "ai",
+          "reading": "いつもはしちじごろです。りさんは",
+          "ruby": [
+            {
+              "base": "7時",
+              "reading": "しちじ"
+            },
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "わたしは6時ごろです。",
+          "zh": "我一般是6点左右。",
+          "zh_source": "ai",
+          "reading": "わたしはろくじごろです",
+          "ruby": [
+            {
+              "base": "6時",
+              "reading": "ろくじ"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "北京支社は何時に始まりますか。",
+          "zh": "北京分社几点开始上班？",
+          "zh_source": "ai",
+          "reading": "ペキンししゃはなんじにはじまりますか",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "支社",
+              "reading": "ししゃ"
+            },
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            },
+            {
+              "base": "始まり",
+              "reading": "はじまり"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "8時です。午前8時から午後5時まで働きます。",
+          "zh": "8点。从上午8点工作到下午5点。",
+          "zh_source": "ai",
+          "reading": "はちじです。ごぜんはちじからごごごじまではたらきます",
+          "ruby": [
+            {
+              "base": "8時",
+              "reading": "はちじ"
+            },
+            {
+              "base": "午前",
+              "reading": "ごぜん"
+            },
+            {
+              "base": "8時",
+              "reading": "はちじ"
+            },
+            {
+              "base": "午後",
+              "reading": "ごご"
+            },
+            {
+              "base": "5時",
+              "reading": "ごじ"
+            },
+            {
+              "base": "働き",
+              "reading": "はたらき"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "土曜日は？",
+          "zh": "星期六呢？",
+          "zh_source": "ai",
+          "reading": "どようびは",
+          "ruby": [
+            {
+              "base": "土曜日",
+              "reading": "どようび"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "土曜日は働きません。土曜日と日曜日は休みです。",
+          "zh": "星期六不上班。星期六和星期天休息。",
+          "zh_source": "ai",
+          "reading": "どようびははたらきません。どようびとにちようびはやすみです",
+          "ruby": [
+            {
+              "base": "土曜日",
+              "reading": "どようび"
+            },
+            {
+              "base": "働き",
+              "reading": "はたらき"
+            },
+            {
+              "base": "土曜日",
+              "reading": "どようび"
+            },
+            {
+              "base": "日曜日",
+              "reading": "にちようび"
+            },
+            {
+              "base": "休み",
+              "reading": "やすみ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 89,
+      "word": "0時",
+      "reading": "れいじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "10分",
+      "reading": "じゅっぷん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "10時",
+      "reading": "じゅうじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "11分",
+      "reading": "じゅういっぷん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "11時",
+      "reading": "じゅういちじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "12時",
+      "reading": "じゅうにじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "15分",
+      "reading": "じゅうごふん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "1分",
+      "reading": "いっぷん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "1時",
+      "reading": "いちじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "2分",
+      "reading": "にふん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "2時",
+      "reading": "にじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "30分",
+      "reading": "さんじゅっぷん（はん）",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "3分",
+      "reading": "さんぷん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "3時",
+      "reading": "さんじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "45分",
+      "reading": "よんじゅうごふん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "4分",
+      "reading": "よんぷん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "4時",
+      "reading": "よじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "5分",
+      "reading": "ごふん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "5時",
+      "reading": "ごじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "6分",
+      "reading": "ろっぷん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "6時",
+      "reading": "ろくじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "7分",
+      "reading": "ななふん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "7時",
+      "reading": "しちじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "8分",
+      "reading": "はっぷん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "8時",
+      "reading": "はちじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "9分",
+      "reading": "きゅうふん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "9時",
+      "reading": "くじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "あさっての晩",
+      "reading": "あさってのばん",
+      "pos": null,
+      "meaning": "后天晚上",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "あさっての朝",
+      "reading": "あさってのあさ",
+      "pos": null,
+      "meaning": "后天早晨",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "おとといの晩",
+      "reading": "おとといのばん",
+      "pos": null,
+      "meaning": "前天晚上",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "おとといの朝",
+      "reading": "おとといのあさ",
+      "pos": null,
+      "meaning": "前天早晨",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "おととし",
+      "reading": "おととし",
+      "pos": null,
+      "meaning": "前年",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "さ来年",
+      "reading": "さらいねん",
+      "pos": null,
+      "meaning": "后年",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "さ来月",
+      "reading": "さらいげつ",
+      "pos": null,
+      "meaning": "下下个月",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "ゆうべ",
+      "reading": "ゆうべ",
+      "pos": null,
+      "meaning": "昨天晚上",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "今年",
+      "reading": "ことし",
+      "pos": null,
+      "meaning": "今年",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "今日",
+      "reading": "きょう",
+      "pos": null,
+      "meaning": "今天",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "今月",
+      "reading": "こんげつ",
+      "pos": null,
+      "meaning": "这个月",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "何分",
+      "reading": "なんぷん",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "何時",
+      "reading": "なんじ",
+      "pos": null,
+      "meaning": null,
+      "category": "时刻"
+    },
+    {
+      "page": 89,
+      "word": "何曜日",
+      "reading": "なんようび",
+      "pos": null,
+      "meaning": "星期几",
+      "category": "星期"
+    },
+    {
+      "page": 89,
+      "word": "先々月",
+      "reading": "せんせんげつ",
+      "pos": null,
+      "meaning": "上上个月",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "先々週",
+      "reading": "せんせんしゅう",
+      "pos": null,
+      "meaning": "上上个星期",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "先月",
+      "reading": "せんげつ",
+      "pos": null,
+      "meaning": "上个月",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "明日の晩",
+      "reading": "あしたのばん",
+      "pos": null,
+      "meaning": "明天晚上",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "明日の朝",
+      "reading": "あしたのあさ",
+      "pos": null,
+      "meaning": "明天早晨",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "昨日の朝",
+      "reading": "きのうのあさ",
+      "pos": null,
+      "meaning": "昨天早晨",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "木曜日",
+      "reading": "もくようび",
+      "pos": null,
+      "meaning": "星期四",
+      "category": "星期"
+    },
+    {
+      "page": 89,
+      "word": "来月",
+      "reading": "らいげつ",
+      "pos": null,
+      "meaning": "下个月",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "毎年",
+      "reading": "まいとし",
+      "pos": null,
+      "meaning": "每年",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "毎月",
+      "reading": "まいつき",
+      "pos": null,
+      "meaning": "每个月",
+      "category": "其他表示时间的词"
+    },
+    {
+      "page": 89,
+      "word": "水曜日",
+      "reading": "すいようび",
+      "pos": null,
+      "meaning": "星期三",
+      "category": "星期"
+    },
+    {
+      "page": 94,
+      "word": "あさって",
+      "reading": "あさって",
+      "pos": "名",
+      "meaning": "后天",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "いつ",
+      "reading": "いつ",
+      "pos": "疑",
+      "meaning": "什么时候",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "いつも",
+      "reading": "いつも",
+      "pos": "副",
+      "meaning": "经常，总是",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "おととい",
+      "reading": "おととい",
+      "pos": "名",
+      "meaning": "前天",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "おはよう",
+      "reading": "おはよう",
+      "pos": null,
+      "meaning": "你早",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "お宅",
+      "reading": "おたく",
+      "pos": "名",
+      "meaning": "府上，（您）家",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "さ来週",
+      "reading": "さらいしゅう",
+      "pos": "名",
+      "meaning": "下下个星期",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "パーティー",
+      "reading": "パーティー",
+      "pos": "名",
+      "meaning": "联欢会",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "今",
+      "reading": "いま",
+      "pos": "名",
+      "meaning": "现在",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "今晩",
+      "reading": "こんばん",
+      "pos": "名",
+      "meaning": "今天晚上",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "今朝",
+      "reading": "けさ",
+      "pos": "名",
+      "meaning": "今天早晨",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "今週",
+      "reading": "こんしゅう",
+      "pos": "名",
+      "meaning": "这个星期",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "仕事",
+      "reading": "しごと",
+      "pos": "名",
+      "meaning": "工作",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "休み",
+      "reading": "やすみ",
+      "pos": "名",
+      "meaning": "休息",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "休みます",
+      "reading": "やすみます",
+      "pos": "动1",
+      "meaning": "休息",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "働きます",
+      "reading": "はたらきます",
+      "pos": "动1",
+      "meaning": "工作",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "先週",
+      "reading": "せんしゅう",
+      "pos": "名",
+      "meaning": "上个星期",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "出張",
+      "reading": "しゅっちょう",
+      "pos": "名",
+      "meaning": "出差",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "勉強します",
+      "reading": "べんきょうします",
+      "pos": "动3",
+      "meaning": "学习",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "北京支社",
+      "reading": "ペキンししゃ",
+      "pos": "专",
+      "meaning": "北京分社",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "午前",
+      "reading": "ごぜん",
+      "pos": "名",
+      "meaning": "上午",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "午後",
+      "reading": "ごご",
+      "pos": "名",
+      "meaning": "下午",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "去年",
+      "reading": "きょねん",
+      "pos": "名",
+      "meaning": "去年",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "土曜日",
+      "reading": "どようび",
+      "pos": "名",
+      "meaning": "星期六",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "夜",
+      "reading": "よる",
+      "pos": "名",
+      "meaning": "晚上，夜里，夜晚",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "始まります",
+      "reading": "はじまります",
+      "pos": "动1",
+      "meaning": "开始",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "学校",
+      "reading": "がっこう",
+      "pos": "名",
+      "meaning": "学校",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "寝ます",
+      "reading": "ねます",
+      "pos": "动2",
+      "meaning": "睡觉",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "展覧会",
+      "reading": "てんらんかい",
+      "pos": "名",
+      "meaning": "展览会",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "旅行",
+      "reading": "りょこう",
+      "pos": "名",
+      "meaning": "旅行",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "日曜日",
+      "reading": "にちようび",
+      "pos": "名",
+      "meaning": "星期日",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "明日",
+      "reading": "あした",
+      "pos": "名",
+      "meaning": "明天",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "昨日",
+      "reading": "きのう",
+      "pos": "名",
+      "meaning": "昨天",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "晩",
+      "reading": "ばん",
+      "pos": "名",
+      "meaning": "晚上",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "月曜日",
+      "reading": "げつようび",
+      "pos": "名",
+      "meaning": "星期一",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "朝",
+      "reading": "あさ",
+      "pos": "名",
+      "meaning": "早晨",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "来年",
+      "reading": "らいねん",
+      "pos": "名",
+      "meaning": "明年",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "来週",
+      "reading": "らいしゅう",
+      "pos": "名",
+      "meaning": "下个星期",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "歓迎会",
+      "reading": "かんげいかい",
+      "pos": "名",
+      "meaning": "欢迎会",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "毎日",
+      "reading": "まいにち",
+      "pos": "名",
+      "meaning": "每天，每日",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "毎晩",
+      "reading": "まいばん",
+      "pos": "名",
+      "meaning": "每天晚上",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "毎朝",
+      "reading": "まいあさ",
+      "pos": "名",
+      "meaning": "每天早晨",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "毎週",
+      "reading": "まいしゅう",
+      "pos": "名",
+      "meaning": "每个星期",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "火曜日",
+      "reading": "かようび",
+      "pos": "名",
+      "meaning": "星期二",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "研修",
+      "reading": "けんしゅう",
+      "pos": "名",
+      "meaning": "进修",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "神戸",
+      "reading": "こうべ",
+      "pos": "专",
+      "meaning": "神户",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "終わります",
+      "reading": "おわります",
+      "pos": "动1",
+      "meaning": "结束",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "試験",
+      "reading": "しげん",
+      "pos": "名",
+      "meaning": "考试",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "起きます",
+      "reading": "おきます",
+      "pos": "动2",
+      "meaning": "起床",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "遅刻",
+      "reading": "ちこく",
+      "pos": "名",
+      "meaning": "迟到",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "金曜日",
+      "reading": "きんようび",
+      "pos": "名",
+      "meaning": "星期五",
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "～ごろ",
+      "reading": "ごろ",
+      "pos": null,
+      "meaning": null,
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "～分",
+      "reading": "ふん",
+      "pos": null,
+      "meaning": null,
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "～半",
+      "reading": "はん",
+      "pos": null,
+      "meaning": null,
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "～年",
+      "reading": "ねん",
+      "pos": null,
+      "meaning": null,
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "～日",
+      "reading": "にち",
+      "pos": null,
+      "meaning": null,
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "～時",
+      "reading": "じ",
+      "pos": null,
+      "meaning": null,
+      "category": null
+    },
+    {
+      "page": 94,
+      "word": "～月",
+      "reading": "がつ",
+      "pos": null,
+      "meaning": null,
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "ima-ji-fun-desu",
+    "masu-forms",
+    "time-ni",
+    "time-kara-made",
+    "itsu-masu-ka",
+    "wa-contrast"
+  ],
+  "expression_ids": [
+    "ninshou-workplace",
+    "desu-usage-1",
+    "mai-time-noun",
+    "goro-suffix"
+  ]
+}
