@@ -96,6 +96,8 @@
   .dlg-head { text-align: center; margin-bottom: 18px; }
   .dlg-crumb { font-size: 13px; color: var(--muted); }
   .dlg-title { font-size: 21px; font-weight: 700; margin: 4px 0 2px; letter-spacing: 1px; }
+  .dlg-subtitle { font-size: 15px; color: var(--muted); margin: 0 0 4px; }
+  .dlg-subtitle[hidden] { display: none; }
   .dlg-meta { font-size: 12px; color: var(--muted); }
   .chat {
     display: flex; flex-direction: column; gap: 10px;
@@ -436,6 +438,7 @@
   <header class="dlg-head">
     <div class="dlg-crumb" id="dlgCrumb"></div>
     <div class="dlg-title" id="dlgTitle"></div>
+    <div class="dlg-subtitle" id="dlgSubtitle" hidden></div>
     <div class="dlg-meta" id="dlgMeta"></div>
   </header>
   <div class="toolbar">
@@ -1090,7 +1093,14 @@ function renderLesson() {
   const tb = catalogData.textbooks.find((t) => t.lessons.some((l) => l.id === currentLessonId));
 
   document.getElementById("dlgCrumb").textContent = tb ? tb.title : "";
-  document.getElementById("dlgTitle").textContent = lesson.meta.lesson || "";
+  const rawTitle = lesson.meta.lesson || "";
+  const mm = rawTitle.match(/^(.*)[（(](.*?)[）)]\s*$/);
+  const jpTitle = mm ? mm[1].trim() : rawTitle;
+  const cnTitle = mm ? mm[2].trim() : "";
+  document.getElementById("dlgTitle").textContent = jpTitle;
+  const subEl = document.getElementById("dlgSubtitle");
+  subEl.textContent = cnTitle;
+  subEl.hidden = !cnTitle;
   document.getElementById("dlgMeta").textContent = "共 " + lesson.dialogues.length + " 组对话";
 
   const body = document.getElementById("lessonBody");
