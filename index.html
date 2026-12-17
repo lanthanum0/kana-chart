@@ -1321,9 +1321,13 @@ function renderLineText(jp, ruby, withRuby, withGrammar, withWord) {
   if (withGrammar) findMatches(jp).forEach((m) => ivs.push({ s: m.start, e: m.end, k: "g", gid: m.gid }));
   if (withWord) findWordMatches(jp).forEach((m) => ivs.push({ s: m.start, e: m.end, k: "w", wi: m.wi }));
   if (withRuby) {
+    let from = 0;
     ruby.forEach((r) => {
-      const s = jp.indexOf(r.base);
-      if (s !== -1) ivs.push({ s, e: s + r.base.length, k: "r", reading: r.reading });
+      const s = jp.indexOf(r.base, from);
+      if (s !== -1) {
+        ivs.push({ s, e: s + r.base.length, k: "r", reading: r.reading });
+        from = s + r.base.length;
+      }
     });
   }
 
