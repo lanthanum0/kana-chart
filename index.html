@@ -371,7 +371,7 @@
     <div class="nav-catalog show" id="kanaCatalog">
       <button class="nav-item sub" data-view="alphabet">英文字母</button>
     </div>
-    <button class="nav-item" data-view="dialogue" id="dialogueNav">标准日本语·对话学习</button>
+    <button class="nav-item" data-view="dialogue" id="dialogueNav">标准日本语</button>
     <div class="nav-catalog" id="navCatalog">
       <div id="catalog"></div>
     </div>
@@ -856,7 +856,12 @@ async function loadTextbookData() {
 function renderCatalog() {
   const catEl = document.getElementById("catalog");
   catEl.innerHTML = "";
+  const single = catalogData.textbooks.length === 1;
   catalogData.textbooks.forEach((tb) => {
+    if (single) {
+      tb.lessons.forEach((ls) => catEl.appendChild(renderLessonGroup(ls)));
+      return;
+    }
     const tbGroup = document.createElement("div");
     tbGroup.className = "cat-group open";
     const tbHead = document.createElement("button");
@@ -864,44 +869,44 @@ function renderCatalog() {
     tbHead.textContent = tb.title;
     tbHead.addEventListener("click", () => tbGroup.classList.toggle("open"));
     tbGroup.appendChild(tbHead);
-
     const tbBody = document.createElement("div");
     tbBody.className = "cat-body";
-    tb.lessons.forEach((ls) => {
-      const lsGroup = document.createElement("div");
-      lsGroup.className = "cat-group open";
-      const lsHead = document.createElement("button");
-      lsHead.className = "cat-head";
-      lsHead.textContent = ls.title;
-      lsHead.addEventListener("click", () => lsGroup.classList.toggle("open"));
-      lsGroup.appendChild(lsHead);
-
-      const lsBody = document.createElement("div");
-      lsBody.className = "cat-body";
-
-      const dlgLeaf = document.createElement("button");
-      dlgLeaf.className = "cat-leaf";
-      dlgLeaf.textContent = "对话学习";
-      dlgLeaf.dataset.lesson = ls.id;
-      dlgLeaf.dataset.mode = "dialogue";
-      dlgLeaf.addEventListener("click", () => navigate("dialogue", ls.id));
-      lsBody.appendChild(dlgLeaf);
-
-      const num = (ls.title.match(/第\d+课/) || ["单词"])[0];
-      const wordLeaf = document.createElement("button");
-      wordLeaf.className = "cat-leaf";
-      wordLeaf.textContent = num + "·单词";
-      wordLeaf.dataset.lesson = ls.id;
-      wordLeaf.dataset.mode = "words";
-      wordLeaf.addEventListener("click", () => navigate("words", ls.id));
-      lsBody.appendChild(wordLeaf);
-
-      lsGroup.appendChild(lsBody);
-      tbBody.appendChild(lsGroup);
-    });
+    tb.lessons.forEach((ls) => tbBody.appendChild(renderLessonGroup(ls)));
     tbGroup.appendChild(tbBody);
     catEl.appendChild(tbGroup);
   });
+}
+
+function renderLessonGroup(ls) {
+  const lsGroup = document.createElement("div");
+  lsGroup.className = "cat-group open";
+  const lsHead = document.createElement("button");
+  lsHead.className = "cat-head";
+  lsHead.textContent = ls.title;
+  lsHead.addEventListener("click", () => lsGroup.classList.toggle("open"));
+  lsGroup.appendChild(lsHead);
+
+  const lsBody = document.createElement("div");
+  lsBody.className = "cat-body";
+
+  const dlgLeaf = document.createElement("button");
+  dlgLeaf.className = "cat-leaf";
+  dlgLeaf.textContent = "对话";
+  dlgLeaf.dataset.lesson = ls.id;
+  dlgLeaf.dataset.mode = "dialogue";
+  dlgLeaf.addEventListener("click", () => navigate("dialogue", ls.id));
+  lsBody.appendChild(dlgLeaf);
+
+  const wordLeaf = document.createElement("button");
+  wordLeaf.className = "cat-leaf";
+  wordLeaf.textContent = "单词";
+  wordLeaf.dataset.lesson = ls.id;
+  wordLeaf.dataset.mode = "words";
+  wordLeaf.addEventListener("click", () => navigate("words", ls.id));
+  lsBody.appendChild(wordLeaf);
+
+  lsGroup.appendChild(lsBody);
+  return lsGroup;
 }
 
 function markActiveLeaf(lessonId, mode) {
