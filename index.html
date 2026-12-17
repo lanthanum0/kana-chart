@@ -381,6 +381,7 @@
       <button class="seg-btn" id="setR">罗马音</button>
       <button class="seg-btn" id="setH">平假名</button>
       <button class="seg-btn" id="setK">片假名</button>
+      <button class="seg-btn" id="clearKanaBtn">全部清除</button>
     </div>
   </div>
 
@@ -399,6 +400,11 @@
     <h1>英文字母</h1>
     <p class="sub">アルファベットの読み方</p>
   </header>
+  <div class="toolbar">
+    <div class="seg">
+      <button class="seg-btn" id="clearAlphabetBtn">全部清除</button>
+    </div>
+  </div>
   <div id="alphabetGrid"></div>
   <p class="hint">单击卡片：英文字母 ↔ 片假名读音</p>
 </div>
@@ -667,6 +673,7 @@ function setAll(ns) {
 document.getElementById("setR").addEventListener("click", () => setAll(0));
 document.getElementById("setH").addEventListener("click", () => setAll(1));
 document.getElementById("setK").addEventListener("click", () => setAll(2));
+document.getElementById("clearKanaBtn").addEventListener("click", () => setAll(0));
 
 // --- sidebar & view switching ---
 const menuBtn = document.getElementById("menuBtn");
@@ -792,6 +799,9 @@ function renderAlphabet() {
   host.appendChild(grid);
 }
 renderAlphabet();
+document.getElementById("clearAlphabetBtn").addEventListener("click", () => {
+  document.querySelectorAll("#alphabetGrid .kana").forEach((c) => c.classList.remove("is-flipped"));
+});
 
 // --- 对话学习视图 ---
 const grammarMap = {};
