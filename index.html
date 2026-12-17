@@ -141,6 +141,12 @@
   }
   .gram-hl:active { background: #ffd34d; }
   .gram-hl.selected { background: #e89b1a; box-shadow: 0 0 0 1px #b57d0f inset; color: #241a00; font-weight: 600; }
+  .word-hl {
+    background: #d6e9ff; border-radius: 5px; padding: 0 2px; cursor: pointer;
+    box-shadow: 0 0 0 1px #a9cdf5 inset;
+  }
+  .word-hl:active { background: #bfdcff; }
+  .word-hl.selected { background: #5b9bd5; box-shadow: 0 0 0 1px #3a7bc0 inset; color: #fff; font-weight: 600; }
   .grammar-panel { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
   .grammar-panel[hidden] { display: none; }
   .gram-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
@@ -164,6 +170,13 @@
     color: var(--muted); line-height: 1; padding: 2px 6px; border-radius: 6px;
   }
   .gram-close:hover { background: #f3efe8; }
+  .word-panel { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .word-panel[hidden] { display: none; }
+  .word-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
+  .word-card .w-head { font-size: 16px; font-weight: 700; color: var(--accent); }
+  .word-card .w-head .w-rd { font-size: 13px; font-weight: 500; color: #2273a3; margin-left: 8px; }
+  .word-card .w-mean { font-size: 14px; color: #333; margin-top: 6px; line-height: 1.6; }
+  .word-card .w-tag { display: inline-block; margin-top: 8px; font-size: 11px; color: var(--muted); background: #f0ece3; padding: 2px 9px; border-radius: 999px; }
   .dlg-menu {
     position: fixed; z-index: 70; background: #26262e; color: #f5f3ef; border-radius: 12px;
     box-shadow: 0 14px 34px rgba(0,0,0,.30); padding: 6px; min-width: 150px;
@@ -1101,6 +1114,11 @@ function renderDialogueSection(d) {
   panel.hidden = true;
   sec.appendChild(panel);
 
+  const wordPanel = document.createElement("div");
+  wordPanel.className = "word-panel";
+  wordPanel.hidden = true;
+  sec.appendChild(wordPanel);
+
   return sec;
 }
 
@@ -1125,7 +1143,7 @@ function renderLine(line, sec, side) {
   bubble.className = "bubble";
   bubble._line = line;
   bubble._sec = sec;
-  bubble._st = { zh: false, ruby: false, grammar: false };
+  bubble._st = { zh: false, ruby: false, grammar: false, word: false };
   renderBubble(bubble);
   attachBubbleGestures(bubble);
   col.appendChild(bubble);
@@ -1151,6 +1169,8 @@ function renderBubble(bubble) {
   const st = bubble._st;
   const selEl = bubble.querySelector(".gram-hl.selected");
   const selGid = selEl ? selEl.dataset.gid : null;
+  const selWordEl = bubble.querySelector(".word-hl.selected");
+  const selWi = selWordEl ? selWordEl.dataset.wi : null;
 
   if (st.zh) {
     bubble.textContent = "";
@@ -1166,10 +1186,11 @@ function renderBubble(bubble) {
       bubble.appendChild(badge);
     }
     if (selGid) closeGrammarPanel(sec);
+    if (selWi) closeWordPanel(sec);
     return;
   }
   bubble.classList.remove("flip");
-  bubble.innerHTML = renderLineText(line.jp, line.ruby || [], st.ruby, st.grammar);
+  bubble.innerHTML = renderLineText(line.jp, line.ruby || [], st.ruby, st.grammar, st.word);
   if (st.grammar) {
     bubble.querySelectorAll(".gram-hl").forEach((hl) => {
       if (selGid && hl.dataset.gid === selGid) hl.classList.add("selected");
@@ -1181,14 +1202,26 @@ function renderBubble(bubble) {
   } else if (selGid) {
     closeGrammarPanel(sec);
   }
+  if (st.word) {
+    bubble.querySelectorAll(".word-hl").forEach((hl) => {
+      if (selWi && hl.dataset.wi === selWi) hl.classList.add("selected");
+      hl.addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleWordPanel(sec, hl);
+      });
+    });
+  } else if (selWi) {
+    closeWordPanel(sec);
+  }
 }
 
 function applyBubbleMode(bubble, mode) {
   const st = bubble._st;
-  if (mode === "none") { st.zh = st.ruby = st.grammar = false; }
-  else if (mode === "zh") { st.zh = !st.zh; if (st.zh) { st.ruby = false; st.grammar = false; } }
+  if (mode === "none") { st.zh = st.ruby = st.grammar = st.word = false; }
+  else if (mode === "zh") { st.zh = !st.zh; if (st.zh) { st.ruby = false; st.grammar = false; st.word = false; } }
   else if (mode === "ruby") { st.ruby = !st.ruby; if (st.ruby) st.zh = false; }
   else if (mode === "grammar") { st.grammar = !st.grammar; if (st.grammar) st.zh = false; }
+  else if (mode === "word") { st.word = !st.word; if (st.word) st.zh = false; }
   renderBubble(bubble);
 }
 
@@ -1202,10 +1235,10 @@ function rubyAll() {
 
 function clearAll() {
   document.querySelectorAll("#lessonBody .bubble").forEach((b) => {
-    b._st.zh = b._st.ruby = b._st.grammar = false;
+    b._st.zh = b._st.ruby = b._st.grammar = b._st.word = false;
     renderBubble(b);
   });
-  document.querySelectorAll("#lessonBody .dlg-sec").forEach((sec) => closeGrammarPanel(sec));
+  document.querySelectorAll("#lessonBody .dlg-sec").forEach((sec) => { closeGrammarPanel(sec); closeWordPanel(sec); });
 }
 
 document.getElementById("rubyAllBtn").addEventListener("click", rubyAll);
@@ -1238,32 +1271,83 @@ function findMatches(jp) {
   return picked;
 }
 
-function renderLineText(jp, ruby, withRuby, withGrammar) {
-  const items = [];
-  if (withGrammar) {
-    findMatches(jp).forEach((m) => items.push({ s: m.start, e: m.end, kind: "g", gid: m.gid }));
+function wordMatchStrings(word) {
+  const s = word.replace(/^～/, "").replace(/～/g, "");
+  if (s.includes("／")) return s.split("／").map((x) => x.replace(/^～/, "")).filter(Boolean);
+  return [s];
+}
+
+function findWordMatches(jp) {
+  const lesson = lessonMap[currentLessonId];
+  const words = (lesson && lesson.words) || [];
+  const all = [];
+  words.forEach((w, wi) => {
+    if (!w.meaning) return;
+    wordMatchStrings(w.word).forEach((m) => {
+      if (m.length < 2) return;
+      let idx = jp.indexOf(m);
+      while (idx !== -1) {
+        all.push({ start: idx, end: idx + m.length, wi });
+        idx = jp.indexOf(m, idx + 1);
+      }
+    });
+  });
+  all.sort((a, b) => (b.end - b.start) - (a.end - a.start) || a.start - b.start);
+  const picked = [];
+  const used = new Set();
+  for (const m of all) {
+    let ok = true;
+    for (let i = m.start; i < m.end; i++) { if (used.has(i)) { ok = false; break; } }
+    if (ok) { picked.push(m); for (let i = m.start; i < m.end; i++) used.add(i); }
   }
+  picked.sort((a, b) => a.start - b.start);
+  return picked;
+}
+
+function renderLineText(jp, ruby, withRuby, withGrammar, withWord) {
+  const ivs = [];
+  if (withGrammar) findMatches(jp).forEach((m) => ivs.push({ s: m.start, e: m.end, k: "g", gid: m.gid }));
+  if (withWord) findWordMatches(jp).forEach((m) => ivs.push({ s: m.start, e: m.end, k: "w", wi: m.wi }));
   if (withRuby) {
     ruby.forEach((r) => {
       const s = jp.indexOf(r.base);
-      if (s !== -1) items.push({ s, e: s + r.base.length, kind: "r", reading: r.reading });
+      if (s !== -1) ivs.push({ s, e: s + r.base.length, k: "r", reading: r.reading });
     });
   }
-  items.sort((a, b) => a.s - b.s || (b.e - b.s) - (a.e - a.s));
+
+  ivs.sort((a, b) => a.s - b.s || (b.e - b.s) - (a.e - a.s));
+
+  const roots = [];
+  const stack = [];
+  ivs.forEach((iv) => {
+    while (stack.length && stack[stack.length - 1].e <= iv.s) stack.pop();
+    if (stack.length) { const p = stack[stack.length - 1]; (p.children || (p.children = [])).push(iv); }
+    else roots.push(iv);
+    stack.push(iv);
+  });
+
+  function renderNode(iv) {
+    let html = "";
+    let pos = iv.s;
+    (iv.children || []).forEach((ch) => {
+      if (ch.s > pos) html += escapeHtml(jp.slice(pos, ch.s));
+      html += renderNode(ch);
+      pos = ch.e;
+    });
+    if (pos < iv.e) html += escapeHtml(jp.slice(pos, iv.e));
+    if (iv.k === "g") return `<span class="gram-hl" data-gid="${iv.gid}">${html}</span>`;
+    if (iv.k === "w") return `<span class="word-hl" data-wi="${iv.wi}">${html}</span>`;
+    return `<ruby>${html}<rt>${escapeHtml(iv.reading)}</rt></ruby>`;
+  }
+
   let out = "";
   let pos = 0;
-  for (const it of items) {
-    if (it.s < pos) continue;
-    if (it.s > pos) out += escapeHtml(jp.slice(pos, it.s));
-    const text = jp.slice(it.s, it.e);
-    if (it.kind === "g") {
-      out += `<span class="gram-hl" data-gid="${it.gid}">${escapeHtml(text)}</span>`;
-    } else {
-      out += `<ruby>${escapeHtml(text)}<rt>${escapeHtml(it.reading)}</rt></ruby>`;
-    }
-    pos = it.e;
-  }
-  out += escapeHtml(jp.slice(pos));
+  roots.forEach((r) => {
+    if (r.s > pos) out += escapeHtml(jp.slice(pos, r.s));
+    out += renderNode(r);
+    pos = r.e;
+  });
+  if (pos < jp.length) out += escapeHtml(jp.slice(pos));
   return out;
 }
 
@@ -1348,12 +1432,83 @@ function renderGrammarCard(g) {
   return card;
 }
 
+function toggleWordPanel(sec, hl) {
+  const wi = parseInt(hl.dataset.wi, 10);
+  const panel = sec.querySelector(".word-panel");
+  if (!panel.hidden && panel.dataset.wi === String(wi) && hl.classList.contains("selected")) {
+    closeWordPanel(sec);
+    return;
+  }
+  openWordPanel(sec, wi);
+  sec.querySelectorAll(".word-hl.selected").forEach((x) => x.classList.remove("selected"));
+  hl.classList.add("selected");
+}
+
+function openWordPanel(sec, wi) {
+  const lesson = lessonMap[currentLessonId];
+  const w = lesson && lesson.words && lesson.words[wi];
+  if (!w) return;
+  const panel = sec.querySelector(".word-panel");
+  panel.innerHTML = "";
+  const head = document.createElement("div");
+  head.className = "gram-panel-head";
+  const title = document.createElement("span");
+  title.textContent = "单词释义";
+  const closeBtn = document.createElement("button");
+  closeBtn.className = "gram-close";
+  closeBtn.setAttribute("aria-label", "关闭");
+  closeBtn.textContent = "×";
+  closeBtn.addEventListener("click", () => closeWordPanel(sec));
+  head.append(title, closeBtn);
+  panel.appendChild(head);
+  panel.appendChild(renderWordCard(w));
+  panel.hidden = false;
+  panel.dataset.wi = String(wi);
+}
+
+function closeWordPanel(sec) {
+  const panel = sec.querySelector(".word-panel");
+  panel.innerHTML = "";
+  panel.hidden = true;
+  delete panel.dataset.wi;
+  sec.querySelectorAll(".word-hl.selected").forEach((x) => x.classList.remove("selected"));
+}
+
+function renderWordCard(w) {
+  const card = document.createElement("div");
+  card.className = "word-card";
+  const head = document.createElement("div");
+  head.className = "w-head";
+  head.textContent = w.word;
+  if (w.reading) {
+    const rd = document.createElement("span");
+    rd.className = "w-rd";
+    rd.textContent = w.reading;
+    head.appendChild(rd);
+  }
+  card.appendChild(head);
+  if (w.meaning) {
+    const mean = document.createElement("div");
+    mean.className = "w-mean";
+    mean.textContent = w.meaning;
+    card.appendChild(mean);
+  }
+  if (w.pos) {
+    const tag = document.createElement("span");
+    tag.className = "w-tag";
+    tag.textContent = w.pos;
+    card.appendChild(tag);
+  }
+  return card;
+}
+
 const analysisMenu = document.createElement("div");
 analysisMenu.className = "dlg-menu";
 analysisMenu.hidden = true;
 analysisMenu.innerHTML = `
   <div class="dlg-menu-title">解析方式</div>
   <button data-mode="grammar">语法</button>
+  <button data-mode="word">单词</button>
   <button data-mode="zh">中文释义</button>
   <button data-mode="ruby">假名注音</button>
   <button data-mode="none">仅日文</button>
