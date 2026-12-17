@@ -248,6 +248,7 @@
   }
   .seg-btn:hover { background: rgba(0,0,0,.05); }
   .seg-btn:active { background: rgba(0,0,0,.09); }
+  .seg-btn.selected { background: var(--accent); color: #fff; }
 
   .grid {
     display: grid;
@@ -1228,11 +1229,14 @@ function applyBubbleMode(bubble, mode) {
 }
 
 function allMode(mode) {
+  const btn = document.getElementById(mode + "AllBtn");
+  const on = !btn.classList.contains("selected");
   document.querySelectorAll("#lessonBody .bubble").forEach((b) => {
-    b._st[mode] = true;
-    b._st.zh = false;
+    b._st[mode] = on;
+    if (on) b._st.zh = false;
     renderBubble(b);
   });
+  btn.classList.toggle("selected", on);
 }
 function rubyAll() { allMode("ruby"); }
 function grammarAll() { allMode("grammar"); }
@@ -1244,6 +1248,7 @@ function clearAll() {
     renderBubble(b);
   });
   document.querySelectorAll("#lessonBody .dlg-sec").forEach((sec) => { closeGrammarPanel(sec); closeWordPanel(sec); });
+  ["ruby", "grammar", "word"].forEach((mode) => document.getElementById(mode + "AllBtn").classList.remove("selected"));
 }
 
 document.getElementById("rubyAllBtn").addEventListener("click", rubyAll);
