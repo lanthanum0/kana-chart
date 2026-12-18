@@ -38,6 +38,16 @@
               "id": "lesson05",
               "file": "lesson05.json",
               "title": "第5课 森さんは7時に起きます"
+            },
+            {
+              "id": "lesson06",
+              "file": "lesson06.json",
+              "title": "第6课 吉田さんは来月中国へ行きます"
+            },
+            {
+              "id": "lesson07",
+              "file": "lesson07.json",
+              "title": "第7课 李さんは毎日コーヒーを飲みます"
             }
           ]
         }

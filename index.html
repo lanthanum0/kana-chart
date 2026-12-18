@@ -115,6 +115,12 @@
   }
   .dlg-sec-title { font-size: 15px; font-weight: 700; }
   .dlg-sec-page { font-size: 12px; color: var(--muted); }
+  .reading-sec { margin-bottom: 28px; }
+  .reading-sec:last-child { margin-bottom: 0; }
+  .reading-head { display: flex; align-items: baseline; justify-content: space-between; margin: 0 2px 8px; }
+  .reading-title { font-size: 15px; font-weight: 700; }
+  .reading-page { font-size: 12px; color: var(--muted); }
+  .reading-text { font-size: 15px; line-height: 1.9; padding: 16px 18px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 14px; }
   .row { display: flex; align-items: flex-end; gap: 8px; }
   .row.left { justify-content: flex-start; }
   .row.right { justify-content: flex-end; }
@@ -1121,6 +1127,30 @@ function renderLesson() {
   const body = document.getElementById("lessonBody");
   body.innerHTML = "";
   lesson.dialogues.forEach((d) => body.appendChild(renderDialogueSection(d)));
+  (lesson.readings || []).forEach((r) => body.appendChild(renderReadingSection(r)));
+}
+
+function renderReadingSection(r) {
+  const sec = document.createElement("section");
+  sec.className = "reading-sec";
+
+  const head = document.createElement("div");
+  head.className = "reading-head";
+  const title = document.createElement("span");
+  title.className = "reading-title";
+  title.textContent = r.title || "";
+  const page = document.createElement("span");
+  page.className = "reading-page";
+  page.textContent = "第 " + r.page + " 页";
+  head.append(title, page);
+  sec.appendChild(head);
+
+  const text = document.createElement("div");
+  text.className = "reading-text";
+  text.textContent = r.text || "";
+  sec.appendChild(text);
+
+  return sec;
 }
 
 function renderDialogueSection(d) {

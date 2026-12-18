@@ -1,0 +1,1272 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册（第二版）",
+    "lesson": "第7课 李さんは毎日コーヒーを飲みます（小李每天喝咖啡）",
+    "pdf_pages": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      114
+    ],
+    "generated_at": "2026-12-18"
+  },
+  "dialogues": [
+    {
+      "id": "lesson7-d1",
+      "page": 105,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "李さんは毎日コーヒーを飲みます。",
+          "zh": "小李每天喝咖啡。",
+          "zh_source": "ai",
+          "reading": "りさんはまいにちコーヒーをのみます",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "base": "飲み",
+              "reading": "のみ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "李さんは図書館で勉強します。",
+          "zh": "小李在图书馆学习。",
+          "zh_source": "ai",
+          "reading": "りさんはとしょかんでべんきょうします",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "図書館",
+              "reading": "としょかん"
+            },
+            {
+              "base": "勉強",
+              "reading": "べんきょう"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "わたしは毎朝パンかお粥を食べます。",
+          "zh": "我每天早晨吃面包或稀饭。",
+          "zh_source": "ai",
+          "reading": "わたしはまいあさパンかおかゆをたべます",
+          "ruby": [
+            {
+              "base": "毎朝",
+              "reading": "まいあさ"
+            },
+            {
+              "base": "粥",
+              "reading": "かゆ"
+            },
+            {
+              "base": "食べ",
+              "reading": "たべ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "コーラとケーキをください。",
+          "zh": "请给我可乐和蛋糕。",
+          "zh_source": "ai",
+          "reading": "コーラとケーキをください",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson7-d2",
+      "page": 105,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "李さん、今朝うちで新聞を読みましたか。",
+          "zh": "小李，今天早上在家看报纸了吗？",
+          "zh_source": "ai",
+          "reading": "りさん、けさうちでしんぶんをよみましたか",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "今朝",
+              "reading": "けさ"
+            },
+            {
+              "base": "新聞",
+              "reading": "しんぶん"
+            },
+            {
+              "base": "読み",
+              "reading": "よみ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ、読みませんでした。",
+          "zh": "不，没看。",
+          "zh_source": "ai",
+          "reading": "いいえ、よみませんでした",
+          "ruby": [
+            {
+              "base": "読み",
+              "reading": "よみ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson7-d3",
+      "page": 105,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "今朝何を食べましたか。",
+          "zh": "今天早上吃什么了？",
+          "zh_source": "ai",
+          "reading": "けさなにをたべましたか",
+          "ruby": [
+            {
+              "base": "今朝",
+              "reading": "けさ"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "食べ",
+              "reading": "たべ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "何も食べませんでした。",
+          "zh": "什么也没吃。",
+          "zh_source": "ai",
+          "reading": "なにもたべませんでした",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "食べ",
+              "reading": "たべ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson7-d4",
+      "page": 105,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "吉田さん、日曜日何をしますか。",
+          "zh": "吉田先生，星期天做什么？",
+          "zh_source": "ai",
+          "reading": "よしださん、にちようびなにをしますか",
+          "ruby": [
+            {
+              "base": "吉田",
+              "reading": "よしだ"
+            },
+            {
+              "base": "日曜日",
+              "reading": "にちようび"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "テニスかジョギングをします。",
+          "zh": "打网球或慢跑。",
+          "zh_source": "ai",
+          "reading": "テニスかジョギングをします",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson7-d5",
+      "page": 105,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "いらっしゃいませ。",
+          "zh": "欢迎光临。",
+          "zh_source": "ai",
+          "reading": "いらっしゃいませ",
+          "ruby": []
+        },
+        {
+          "speaker": "乙",
+          "jp": "このノートと鉛筆をください。",
+          "zh": "请给我这个笔记本和铅笔。",
+          "zh_source": "ai",
+          "reading": "このノートとえんぴつをください",
+          "ruby": [
+            {
+              "base": "鉛筆",
+              "reading": "えんぴつ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson7-d6",
+      "page": 110,
+      "title": "应用课文 昼ご飯",
+      "lines": [
+        {
+          "speaker": "吉田",
+          "jp": "李さん、これから昼ご飯ですか。",
+          "zh": "小李，现在去吃午饭吗？",
+          "zh_source": "ai",
+          "reading": "りさん、これからひるごはんですか",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "昼",
+              "reading": "ひる"
+            },
+            {
+              "base": "飯",
+              "reading": "はん"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "はい、小野さんといっしょに行きます。",
+          "zh": "是的，和小野一起去。",
+          "zh_source": "ai",
+          "reading": "はい、おのさんといっしょにいきます",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "課長は？",
+          "zh": "科长呢？",
+          "zh_source": "ai",
+          "reading": "かちょうは",
+          "ruby": [
+            {
+              "base": "課長",
+              "reading": "かちょう"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "コンビニでお弁当とお茶を買いました。",
+          "zh": "在便利店买了盒饭和茶。",
+          "zh_source": "ai",
+          "reading": "コンビニでおべんとうとおちゃをかいました",
+          "ruby": [
+            {
+              "base": "弁当",
+              "reading": "べんとう"
+            },
+            {
+              "base": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "base": "買い",
+              "reading": "かい"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "いつもコンビニですか。",
+          "zh": "您总是在便利店吃吗？",
+          "zh_source": "ai",
+          "reading": "いつもコンビニですか",
+          "ruby": []
+        },
+        {
+          "speaker": "吉田",
+          "jp": "いいえ。いつもはそば屋でそばかうどんを食べます。",
+          "zh": "不。平时在荞麦面馆吃荞麦面或面条。",
+          "zh_source": "ai",
+          "reading": "いいえ。いつもはそばやでそばかうどんをたべます",
+          "ruby": [
+            {
+              "base": "屋",
+              "reading": "や"
+            },
+            {
+              "base": "食べ",
+              "reading": "たべ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "そうですか。",
+          "zh": "是吗。",
+          "zh_source": "ai",
+          "reading": "そうですか",
+          "ruby": []
+        },
+        {
+          "speaker": "小野",
+          "jp": "李さん、今日はそば屋へ行きますか。",
+          "zh": "小李，今天去荞麦面馆吗？",
+          "zh_source": "ai",
+          "reading": "りさん、きょうはそばやへいきますか",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "屋",
+              "reading": "や"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "そうですね。",
+          "zh": "好啊。",
+          "zh_source": "ai",
+          "reading": "そうですね",
+          "ruby": []
+        },
+        {
+          "speaker": "小野",
+          "jp": "じゃあ、課長、失礼します。",
+          "zh": "那么，科长，我们先告辞了。",
+          "zh_source": "ai",
+          "reading": "じゃあ、かちょう、しつれいします",
+          "ruby": [
+            {
+              "base": "課長",
+              "reading": "かちょう"
+            },
+            {
+              "base": "失礼",
+              "reading": "しつれい"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "いってらっしゃい。",
+          "zh": "路上小心。",
+          "zh_source": "ai",
+          "reading": "いってらっしゃい",
+          "ruby": []
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson7-d7",
+      "page": 110,
+      "title": "应用课文 昼ご飯",
+      "lines": [
+        {
+          "speaker": "店員",
+          "jp": "いらっしゃいませ。",
+          "zh": "欢迎光临。",
+          "zh_source": "ai",
+          "reading": "いらっしゃいませ",
+          "ruby": []
+        },
+        {
+          "speaker": "小野",
+          "jp": "すみません、親子丼をください。李さんは？",
+          "zh": "劳驾，请来一份鸡肉鸡蛋盖饭。小李呢？",
+          "zh_source": "ai",
+          "reading": "すみません、おやこどんをください。りさんは",
+          "ruby": [
+            {
+              "base": "親子丼",
+              "reading": "おやこどん"
+            },
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "わたしもそれをください。",
+          "zh": "我也要那个。",
+          "zh_source": "ai",
+          "reading": "わたしもそれをください",
+          "ruby": []
+        },
+        {
+          "speaker": "店員",
+          "jp": "かしこまりました。",
+          "zh": "好的。",
+          "zh_source": "ai",
+          "reading": "かしこまりました",
+          "ruby": []
+        }
+      ],
+      "part": 2
+    }
+  ],
+  "words": [
+    {
+      "page": 114,
+      "word": "コーヒー",
+      "reading": "コーヒー",
+      "pos": "名",
+      "meaning": "咖啡",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "コーラ",
+      "reading": "コーラ",
+      "pos": "名",
+      "meaning": "可乐",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "お茶",
+      "reading": "おちゃ",
+      "pos": "名",
+      "meaning": "茶",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "ワイン",
+      "reading": "ワイン",
+      "pos": "名",
+      "meaning": "葡萄酒",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "パン",
+      "reading": "パン",
+      "pos": "名",
+      "meaning": "面包",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "ケーキ",
+      "reading": "ケーキ",
+      "pos": "名",
+      "meaning": "蛋糕",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "お粥",
+      "reading": "おかゆ",
+      "pos": "名",
+      "meaning": "粥",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "昼ご飯",
+      "reading": "ひるごはん",
+      "pos": "名",
+      "meaning": "午饭",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "お弁当",
+      "reading": "おべんとう",
+      "pos": "名",
+      "meaning": "盒饭",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "そば",
+      "reading": "そば",
+      "pos": "名",
+      "meaning": "荞麦面",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "うどん",
+      "reading": "うどん",
+      "pos": "名",
+      "meaning": "面条",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "親子丼",
+      "reading": "おやこどん",
+      "pos": "名",
+      "meaning": "鸡肉鸡蛋盖饭",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "カレー",
+      "reading": "カレー",
+      "pos": "名",
+      "meaning": "咖喱（饭）",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "卵",
+      "reading": "たまご",
+      "pos": "名",
+      "meaning": "鸡蛋",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "リンゴ",
+      "reading": "リンゴ",
+      "pos": "名",
+      "meaning": "苹果",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "イチゴ",
+      "reading": "イチゴ",
+      "pos": "名",
+      "meaning": "草莓",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "そば屋",
+      "reading": "そばや",
+      "pos": "名",
+      "meaning": "荞麦面馆",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "テニス",
+      "reading": "テニス",
+      "pos": "名",
+      "meaning": "网球",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "ジョギング",
+      "reading": "ジョギング",
+      "pos": "名",
+      "meaning": "慢跑，跑步",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "サッカー",
+      "reading": "サッカー",
+      "pos": "名",
+      "meaning": "足球",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "野球",
+      "reading": "やきゅう",
+      "pos": "名",
+      "meaning": "棒球",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "申込書",
+      "reading": "もうしこみしょ",
+      "pos": "名",
+      "meaning": "申请书",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "手紙",
+      "reading": "てがみ",
+      "pos": "名",
+      "meaning": "信",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "CD",
+      "reading": "シーディー",
+      "pos": "名",
+      "meaning": "CD",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "音楽",
+      "reading": "おんがく",
+      "pos": "名",
+      "meaning": "音乐",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "映画",
+      "reading": "えいが",
+      "pos": "名",
+      "meaning": "电影",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "動物園",
+      "reading": "どうぶつえん",
+      "pos": "名",
+      "meaning": "动物园",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "パンダ",
+      "reading": "パンダ",
+      "pos": "名",
+      "meaning": "熊猫",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "飲みます",
+      "reading": "のみます",
+      "pos": "动1",
+      "meaning": "喝",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "買います",
+      "reading": "かいます",
+      "pos": "动1",
+      "meaning": "买",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "撮ります",
+      "reading": "とります",
+      "pos": "动1",
+      "meaning": "拍照，拍摄",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "書きます",
+      "reading": "かきます",
+      "pos": "动1",
+      "meaning": "写",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "読みます",
+      "reading": "よみます",
+      "pos": "动1",
+      "meaning": "读",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "聞きます",
+      "reading": "ききます",
+      "pos": "动1",
+      "meaning": "听",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "食べます",
+      "reading": "たべます",
+      "pos": "动2",
+      "meaning": "吃",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "見ます",
+      "reading": "みます",
+      "pos": "动2",
+      "meaning": "看",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "します",
+      "reading": "します",
+      "pos": "动3",
+      "meaning": "干，做",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "掃除します",
+      "reading": "そうじします",
+      "pos": "动3",
+      "meaning": "打扫，扫除",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "これから",
+      "reading": "これから",
+      "pos": "副",
+      "meaning": "从现在起，今后",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "じゃあ／では",
+      "reading": "じゃあ／では",
+      "pos": "连",
+      "meaning": "那么",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "いらっしゃいませ",
+      "reading": "いらっしゃいませ",
+      "pos": null,
+      "meaning": "欢迎光临",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "失礼します",
+      "reading": "しつれいします",
+      "pos": null,
+      "meaning": "告辞了，我走了",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "失礼しました",
+      "reading": "しつれいしました",
+      "pos": null,
+      "meaning": "打搅了，失礼了",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "いってまいります",
+      "reading": "いってまいります",
+      "pos": null,
+      "meaning": "我走了",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "いってきます",
+      "reading": "いってきます",
+      "pos": null,
+      "meaning": "我走了",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "いってらっしゃい",
+      "reading": "いってらっしゃい",
+      "pos": null,
+      "meaning": "你走好",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "ただいま",
+      "reading": "ただいま",
+      "pos": null,
+      "meaning": "我回来了",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "お帰りなさい",
+      "reading": "おかえりなさい",
+      "pos": null,
+      "meaning": "你回来了",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "かしこまりました",
+      "reading": "かしこまりました",
+      "pos": null,
+      "meaning": "我知道了",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "お邪魔します",
+      "reading": "おじゃまします",
+      "pos": null,
+      "meaning": "打扰了",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "ください",
+      "reading": "ください",
+      "pos": null,
+      "meaning": "给我",
+      "category": null
+    },
+    {
+      "page": 114,
+      "word": "午前中",
+      "reading": "ごぜんちゅう",
+      "pos": null,
+      "meaning": "上午",
+      "category": null
+    },
+    {
+      "page": 107,
+      "word": "起きます",
+      "reading": "おきます",
+      "pos": null,
+      "meaning": "起床",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "電話をかけます",
+      "reading": "でんわをかけます",
+      "pos": null,
+      "meaning": "打电话",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "窓を開けます",
+      "reading": "まどをあけます",
+      "pos": null,
+      "meaning": "开窗",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "ファックスを送ります",
+      "reading": "ファックスをおくります",
+      "pos": null,
+      "meaning": "发传真",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "資料を作ります",
+      "reading": "しりょうをつくります",
+      "pos": null,
+      "meaning": "做资料",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "顔を洗います",
+      "reading": "かおをあらいます",
+      "pos": null,
+      "meaning": "洗脸",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "歯を磨きます",
+      "reading": "はをみがきます",
+      "pos": null,
+      "meaning": "刷牙",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "銀行へ行きます",
+      "reading": "ぎんこうへいきます",
+      "pos": null,
+      "meaning": "去银行",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "髪をとかします",
+      "reading": "かみをとかします",
+      "pos": null,
+      "meaning": "梳头",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "お金を払います",
+      "reading": "おかねをはらいます",
+      "pos": null,
+      "meaning": "付款",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "服を着ます",
+      "reading": "ふくをきます",
+      "pos": null,
+      "meaning": "穿衣服",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "車を洗います",
+      "reading": "くるまをあらいます",
+      "pos": null,
+      "meaning": "洗车",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "お茶を入れます",
+      "reading": "おちゃをいれます",
+      "pos": null,
+      "meaning": "沏茶，泡茶",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "写真を撮ります",
+      "reading": "しゃしんをとります",
+      "pos": null,
+      "meaning": "拍照片",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "お茶を飲みます",
+      "reading": "おちゃをのみます",
+      "pos": null,
+      "meaning": "喝茶",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "ご飯を食べます",
+      "reading": "ごはんをたべます",
+      "pos": null,
+      "meaning": "吃饭",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "家へ帰ります",
+      "reading": "うちへかえります",
+      "pos": null,
+      "meaning": "回家",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "タバコを吸います",
+      "reading": "タバコをすいます",
+      "pos": null,
+      "meaning": "抽烟",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "かぎを開けます",
+      "reading": "かぎをあけます",
+      "pos": null,
+      "meaning": "开锁",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "新聞を読みます",
+      "reading": "しんぶんをよみます",
+      "pos": null,
+      "meaning": "看报纸",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "ドアを開けます",
+      "reading": "ドアをあけます",
+      "pos": null,
+      "meaning": "开门",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "靴を脱ぎます",
+      "reading": "くつをぬぎます",
+      "pos": null,
+      "meaning": "脱鞋",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "靴をはきます",
+      "reading": "くつをはきます",
+      "pos": null,
+      "meaning": "穿鞋",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "服を脱ぎます",
+      "reading": "ふくをぬぎます",
+      "pos": null,
+      "meaning": "脱衣服",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "ドアを閉めます",
+      "reading": "ドアをしめます",
+      "pos": null,
+      "meaning": "关门",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "かぎをかけます",
+      "reading": "かぎをかけます",
+      "pos": null,
+      "meaning": "锁门",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "電気をつけます",
+      "reading": "でんきをつけます",
+      "pos": null,
+      "meaning": "开灯",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "ごみを出します",
+      "reading": "ごみをだします",
+      "pos": null,
+      "meaning": "倒垃圾",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "テレビをつけます",
+      "reading": "テレビをつけます",
+      "pos": null,
+      "meaning": "开电视",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "テレビを見ます",
+      "reading": "テレビをみます",
+      "pos": null,
+      "meaning": "看电视",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "会社へ行きます",
+      "reading": "かいしゃへいきます",
+      "pos": null,
+      "meaning": "去公司",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "料理を作ります",
+      "reading": "りょうりをつくります",
+      "pos": null,
+      "meaning": "做饭",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "切符を買います",
+      "reading": "きっぷをかいます",
+      "pos": null,
+      "meaning": "买车票",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "シャワーを浴びます",
+      "reading": "シャワーをあびます",
+      "pos": null,
+      "meaning": "洗淋浴",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "雑誌を読みます",
+      "reading": "ざっしをよみます",
+      "pos": null,
+      "meaning": "看杂志",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "体を洗います",
+      "reading": "からだをあらいます",
+      "pos": null,
+      "meaning": "洗澡",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "音楽を聞きます",
+      "reading": "おんがくをききます",
+      "pos": null,
+      "meaning": "听音乐",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "頭を洗います",
+      "reading": "あたまをあらいます",
+      "pos": null,
+      "meaning": "洗头",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "メールを出します",
+      "reading": "メールをだします",
+      "pos": null,
+      "meaning": "发电子邮件",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "窓を閉めます",
+      "reading": "まどをしめます",
+      "pos": null,
+      "meaning": "关窗",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "書類を読みます",
+      "reading": "しょるいをよみます",
+      "pos": null,
+      "meaning": "看文件",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "電気を消します",
+      "reading": "でんきをけします",
+      "pos": null,
+      "meaning": "关灯",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "手紙を書きます",
+      "reading": "てがみをかきます",
+      "pos": null,
+      "meaning": "写信",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "寝ます",
+      "reading": "ねます",
+      "pos": null,
+      "meaning": "睡觉",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "切手をはります",
+      "reading": "きってをはります",
+      "pos": null,
+      "meaning": "贴邮票",
+      "category": "生活·动作"
+    },
+    {
+      "page": 107,
+      "word": "手紙を出します",
+      "reading": "てがみをだします",
+      "pos": null,
+      "meaning": "寄信",
+      "category": "生活·动作"
+    }
+  ],
+  "grammar_ids": [
+    "wo-object",
+    "de-action-place",
+    "ka-noun",
+    "wo-kudasai"
+  ],
+  "expression_ids": [
+    "nani-nan-reading",
+    "sou-desu-ka",
+    "sou-desu-ne",
+    "jaa",
+    "aisatsu-greetings",
+    "sumimasen",
+    "oyakodon",
+    "konbini"
+  ]
+}

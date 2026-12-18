@@ -1,0 +1,1297 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册（第二版）",
+    "lesson": "第6课 吉田さんは来月中国へ行きます（吉田先生下个月去中国）",
+    "pdf_pages": [
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      104
+    ],
+    "generated_at": "2026-12-18"
+  },
+  "dialogues": [
+    {
+      "id": "lesson6-d1",
+      "page": 95,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "吉田さんは来月中国へ行きます。",
+          "zh": "吉田先生下个月去中国。",
+          "zh_source": "ai",
+          "reading": "よしださんはらいげつちゅうごくへいきます",
+          "ruby": [
+            {
+              "base": "吉田",
+              "reading": "よしだ"
+            },
+            {
+              "base": "来月",
+              "reading": "らいげつ"
+            },
+            {
+              "base": "中国",
+              "reading": "ちゅうごく"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "李さんは先月北京から来ました。",
+          "zh": "小李上个月从北京来的。",
+          "zh_source": "ai",
+          "reading": "りさんはせんげつペキンからきました",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "先月",
+              "reading": "せんげつ"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "小野さんは友達と帰りました。",
+          "zh": "小野女士和朋友一块儿回去了。",
+          "zh_source": "ai",
+          "reading": "おのさんはともだちとかえりました",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "base": "帰り",
+              "reading": "かえり"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "森さんは東京から広島まで新幹線で行きます。",
+          "zh": "森先生从东京乘新干线去广岛。",
+          "zh_source": "ai",
+          "reading": "もりさんはとうきょうからひろしままでしんかんせんでいきます",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "base": "広島",
+              "reading": "ひろしま"
+            },
+            {
+              "base": "新幹線",
+              "reading": "しんかんせん"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson6-d2",
+      "page": 95,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "いつアメリカへ行きますか。",
+          "zh": "什么时候去美国？",
+          "zh_source": "ai",
+          "reading": "いつアメリカへいきますか",
+          "ruby": [
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "10月に行きます。",
+          "zh": "10月去。",
+          "zh_source": "ai",
+          "reading": "じゅうがつにいきます",
+          "ruby": [
+            {
+              "base": "10月",
+              "reading": "じゅうがつ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson6-d3",
+      "page": 95,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "駅へ何で行きますか。",
+          "zh": "怎么去车站？",
+          "zh_source": "ai",
+          "reading": "えきへなにでいきますか",
+          "ruby": [
+            {
+              "base": "駅",
+              "reading": "えき"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "自転車で行きます。",
+          "zh": "骑自行车去。",
+          "zh_source": "ai",
+          "reading": "じてんしゃでいきます",
+          "ruby": [
+            {
+              "base": "自転車",
+              "reading": "じてんしゃ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson6-d4",
+      "page": 95,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "だれと美術館へ行きますか。",
+          "zh": "和谁一起去美术馆？",
+          "zh_source": "ai",
+          "reading": "だれとびじゅつかんへいきますか",
+          "ruby": [
+            {
+              "base": "美術館",
+              "reading": "びじゅつかん"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "友達と行きます。",
+          "zh": "和朋友一起去。",
+          "zh_source": "ai",
+          "reading": "ともだちといきます",
+          "ruby": [
+            {
+              "base": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson6-d5",
+      "page": 95,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "大阪から上海まで飛行機で行きますか。",
+          "zh": "从大阪到上海坐飞机去吗？",
+          "zh_source": "ai",
+          "reading": "おおさかからシャンハイまでひこうきでいきますか",
+          "ruby": [
+            {
+              "base": "大阪",
+              "reading": "おおさか"
+            },
+            {
+              "base": "上海",
+              "reading": "シャンハイ"
+            },
+            {
+              "base": "飛行機",
+              "reading": "ひこうき"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ、フェリーで行きます。",
+          "zh": "不，坐渡轮去。",
+          "zh_source": "ai",
+          "reading": "いいえ、フェリーでいきます",
+          "ruby": [
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson6-d6",
+      "page": 100,
+      "title": "应用课文 交通機関",
+      "lines": [
+        {
+          "speaker": "吉田",
+          "jp": "李さん、昨日は何時にアパートへ帰りましたか。",
+          "zh": "小李，昨天几点回公寓的？",
+          "zh_source": "ai",
+          "reading": "りさん、きのうはなんじにアパートへかえりましたか",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            },
+            {
+              "base": "帰り",
+              "reading": "かえり"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ええと、たしか11時半ごろです。",
+          "zh": "嗯，好像是11点半左右。",
+          "zh_source": "ai",
+          "reading": "ええと、たしかじゅういちじはんごろです",
+          "ruby": [
+            {
+              "base": "11時半",
+              "reading": "じゅういちじはん"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "何で帰りましたか。タクシーですか。",
+          "zh": "怎么回去的？坐出租车吗？",
+          "zh_source": "ai",
+          "reading": "なにでかえりましたか。タクシーですか",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "帰り",
+              "reading": "かえり"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "電車です。渋谷まで電車で行きました。駅からアパートまで歩いて帰りました。",
+          "zh": "坐电车。到涩谷坐电车去的。从车站走回公寓的。",
+          "zh_source": "ai",
+          "reading": "でんしゃです。しぶやまででんしゃでいきました。えきからアパートであるいてかえりました",
+          "ruby": [
+            {
+              "base": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "base": "渋谷",
+              "reading": "しぶや"
+            },
+            {
+              "base": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            },
+            {
+              "base": "歩",
+              "reading": "ある"
+            },
+            {
+              "base": "帰り",
+              "reading": "かえり"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "小野さんは？",
+          "zh": "小野呢？",
+          "zh_source": "ai",
+          "reading": "おのさんは",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "わたしも電車です。駅からはタクシーでうちへ帰りました。",
+          "zh": "我也是坐电车。从车站坐出租车回家的。",
+          "zh_source": "ai",
+          "reading": "わたしもでんしゃです。えきからはタクシーでうちへかえりました",
+          "ruby": [
+            {
+              "base": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            },
+            {
+              "base": "帰り",
+              "reading": "かえり"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "何時に帰りましたか。",
+          "zh": "几点回去的？",
+          "zh_source": "ai",
+          "reading": "なんじにかえりましたか",
+          "ruby": [
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            },
+            {
+              "base": "帰り",
+              "reading": "かえり"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "12時ごろです。",
+          "zh": "12点左右。",
+          "zh_source": "ai",
+          "reading": "じゅうにじごろです",
+          "ruby": [
+            {
+              "base": "12時",
+              "reading": "じゅうにじ"
+            }
+          ]
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson6-d7",
+      "page": 100,
+      "title": "应用课文 交通機関",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "森さん、ゆうべはまっすぐ帰りましたか。",
+          "zh": "森，昨晚直接回家了吗？",
+          "zh_source": "ai",
+          "reading": "もりさん、ゆうべはまっすぐかえりましたか",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "帰り",
+              "reading": "かえり"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "いいえ、課長といっしょに銀座へ行きました。",
+          "zh": "没有，和课长一起去了银座。",
+          "zh_source": "ai",
+          "reading": "いいえ、かちょうといっしょにぎんざへいきました",
+          "ruby": [
+            {
+              "base": "課長",
+              "reading": "かちょう"
+            },
+            {
+              "base": "銀座",
+              "reading": "ぎんざ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "えっ、銀座ですか。",
+          "zh": "啊，银座？",
+          "zh_source": "ai",
+          "reading": "えっ、ぎんざですか",
+          "ruby": [
+            {
+              "base": "銀座",
+              "reading": "ぎんざ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "何時にうちへ帰りましたか。",
+          "zh": "几点回家的？",
+          "zh_source": "ai",
+          "reading": "なんじにうちへかえりましたか",
+          "ruby": [
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            },
+            {
+              "base": "帰り",
+              "reading": "かえり"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "夜中の2時です。",
+          "zh": "半夜2点。",
+          "zh_source": "ai",
+          "reading": "よなかのにじです",
+          "ruby": [
+            {
+              "base": "夜中",
+              "reading": "よなか"
+            },
+            {
+              "base": "2時",
+              "reading": "にじ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "2時ですか。それはお疲れ様でした。",
+          "zh": "2点啊。那可真辛苦了。",
+          "zh_source": "ai",
+          "reading": "にじですか。それはおつかれさまでした",
+          "ruby": [
+            {
+              "base": "2時",
+              "reading": "にじ"
+            },
+            {
+              "base": "疲",
+              "reading": "つか"
+            },
+            {
+              "base": "様",
+              "reading": "さま"
+            }
+          ]
+        }
+      ],
+      "part": 2
+    }
+  ],
+  "words": [
+    {
+      "page": 104,
+      "word": "来月",
+      "reading": "らいげつ",
+      "pos": "名",
+      "meaning": "下个月",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "先月",
+      "reading": "せんげつ",
+      "pos": "名",
+      "meaning": "上个月",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "夜中",
+      "reading": "よなか",
+      "pos": "名",
+      "meaning": "午夜，半夜",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "ゆうべ",
+      "reading": "ゆうべ",
+      "pos": "名",
+      "meaning": "昨天晚上",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "コンサート",
+      "reading": "コンサート",
+      "pos": "名",
+      "meaning": "音乐会",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "クリスマス",
+      "reading": "クリスマス",
+      "pos": "名",
+      "meaning": "圣诞节",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "誕生日",
+      "reading": "たんじょうび",
+      "pos": "名",
+      "meaning": "生日",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "こどもの日",
+      "reading": "こどものひ",
+      "pos": "名",
+      "meaning": "儿童节",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "夏休み",
+      "reading": "なつやすみ",
+      "pos": "名",
+      "meaning": "暑假",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "交通機関",
+      "reading": "こうつうきかん",
+      "pos": "名",
+      "meaning": "交通工具",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "新幹線",
+      "reading": "しんかんせん",
+      "pos": "名",
+      "meaning": "新干线",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "飛行機",
+      "reading": "ひこうき",
+      "pos": "名",
+      "meaning": "飞机",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "フェリー",
+      "reading": "フェリー",
+      "pos": "名",
+      "meaning": "渡轮",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "電車",
+      "reading": "でんしゃ",
+      "pos": "名",
+      "meaning": "电车",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "バス",
+      "reading": "バス",
+      "pos": "名",
+      "meaning": "公共汽车",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "タクシー",
+      "reading": "タクシー",
+      "pos": "名",
+      "meaning": "出租车",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "美術館",
+      "reading": "びじゅつかん",
+      "pos": "名",
+      "meaning": "美术馆",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "アパート",
+      "reading": "アパート",
+      "pos": "名",
+      "meaning": "公寓",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "うち",
+      "reading": "うち",
+      "pos": "名",
+      "meaning": "家",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "プール",
+      "reading": "プール",
+      "pos": "名",
+      "meaning": "游泳池",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "友達",
+      "reading": "ともだち",
+      "pos": "名",
+      "meaning": "朋友",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "弟",
+      "reading": "おとうと",
+      "pos": "名",
+      "meaning": "弟弟",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "行きます",
+      "reading": "いきます",
+      "pos": "动1",
+      "meaning": "去",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "帰ります",
+      "reading": "かえります",
+      "pos": "动1",
+      "meaning": "回来，回去",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "来ます",
+      "reading": "きます",
+      "pos": "动3",
+      "meaning": "来",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "たしか",
+      "reading": "たしか",
+      "pos": "副",
+      "meaning": "好像是，大概，的确",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "まっすぐ",
+      "reading": "まっすぐ",
+      "pos": "副",
+      "meaning": "径直，笔直",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "いっしょに",
+      "reading": "いっしょに",
+      "pos": "副",
+      "meaning": "一起",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "佐藤",
+      "reading": "さとう",
+      "pos": "专",
+      "meaning": "佐藤",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "北京",
+      "reading": "ペキン",
+      "pos": "专",
+      "meaning": "北京",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "アメリカ",
+      "reading": "アメリカ",
+      "pos": "专",
+      "meaning": "美国",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "韓国",
+      "reading": "かんこく",
+      "pos": "专",
+      "meaning": "韩国",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "フランス",
+      "reading": "フランス",
+      "pos": "专",
+      "meaning": "法国",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "広島",
+      "reading": "ひろしま",
+      "pos": "专",
+      "meaning": "广岛",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "京都",
+      "reading": "きょうと",
+      "pos": "专",
+      "meaning": "京都",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "北海道",
+      "reading": "ほっかいどう",
+      "pos": "专",
+      "meaning": "北海道",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "箱根",
+      "reading": "はこね",
+      "pos": "专",
+      "meaning": "箱根",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "銀座",
+      "reading": "ぎんざ",
+      "pos": "专",
+      "meaning": "银座",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "渋谷",
+      "reading": "しぶや",
+      "pos": "专",
+      "meaning": "涩谷",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "新宿",
+      "reading": "しんじゅく",
+      "pos": "专",
+      "meaning": "新宿",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "お疲れ様でした",
+      "reading": "おつかれさまでした",
+      "pos": null,
+      "meaning": "够累的",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "お先に失礼します",
+      "reading": "おさきにしつれいします",
+      "pos": null,
+      "meaning": "我先走了，我先告辞了",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "歩いて",
+      "reading": "あるいて",
+      "pos": null,
+      "meaning": "步行",
+      "category": null
+    },
+    {
+      "page": 104,
+      "word": "大変ですね",
+      "reading": "たいへんですね",
+      "pos": null,
+      "meaning": "真不容易，够受的，不得了",
+      "category": null
+    },
+    {
+      "page": 97,
+      "word": "1日",
+      "reading": "ついたち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "2日",
+      "reading": "ふつか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "3日",
+      "reading": "みっか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "4日",
+      "reading": "よっか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "5日",
+      "reading": "いつか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "6日",
+      "reading": "むいか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "7日",
+      "reading": "なのか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "8日",
+      "reading": "ようか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "9日",
+      "reading": "ここのか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "10日",
+      "reading": "とおか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "11日",
+      "reading": "じゅういちにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "12日",
+      "reading": "じゅうににち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "13日",
+      "reading": "じゅうさんにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "14日",
+      "reading": "じゅうよっか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "15日",
+      "reading": "じゅうごにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "16日",
+      "reading": "じゅうろくにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "17日",
+      "reading": "じゅうしちにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "18日",
+      "reading": "じゅうはちにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "19日",
+      "reading": "じゅうくにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "20日",
+      "reading": "はつか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "21日",
+      "reading": "にじゅういちにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "22日",
+      "reading": "にじゅうににち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "23日",
+      "reading": "にじゅうさんにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "24日",
+      "reading": "にじゅうよっか",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "25日",
+      "reading": "にじゅうごにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "26日",
+      "reading": "にじゅうろくにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "27日",
+      "reading": "にじゅうしちにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "28日",
+      "reading": "にじゅうはちにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "29日",
+      "reading": "にじゅうくにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "30日",
+      "reading": "さんじゅうにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 97,
+      "word": "31日",
+      "reading": "さんじゅういちにち",
+      "pos": null,
+      "meaning": null,
+      "category": "日期读法"
+    },
+    {
+      "page": 99,
+      "word": "1月",
+      "reading": "いちがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    },
+    {
+      "page": 99,
+      "word": "2月",
+      "reading": "にがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    },
+    {
+      "page": 99,
+      "word": "3月",
+      "reading": "さんがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    },
+    {
+      "page": 99,
+      "word": "4月",
+      "reading": "しがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    },
+    {
+      "page": 99,
+      "word": "5月",
+      "reading": "ごがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    },
+    {
+      "page": 99,
+      "word": "6月",
+      "reading": "ろくがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    },
+    {
+      "page": 99,
+      "word": "7月",
+      "reading": "しちがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    },
+    {
+      "page": 99,
+      "word": "8月",
+      "reading": "はちがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    },
+    {
+      "page": 99,
+      "word": "9月",
+      "reading": "くがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    },
+    {
+      "page": 99,
+      "word": "10月",
+      "reading": "じゅうがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    },
+    {
+      "page": 99,
+      "word": "11月",
+      "reading": "じゅういちがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    },
+    {
+      "page": 99,
+      "word": "12月",
+      "reading": "じゅうにがつ",
+      "pos": null,
+      "meaning": null,
+      "category": "月份"
+    }
+  ],
+  "readings": [
+    {
+      "page": 99,
+      "title": "自転車",
+      "text": "在东京都圈内，电车是主要的通勤手段。可是很多人住在离单位很远的地方，他们一般从家里先骑车到就近的车站，然后坐电车去公司上班。"
+    },
+    {
+      "page": 99,
+      "title": "末班电车",
+      "text": "在日本，夜里工作结束后，人们经常和公司里的同事、上司或者朋友去吃饭、喝酒。酒喝到很晚，往往有赶不上末班电车的情况。一般末班电车到深夜12点左右，但很多人住在离市中心很远的地方。通勤一般需要30分到两小时左右，这样一旦赶不上末班电车，就只能坐出租车回家。日语把末班电车称做「最終電車」，一般简称为「終電」。"
+    }
+  ],
+  "grammar_ids": [
+    "he-direction",
+    "kara-origin",
+    "to-companion",
+    "de-transport",
+    "kara-made-place",
+    "particle-wa"
+  ],
+  "expression_ids": [
+    "tashika",
+    "desu-usage-2",
+    "ie-uchi",
+    "massugu-kaerimasu",
+    "sore-usage",
+    "otsukaresama-deshita"
+  ]
+}
