@@ -3,31 +3,43 @@
     {
       "id": "shin-nihongo-1",
       "title": "新版中日交流标准日本语 初级 上册",
-      "lessons": [
+      "units": [
         {
-          "id": "lesson01",
-          "file": "lesson01.json",
-          "title": "第1课 李さんは中国人です"
+          "id": "unit1",
+          "title": "第1单元",
+          "lessons": [
+            {
+              "id": "lesson01",
+              "file": "lesson01.json",
+              "title": "第1课 李さんは中国人です"
+            },
+            {
+              "id": "lesson02",
+              "file": "lesson02.json",
+              "title": "第2课 これは本です"
+            },
+            {
+              "id": "lesson03",
+              "file": "lesson03.json",
+              "title": "第3课 ここはデパートです"
+            },
+            {
+              "id": "lesson04",
+              "file": "lesson04.json",
+              "title": "第4课 部屋に机といすがあります"
+            }
+          ]
         },
         {
-          "id": "lesson02",
-          "file": "lesson02.json",
-          "title": "第2课 これは本です"
-        },
-        {
-          "id": "lesson03",
-          "file": "lesson03.json",
-          "title": "第3课 ここはデパートです"
-        },
-        {
-          "id": "lesson04",
-          "file": "lesson04.json",
-          "title": "第4课 部屋に机といすがあります"
-        },
-        {
-          "id": "lesson05",
-          "file": "lesson05.json",
-          "title": "第5课 森さんは7時に起きます"
+          "id": "unit2",
+          "title": "第2单元",
+          "lessons": [
+            {
+              "id": "lesson05",
+              "file": "lesson05.json",
+              "title": "第5课 森さんは7時に起きます"
+            }
+          ]
         }
       ]
     }

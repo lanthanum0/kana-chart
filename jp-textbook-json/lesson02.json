@@ -260,7 +260,15 @@
             }
           ],
           "zh_source": "ai"
-        },
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson2-d7",
+      "page": 54,
+      "title": "应用课文 家族の写真",
+      "lines": [
         {
           "speaker": "李",
           "jp": "小野さん、これ、どうぞ。",
@@ -341,7 +349,8 @@
           "ruby": [],
           "zh_source": "ai"
         }
-      ]
+      ],
+      "part": 2
     }
   ],
   "words": [

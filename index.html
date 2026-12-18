@@ -90,6 +90,8 @@
   .cat-leaf.active { color: var(--accent); font-weight: 600; }
   .cat-group .cat-group > .cat-head { padding-left: 22px; }
   .cat-group .cat-group > .cat-body > .cat-leaf { padding-left: 36px; }
+  .cat-group .cat-group .cat-group > .cat-head { padding-left: 36px; }
+  .cat-group .cat-group .cat-group > .cat-body > .cat-leaf { padding-left: 52px; }
 
   /* --- 对话学习视图 --- */
   .dlg-wrap { max-width: 680px; margin: 0 auto; }
@@ -854,7 +856,7 @@ async function loadTextbookData() {
   const expr = await exprRes.json();
   expressionList = expr.expressions || [];
 
-  const lessons = catalogData.textbooks.flatMap((t) => t.lessons);
+  const lessons = catalogData.textbooks.flatMap((t) => t.units.flatMap((u) => u.lessons));
   await Promise.all(lessons.map(async (l) => {
     const r = await fetch("jp-textbook-json/" + l.file);
     lessonMap[l.id] = await r.json();
@@ -869,7 +871,7 @@ function renderCatalog() {
   const single = catalogData.textbooks.length === 1;
   catalogData.textbooks.forEach((tb) => {
     if (single) {
-      tb.lessons.forEach((ls) => catEl.appendChild(renderLessonGroup(ls)));
+      tb.units.forEach((u) => catEl.appendChild(renderUnitGroup(u)));
       return;
     }
     const tbGroup = document.createElement("div");
@@ -881,10 +883,25 @@ function renderCatalog() {
     tbGroup.appendChild(tbHead);
     const tbBody = document.createElement("div");
     tbBody.className = "cat-body";
-    tb.lessons.forEach((ls) => tbBody.appendChild(renderLessonGroup(ls)));
+    tb.units.forEach((u) => tbBody.appendChild(renderUnitGroup(u)));
     tbGroup.appendChild(tbBody);
     catEl.appendChild(tbGroup);
   });
+}
+
+function renderUnitGroup(u) {
+  const uGroup = document.createElement("div");
+  uGroup.className = "cat-group open";
+  const uHead = document.createElement("button");
+  uHead.className = "cat-head";
+  uHead.textContent = u.title;
+  uHead.addEventListener("click", () => uGroup.classList.toggle("open"));
+  uGroup.appendChild(uHead);
+  const uBody = document.createElement("div");
+  uBody.className = "cat-body";
+  u.lessons.forEach((ls) => uBody.appendChild(renderLessonGroup(ls)));
+  uGroup.appendChild(uBody);
+  return uGroup;
 }
 
 function renderLessonGroup(ls) {
@@ -943,7 +960,7 @@ function loadWords(lessonId) {
 
 function renderWords(lessonId) {
   const lesson = lessonMap[lessonId];
-  const tb = catalogData.textbooks.find((t) => t.lessons.some((l) => l.id === lessonId));
+  const tb = catalogData.textbooks.find((t) => t.units.some((u) => u.lessons.some((l) => l.id === lessonId)));
   const words = lesson.words || [];
 
   document.getElementById("wordCrumb").textContent = tb ? tb.title : "";
@@ -1090,7 +1107,7 @@ function makeWordCard(w) {
 
 function renderLesson() {
   const lesson = lessonMap[currentLessonId];
-  const tb = catalogData.textbooks.find((t) => t.lessons.some((l) => l.id === currentLessonId));
+  const tb = catalogData.textbooks.find((t) => t.units.some((u) => u.lessons.some((l) => l.id === currentLessonId)));
 
   document.getElementById("dlgCrumb").textContent = tb ? tb.title : "";
   const rawTitle = lesson.meta.lesson || "";
@@ -1116,7 +1133,7 @@ function renderDialogueSection(d) {
   head.className = "dlg-sec-head";
   const title = document.createElement("span");
   title.className = "dlg-sec-title";
-  title.textContent = d.title;
+  title.textContent = d.title + (d.part ? "（" + d.part + "）" : "");
   const page = document.createElement("span");
   page.className = "dlg-sec-page";
   page.textContent = "第 " + d.page + " 页";
@@ -1592,8 +1609,8 @@ function parseRoute() {
 
 function firstLessonId() {
   const tb = catalogData && catalogData.textbooks[0];
-  if (!tb || !tb.lessons[0]) return null;
-  return tb.lessons[0].id;
+  if (!tb || !tb.units[0] || !tb.units[0].lessons[0]) return null;
+  return tb.units[0].lessons[0].id;
 }
 
 function navigate(view, lessonId) {
