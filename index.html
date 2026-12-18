@@ -906,7 +906,7 @@ function renderUnitGroup(u) {
 
 function renderLessonGroup(ls) {
   const lsGroup = document.createElement("div");
-  lsGroup.className = "cat-group open";
+  lsGroup.className = "cat-group";
   const lsHead = document.createElement("button");
   lsHead.className = "cat-head";
   lsHead.textContent = ls.title;
@@ -945,7 +945,6 @@ function loadLesson(lessonId) {
   currentLessonId = lessonId;
   closeAnalysisMenu();
   resetAllButtons();
-  markActiveLeaf(lessonId, "dialogue");
   renderLesson();
   showView("dialogue");
 }
@@ -953,7 +952,6 @@ function loadLesson(lessonId) {
 function loadWords(lessonId) {
   currentWordsId = lessonId;
   closeAnalysisMenu();
-  markActiveLeaf(lessonId, "words");
   renderWords(lessonId);
   showView("words");
 }
@@ -1625,6 +1623,7 @@ function applyRoute() {
     let id = r.lessonId;
     if (!id || !lessonMap[id]) id = firstLessonId();
     if (id && lessonMap[id]) {
+      markActiveLeaf(id, "dialogue");
       if (currentLessonId !== id) loadLesson(id);
       else showView("dialogue");
     } else {
@@ -1634,6 +1633,7 @@ function applyRoute() {
     let id = r.lessonId;
     if (!id || !lessonMap[id]) id = firstLessonId();
     if (id && lessonMap[id]) {
+      markActiveLeaf(id, "words");
       if (currentWordsId !== id) loadWords(id);
       else showView("words");
     } else {
