@@ -650,17 +650,8 @@ function flipTo(card, ns) {
   inner.addEventListener("transitionend", onEnd);
 }
 
-let kanaAudio = null;
-function playKana(key) {
-  if (!kanaAudio) kanaAudio = new Audio();
-  kanaAudio.src = "audio/kana/" + key + ".wav";
-  kanaAudio.currentTime = 0;
-  kanaAudio.play().catch(() => {});
-}
-
 function cycle(card) {
   closePopup();
-  playKana(card.dataset.key);
   flipTo(card, (cardState.get(card) + 1) % 3);
 }
 
@@ -1643,6 +1634,5 @@ window.addEventListener("hashchange", applyRoute);
 loadTextbookData().catch(() => { document.getElementById("catalog").textContent = "目录加载失败"; });
 applyRoute();
 </script>
-<footer style="text-align:center;font-size:11px;color:var(--muted);padding:28px 0 6px;line-height:1.7;">五十音发音由 OpenJTalk 合成 · 音声 HTS Voice「Mei」（MMDAgent, 名古屋工業大学, CC-BY 3.0）</footer>
 </body>
 </html>
