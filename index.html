@@ -871,6 +871,16 @@ async function loadTextbookData() {
   applyRoute();
 }
 
+function revealInNav(el) {
+  const nav = document.querySelector(".nav");
+  if (!nav || !el) return;
+  const nr = nav.getBoundingClientRect();
+  const er = el.getBoundingClientRect();
+  const pad = 8;
+  if (er.bottom > nr.bottom - pad) nav.scrollTop += er.bottom - (nr.bottom - pad);
+  else if (er.top < nr.top + pad) nav.scrollTop += er.top - (nr.top + pad);
+}
+
 function renderCatalog() {
   const catEl = document.getElementById("catalog");
   catEl.innerHTML = "";
@@ -885,7 +895,10 @@ function renderCatalog() {
     const tbHead = document.createElement("button");
     tbHead.className = "cat-head";
     tbHead.textContent = tb.title;
-    tbHead.addEventListener("click", () => tbGroup.classList.toggle("open"));
+    tbHead.addEventListener("click", () => {
+      tbGroup.classList.toggle("open");
+      if (tbGroup.classList.contains("open")) revealInNav(tbBody);
+    });
     tbGroup.appendChild(tbHead);
     const tbBody = document.createElement("div");
     tbBody.className = "cat-body";
@@ -901,7 +914,10 @@ function renderUnitGroup(u) {
   const uHead = document.createElement("button");
   uHead.className = "cat-head";
   uHead.textContent = u.title;
-  uHead.addEventListener("click", () => uGroup.classList.toggle("open"));
+  uHead.addEventListener("click", () => {
+    uGroup.classList.toggle("open");
+    if (uGroup.classList.contains("open")) revealInNav(uBody);
+  });
   uGroup.appendChild(uHead);
   const uBody = document.createElement("div");
   uBody.className = "cat-body";
@@ -916,7 +932,10 @@ function renderLessonGroup(ls) {
   const lsHead = document.createElement("button");
   lsHead.className = "cat-head";
   lsHead.textContent = ls.title;
-  lsHead.addEventListener("click", () => lsGroup.classList.toggle("open"));
+  lsHead.addEventListener("click", () => {
+    lsGroup.classList.toggle("open");
+    if (lsGroup.classList.contains("open")) revealInNav(lsBody);
+  });
   lsGroup.appendChild(lsHead);
 
   const lsBody = document.createElement("div");
