@@ -75,7 +75,7 @@
   }
   .nav-item:hover { background: #f3efe8; }
   .nav-item:active { transform: translateY(1px); }
-  .nav-item.active { background: var(--accent); color: #fff; box-shadow: 0 3px 8px rgba(181,67,63,.18); }
+  .nav-item.active { background: rgba(181,67,63,.10); color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
   .nav-item.sub { color: #5e5b5a; }
   .nav-item.sub::before { content: "↳"; margin-right: 7px; color: var(--muted); }
   .nav-item.sub.active::before { color: rgba(255,255,255,.8); }
@@ -99,8 +99,13 @@
     transition: background .15s, color .15s;
   }
   .cat-head:hover { background: #f3efe8; }
+  .cat-group.open > .cat-head { background: rgba(232,226,216,.32); }
+  .cat-group.open > .cat-head:hover { background: #f3efe8; }
   .cat-head::before { content: "▸"; font-size: 10px; color: var(--muted); transition: transform .15s; }
   .cat-group.open > .cat-head::before { transform: rotate(90deg); }
+  .cat-group > .cat-head { font-weight: 600; }
+  .cat-group .cat-group > .cat-head { font-weight: 500; color: #5e5b5a; }
+  .cat-group .cat-group .cat-group > .cat-head { font-size: 12.5px; color: var(--ink); }
   .cat-body { display: none; }
   .cat-group.open > .cat-body { display: block; }
   .cat-leaf {
@@ -109,7 +114,8 @@
     padding: 7px 12px 7px 22px;
   }
   .cat-leaf:hover { background: #f3efe8; }
-  .cat-leaf.active { color: var(--accent); font-weight: 600; }
+  .cat-leaf.active { color: var(--accent); font-weight: 700; background: rgba(181,67,63,.08); box-shadow: inset 3px 0 0 var(--accent); }
+  .cat-leaf.active::after { content: ""; float: right; width: 5px; height: 5px; margin: 8px 4px 0 0; border-radius: 50%; background: var(--accent); }
   .cat-group .cat-group > .cat-head { padding-left: 22px; }
   .cat-group .cat-group > .cat-body > .cat-leaf { padding-left: 36px; }
   .cat-group .cat-group .cat-group > .cat-head { padding-left: 36px; }
@@ -965,7 +971,7 @@ function renderLessonGroup(ls) {
 
   const dlgLeaf = document.createElement("button");
   dlgLeaf.className = "cat-leaf";
-  dlgLeaf.textContent = "对话";
+  dlgLeaf.textContent = "课文";
   dlgLeaf.dataset.lesson = ls.id;
   dlgLeaf.dataset.mode = "dialogue";
   dlgLeaf.addEventListener("click", () => navigate("dialogue", ls.id));
