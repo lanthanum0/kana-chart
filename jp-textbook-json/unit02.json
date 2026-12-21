@@ -1,0 +1,638 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第2单元末（实用会话与食物词汇）",
+    "unit_no": 2,
+    "pdf_pages": [
+      125,
+      126,
+      127,
+      128
+    ],
+    "generated_at": "2026-12-21"
+  },
+  "dialogues": [
+    {
+      "id": "unit2-d1",
+      "page": 125,
+      "title": "询问售票处在哪里",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "切符売り場はどこですか。",
+          "zh": "售票处在哪里？"
+        },
+        {
+          "speaker": "乙",
+          "jp": "あそこにありますよ。",
+          "zh": "在那边。"
+        }
+      ]
+    },
+    {
+      "id": "unit2-d2",
+      "page": 125,
+      "title": "询问到东京要多少钱",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "東京までいくらですか。",
+          "zh": "到东京要多少钱？"
+        },
+        {
+          "speaker": "乙",
+          "jp": "160円です。",
+          "zh": "160日元。"
+        }
+      ]
+    },
+    {
+      "id": "unit2-d3",
+      "page": 125,
+      "title": "询问电车的到达地",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "この電車は東京へ行きますか。",
+          "zh": "这辆电车去东京吗？"
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ、行きますよ。",
+          "zh": "对，去。"
+        }
+      ]
+    },
+    {
+      "id": "unit2-d4",
+      "page": 125,
+      "title": "询问快车的发车时间",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "あのう、次の急行は何時何分ですか。",
+          "zh": "请问，下一班快车是几点几分的？"
+        },
+        {
+          "speaker": "乙",
+          "jp": "急行ですか。10時35分ですね。",
+          "zh": "是快车吗？是10点35分的。"
+        }
+      ]
+    },
+    {
+      "id": "unit2-d5",
+      "page": 126,
+      "title": "购买新干线的车票",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "13時15分発、名古屋までお願いします。",
+          "zh": "我要一张13点15分发车的去名古屋的车票。"
+        },
+        {
+          "speaker": "乙",
+          "jp": "はい。喫煙席ですか、禁煙席ですか。",
+          "zh": "好的。您要吸烟席还是要禁烟席？"
+        },
+        {
+          "speaker": "甲",
+          "jp": "禁煙席をお願いします。",
+          "zh": "要禁烟席。"
+        }
+      ]
+    },
+    {
+      "id": "unit2-d6",
+      "page": 126,
+      "title": "询问到目的地要多长时间",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "名古屋までどのぐらいかかりますか。",
+          "zh": "到名古屋要多长时间？"
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええと、1時間45分ですね。",
+          "zh": "嗯，1小时45分。"
+        }
+      ]
+    },
+    {
+      "id": "unit2-d7",
+      "page": 126,
+      "title": "询问下一站站名",
+      "lines": [
+        {
+          "speaker": "車内放送",
+          "jp": "次は名古屋、名古屋です。",
+          "zh": "（车内广播）下一站是名古屋。"
+        },
+        {
+          "speaker": "甲",
+          "jp": "すみません、次の駅はどこですか。",
+          "zh": "请问，下一站是哪儿？"
+        },
+        {
+          "speaker": "乙",
+          "jp": "次は名古屋ですよ。",
+          "zh": "是名古屋。"
+        }
+      ]
+    },
+    {
+      "id": "unit2-d8",
+      "page": 126,
+      "title": "确认末班车的发车时间",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "終電は何時ですか。",
+          "zh": "末班车是几点？"
+        },
+        {
+          "speaker": "乙",
+          "jp": "12時30分です。",
+          "zh": "12点30分。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "オムライス",
+      "reading": "オムライス",
+      "pos": "名",
+      "meaning": "蛋包饭",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "サンドイッチ",
+      "reading": "サンドイッチ",
+      "pos": "名",
+      "meaning": "三明治",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "アイスクリーム",
+      "reading": "アイスクリーム",
+      "pos": "名",
+      "meaning": "冰激凌",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "パスタ",
+      "reading": "パスタ",
+      "pos": "名",
+      "meaning": "意大利面",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "ハンバーガー",
+      "reading": "ハンバーガー",
+      "pos": "名",
+      "meaning": "汉堡包",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "ケーキ",
+      "reading": "ケーキ",
+      "pos": "名",
+      "meaning": "蛋糕",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "カレーライス",
+      "reading": "カレーライス",
+      "pos": "名",
+      "meaning": "咖喱饭",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "ビーフシチュー",
+      "reading": "ビーフシチュー",
+      "pos": "名",
+      "meaning": "炖牛肉",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "パフェ",
+      "reading": "パフェ",
+      "pos": "名",
+      "meaning": "鲜奶油冰激凌水果杯",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "コロッケ",
+      "reading": "コロッケ",
+      "pos": "名",
+      "meaning": "油炸夹馅土豆团",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "スープ",
+      "reading": "スープ",
+      "pos": "名",
+      "meaning": "汤",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "ヨーグルト",
+      "reading": "ヨーグルト",
+      "pos": "名",
+      "meaning": "酸奶",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "ハンバーグ",
+      "reading": "ハンバーグ",
+      "pos": "名",
+      "meaning": "汉堡牛肉饼",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "サラダ",
+      "reading": "サラダ",
+      "pos": "名",
+      "meaning": "色拉",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "プリン",
+      "reading": "プリン",
+      "pos": "名",
+      "meaning": "布丁",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "エビフライ",
+      "reading": "エビフライ",
+      "pos": "名",
+      "meaning": "炸虾",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "チーズ",
+      "reading": "チーズ",
+      "pos": "名",
+      "meaning": "干酪",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "かき氷",
+      "reading": "かきごおり",
+      "pos": "名",
+      "meaning": "刨冰",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "ステーキ",
+      "reading": "ステーキ",
+      "pos": "名",
+      "meaning": "牛排",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "ウィンナー",
+      "reading": "ウィンナー",
+      "pos": "名",
+      "meaning": "小香肠",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "オレンジジュース",
+      "reading": "オレンジジュース",
+      "pos": "名",
+      "meaning": "橙汁",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "グラタン",
+      "reading": "グラタン",
+      "pos": "名",
+      "meaning": "奶汁烤菜",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "目玉焼き",
+      "reading": "めだまやき",
+      "pos": "名",
+      "meaning": "煎鸡蛋",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "コーラ",
+      "reading": "コーラ",
+      "pos": "名",
+      "meaning": "可乐",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "ピザ",
+      "reading": "ピザ",
+      "pos": "名",
+      "meaning": "比萨饼",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "パン",
+      "reading": "パン",
+      "pos": "名",
+      "meaning": "面包",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "紅茶",
+      "reading": "こうちゃ",
+      "pos": "名",
+      "meaning": "红茶",
+      "page": 127,
+      "category": "食物"
+    },
+    {
+      "word": "天丼",
+      "reading": "てんどん",
+      "pos": "名",
+      "meaning": "天妇罗盖饭",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "牛丼",
+      "reading": "ぎゅうどん",
+      "pos": "名",
+      "meaning": "牛肉盖饭",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "定食",
+      "reading": "ていしょく",
+      "pos": "名",
+      "meaning": "套餐",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "味噌汁",
+      "reading": "みそしる",
+      "pos": "名",
+      "meaning": "酱汤",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "ご飯",
+      "reading": "ごはん",
+      "pos": "名",
+      "meaning": "米饭",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "焼きそば",
+      "reading": "やきそば",
+      "pos": "名",
+      "meaning": "炒面",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "お好み焼き",
+      "reading": "おこのみやき",
+      "pos": "名",
+      "meaning": "杂样煎菜饼",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "すき焼き",
+      "reading": "すきやき",
+      "pos": "名",
+      "meaning": "日式牛肉火锅",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "刺し身",
+      "reading": "さしみ",
+      "pos": "名",
+      "meaning": "生鱼片",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "寿司",
+      "reading": "すし",
+      "pos": "名",
+      "meaning": "寿司",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "天ぷら",
+      "reading": "てんぷら",
+      "pos": "名",
+      "meaning": "天妇罗",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "とんかつ",
+      "reading": "とんかつ",
+      "pos": "名",
+      "meaning": "炸猪排",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "天ぷらうどん",
+      "reading": "てんぷらうどん",
+      "pos": "名",
+      "meaning": "天妇罗汤面",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "ざるそば",
+      "reading": "ざるそば",
+      "pos": "名",
+      "meaning": "凉荞麦面条",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "うな重",
+      "reading": "うなじゅう",
+      "pos": "名",
+      "meaning": "鳗鱼饭",
+      "page": 128,
+      "category": "日本料理"
+    },
+    {
+      "word": "コーヒー",
+      "reading": "コーヒー",
+      "pos": "名",
+      "meaning": "咖啡",
+      "page": 128,
+      "category": "饮料"
+    },
+    {
+      "word": "牛乳",
+      "reading": "ぎゅうにゅう",
+      "pos": "名",
+      "meaning": "牛奶",
+      "page": 128,
+      "category": "饮料"
+    },
+    {
+      "word": "緑茶",
+      "reading": "りょくちゃ",
+      "pos": "名",
+      "meaning": "绿茶",
+      "page": 128,
+      "category": "饮料"
+    },
+    {
+      "word": "日本酒",
+      "reading": "にほんしゅ",
+      "pos": "名",
+      "meaning": "日本酒",
+      "page": 128,
+      "category": "饮料"
+    },
+    {
+      "word": "ビール",
+      "reading": "ビール",
+      "pos": "名",
+      "meaning": "啤酒",
+      "page": 128,
+      "category": "饮料"
+    },
+    {
+      "word": "ウイスキー",
+      "reading": "ウイスキー",
+      "pos": "名",
+      "meaning": "威士忌",
+      "page": 128,
+      "category": "饮料"
+    },
+    {
+      "word": "ワイン",
+      "reading": "ワイン",
+      "pos": "名",
+      "meaning": "葡萄酒",
+      "page": 128,
+      "category": "饮料"
+    },
+    {
+      "word": "焼く",
+      "reading": "やく",
+      "pos": "动",
+      "meaning": "烤，烧",
+      "page": 128,
+      "category": "烹饪方法"
+    },
+    {
+      "word": "煮る",
+      "reading": "にる",
+      "pos": "动",
+      "meaning": "煮，炖",
+      "page": 128,
+      "category": "烹饪方法"
+    },
+    {
+      "word": "炒める",
+      "reading": "いためる",
+      "pos": "动",
+      "meaning": "炒",
+      "page": 128,
+      "category": "烹饪方法"
+    },
+    {
+      "word": "蒸す",
+      "reading": "むす",
+      "pos": "动",
+      "meaning": "蒸",
+      "page": 128,
+      "category": "烹饪方法"
+    },
+    {
+      "word": "ゆでる",
+      "reading": "ゆでる",
+      "pos": "动",
+      "meaning": "煮，烫",
+      "page": 128,
+      "category": "烹饪方法"
+    },
+    {
+      "word": "肉まん",
+      "reading": "にくまん",
+      "pos": "名",
+      "meaning": "肉包子",
+      "page": 128,
+      "category": "中餐"
+    },
+    {
+      "word": "チャーハン",
+      "reading": "チャーハン",
+      "pos": "名",
+      "meaning": "炒饭",
+      "page": 128,
+      "category": "中餐"
+    },
+    {
+      "word": "シューマイ",
+      "reading": "シューマイ",
+      "pos": "名",
+      "meaning": "烧卖",
+      "page": 128,
+      "category": "中餐"
+    },
+    {
+      "word": "八宝菜",
+      "reading": "はっぽうさい",
+      "pos": "名",
+      "meaning": "八宝菜",
+      "page": 128,
+      "category": "中餐"
+    },
+    {
+      "word": "チンジャオロース",
+      "reading": "チンジャオロース",
+      "pos": "名",
+      "meaning": "青椒肉丝",
+      "page": 128,
+      "category": "中餐"
+    }
+  ],
+  "grammar_ids": [],
+  "expression_ids": []
+}

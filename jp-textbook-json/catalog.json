@@ -53,6 +53,11 @@
               "id": "lesson08",
               "file": "lesson08.json",
               "title": "第8课 李さんは日本語で手紙を書きます"
+            },
+            {
+              "id": "unit2-end",
+              "file": "unit02.json",
+              "title": "第2单元末"
             }
           ]
         },
