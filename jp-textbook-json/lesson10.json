@@ -1,0 +1,921 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册（第二版）",
+    "lesson": "第10课 京都の紅葉は有名です（京都的红叶很有名）",
+    "pdf_pages": [
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      150
+    ],
+    "generated_at": "2026-12-21"
+  },
+  "dialogues": [
+    {
+      "id": "lesson10-d1",
+      "page": 141,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "京都の紅葉は有名です。",
+          "zh": "京都的红叶很有名。",
+          "zh_source": "ai",
+          "reading": "きょうとのもみじはゆうめいです。",
+          "ruby": [
+            {
+              "base": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "base": "紅葉",
+              "reading": "もみじ"
+            },
+            {
+              "base": "有名",
+              "reading": "ゆうめい"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "この通りはにぎやかではありません。",
+          "zh": "这条大街不热闹。",
+          "zh_source": "ai",
+          "reading": "このとおりはにぎやかではありません。",
+          "ruby": [
+            {
+              "base": "通り",
+              "reading": "とおり"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "奈良は静かな町です。",
+          "zh": "奈良是座安静的城市。",
+          "zh_source": "ai",
+          "reading": "ならはしずかなまちです。",
+          "ruby": [
+            {
+              "base": "奈良",
+              "reading": "なら"
+            },
+            {
+              "base": "静か",
+              "reading": "しずか"
+            },
+            {
+              "base": "町",
+              "reading": "まち"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "昨日は日曜日でした。",
+          "zh": "昨天是星期日。",
+          "zh_source": "ai",
+          "reading": "きのうはにちようびでした。",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "日曜日",
+              "reading": "にちようび"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "どんなお土産を買いましたか。",
+          "zh": "买了什么特产？",
+          "zh_source": "ai",
+          "reading": "どんなおみやげをかいましたか。",
+          "ruby": [
+            {
+              "base": "土産",
+              "reading": "みやげ"
+            },
+            {
+              "base": "買い",
+              "reading": "かい"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "きれいな人形を買いました。",
+          "zh": "买了一个漂亮的玩偶。",
+          "zh_source": "ai",
+          "reading": "きれいなにんぎょうをかいました。",
+          "ruby": [
+            {
+              "base": "人形",
+              "reading": "にんぎょう"
+            },
+            {
+              "base": "買い",
+              "reading": "かい"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "京都はどうでしたか。",
+          "zh": "京都怎么样？",
+          "zh_source": "ai",
+          "reading": "きょうとはどうでしたか。",
+          "ruby": [
+            {
+              "base": "京都",
+              "reading": "きょうと"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "とてもきれいでした。でも、静かではありませんでした。",
+          "zh": "非常漂亮。但是，不太安静。",
+          "zh_source": "ai",
+          "reading": "とてもきれいでした。でも、しずかではありませんでした。",
+          "ruby": [
+            {
+              "base": "静か",
+              "reading": "しずか"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "横浜はどんな町ですか。",
+          "zh": "横滨是座什么样的城市？",
+          "zh_source": "ai",
+          "reading": "よこはまはどんなまちですか。",
+          "ruby": [
+            {
+              "base": "横浜",
+              "reading": "よこはま"
+            },
+            {
+              "base": "町",
+              "reading": "まち"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "大きい町です。そして、にぎやかな町です。",
+          "zh": "是座大城市。而且，是座热闹的城市。",
+          "zh_source": "ai",
+          "reading": "おおきいまちです。そして、にぎやかなまちです。",
+          "ruby": [
+            {
+              "base": "大きい",
+              "reading": "おおきい"
+            },
+            {
+              "base": "町",
+              "reading": "まち"
+            },
+            {
+              "base": "町",
+              "reading": "まち"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "東京の天気はどうでしたか。",
+          "zh": "东京的天气怎么样？",
+          "zh_source": "ai",
+          "reading": "とうきょうのてんきはどうでしたか。",
+          "ruby": [
+            {
+              "base": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "base": "天気",
+              "reading": "てんき"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "昨日は晴れでした。でも、おとといは雨でした。",
+          "zh": "昨天是晴天。但是，前天下雨了。",
+          "zh_source": "ai",
+          "reading": "きのうははれでした。でも、おとといはあめでした。",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "晴れ",
+              "reading": "はれ"
+            },
+            {
+              "base": "雨",
+              "reading": "あめ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson10-d2",
+      "page": 146,
+      "title": "应用课文",
+      "part": 1,
+      "lines": [
+        {
+          "speaker": "長島",
+          "jp": "昨日京都へ行きました。",
+          "zh": "昨天去了京都。",
+          "zh_source": "ai",
+          "reading": "きのうきょうとへいきました。",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "base": "行き",
+              "reading": "いき"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "京都ですか。京都の紅葉はどうでしたか。",
+          "zh": "京都啊。京都的红叶怎么样？",
+          "zh_source": "ai",
+          "reading": "きょうとですか。きょうとのもみじはどうでしたか。",
+          "ruby": [
+            {
+              "base": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "base": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "base": "紅葉",
+              "reading": "もみじ"
+            }
+          ]
+        },
+        {
+          "speaker": "長島",
+          "jp": "とてもきれいでした。でも、町はあまり静かじゃありませんでした。",
+          "zh": "非常漂亮。但是，城市不太安静。",
+          "zh_source": "ai",
+          "reading": "とてもきれいでした。でも、まちはあまりしずかじゃありませんでした。",
+          "ruby": [
+            {
+              "base": "町",
+              "reading": "まち"
+            },
+            {
+              "base": "静か",
+              "reading": "しずか"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "えっ？",
+          "zh": "诶？",
+          "zh_source": "ai",
+          "reading": "えっ？",
+          "ruby": []
+        },
+        {
+          "speaker": "長島",
+          "jp": "今ちょうど修学旅行のシーズンです。とてもにぎやかでした。",
+          "zh": "现在正好是修学旅行的季节。非常热闹。",
+          "zh_source": "ai",
+          "reading": "いまちょうどしゅうがくりょこうのシーズンです。とてもにぎやかでした。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "修学旅行",
+              "reading": "しゅうがくりょこう"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson10-d3",
+      "page": 146,
+      "title": "应用课文",
+      "part": 2,
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "この通りは静かですね。",
+          "zh": "这条大街真安静啊。",
+          "zh_source": "ai",
+          "reading": "このとおりはしずかですね。",
+          "ruby": [
+            {
+              "base": "通り",
+              "reading": "とおり"
+            },
+            {
+              "base": "静か",
+              "reading": "しずか"
+            }
+          ]
+        },
+        {
+          "speaker": "長島",
+          "jp": "ああ、今日は平日ですね。でも休みの日は観光客が多いです。とてもにぎやかですよ。",
+          "zh": "啊，今天是非休息日啊。但是休息日游客很多，非常热闹哦。",
+          "zh_source": "ai",
+          "reading": "ああ、きょうはへいじつですね。でもやすみのひはかんこうきゃくがおおいです。とてもにぎやかですよ。",
+          "ruby": [
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "平日",
+              "reading": "へいじつ"
+            },
+            {
+              "base": "休み",
+              "reading": "やすみ"
+            },
+            {
+              "base": "日",
+              "reading": "ひ"
+            },
+            {
+              "base": "観光客",
+              "reading": "かんこうきゃく"
+            },
+            {
+              "base": "多い",
+              "reading": "おおい"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "そうですか。",
+          "zh": "是吗。",
+          "zh_source": "ai",
+          "reading": "そうですか。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson10-d4",
+      "page": 146,
+      "title": "应用课文",
+      "part": 3,
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "あれえ、だれもいませんね。",
+          "zh": "咦，怎么一个人也没有。",
+          "zh_source": "ai",
+          "reading": "あれえ、だれもいませんね。",
+          "ruby": []
+        },
+        {
+          "speaker": "小野",
+          "jp": "そうですね。",
+          "zh": "是啊。",
+          "zh_source": "ai",
+          "reading": "そうですね。",
+          "ruby": []
+        },
+        {
+          "speaker": "李",
+          "jp": "ところで、この美術館にはどんな作品がありますか。",
+          "zh": "哎，这个美术馆里都有什么作品？",
+          "zh_source": "ai",
+          "reading": "ところで、このびじゅつかんにはどんなさくひんがありますか。",
+          "ruby": [
+            {
+              "base": "美術館",
+              "reading": "びじゅつかん"
+            },
+            {
+              "base": "作品",
+              "reading": "さくひん"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "世界中の有名な作家の彫刻です。",
+          "zh": "是全世界著名作家的雕刻。",
+          "zh_source": "ai",
+          "reading": "せかいじゅうのゆうめいなさっかのちょうこくです。",
+          "ruby": [
+            {
+              "base": "世界中",
+              "reading": "せかいじゅう"
+            },
+            {
+              "base": "有名",
+              "reading": "ゆうめい"
+            },
+            {
+              "base": "作家",
+              "reading": "さっか"
+            },
+            {
+              "base": "彫刻",
+              "reading": "ちょうこく"
+            }
+          ]
+        },
+        {
+          "speaker": "長島",
+          "jp": "美術館の庭にもいろいろおもしろいのがありますよ。",
+          "zh": "美术馆的院子里也有各种有趣的东西哦。",
+          "zh_source": "ai",
+          "reading": "びじゅつかんのにわにもいろいろおもしろいのがありますよ。",
+          "ruby": [
+            {
+              "base": "美術館",
+              "reading": "びじゅつかん"
+            },
+            {
+              "base": "庭",
+              "reading": "にわ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 150,
+      "word": "紅葉",
+      "reading": "もみじ",
+      "pos": "名",
+      "meaning": "红叶",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "故郷",
+      "reading": "こきょう",
+      "pos": "名",
+      "meaning": "故乡",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "通り",
+      "reading": "とおり",
+      "pos": "名",
+      "meaning": "大街",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "町",
+      "reading": "まち",
+      "pos": "名",
+      "meaning": "城市,街道",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "所",
+      "reading": "ところ",
+      "pos": "名",
+      "meaning": "场所",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "お店",
+      "reading": "おみせ",
+      "pos": "名",
+      "meaning": "餐馆;商店",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "人形",
+      "reading": "にんぎょう",
+      "pos": "名",
+      "meaning": "玩偶",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "作品",
+      "reading": "さくひん",
+      "pos": "名",
+      "meaning": "作品",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "彫刻",
+      "reading": "ちょうこく",
+      "pos": "名",
+      "meaning": "雕刻",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "自動車",
+      "reading": "じどうしゃ",
+      "pos": "名",
+      "meaning": "汽车",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "道具",
+      "reading": "どうぐ",
+      "pos": "名",
+      "meaning": "工具",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "魚",
+      "reading": "さかな",
+      "pos": "名",
+      "meaning": "鱼",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "お菓子",
+      "reading": "おかし",
+      "pos": "名",
+      "meaning": "点心",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "物",
+      "reading": "もの",
+      "pos": "名",
+      "meaning": "物品,东西",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "シーズン",
+      "reading": null,
+      "pos": "名",
+      "meaning": "季节",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "修学旅行",
+      "reading": "しゅうがくりょこう",
+      "pos": "名",
+      "meaning": "修学旅行",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "観光客",
+      "reading": "かんこうきゃく",
+      "pos": "名",
+      "meaning": "游客",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "作家",
+      "reading": "さっか",
+      "pos": "名",
+      "meaning": "作家",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "部長",
+      "reading": "ぶちょう",
+      "pos": "名",
+      "meaning": "部长",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "平日",
+      "reading": "へいじつ",
+      "pos": "名",
+      "meaning": "平日,非休息日",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "日",
+      "reading": "ひ",
+      "pos": "名",
+      "meaning": "日子",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "生活",
+      "reading": "せいかつ",
+      "pos": "名",
+      "meaning": "生活",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "世界",
+      "reading": "せかい",
+      "pos": "名",
+      "meaning": "世界",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "晴れ",
+      "reading": "はれ",
+      "pos": "名",
+      "meaning": "晴天",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "雨",
+      "reading": "あめ",
+      "pos": "名",
+      "meaning": "雨,下雨",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "曇り",
+      "reading": "くもり",
+      "pos": "名",
+      "meaning": "阴天",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "雪",
+      "reading": "ゆき",
+      "pos": "名",
+      "meaning": "雪",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "汚い",
+      "reading": "きたない",
+      "pos": "形1",
+      "meaning": "脏",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "きれい",
+      "reading": null,
+      "pos": "形2",
+      "meaning": "漂亮,干净",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "有名",
+      "reading": "ゆうめい",
+      "pos": "形2",
+      "meaning": "有名",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "にぎやか",
+      "reading": null,
+      "pos": "形2",
+      "meaning": "热闹,繁华",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "静か",
+      "reading": null,
+      "pos": "形2",
+      "meaning": "安静",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "暇",
+      "reading": null,
+      "pos": "形2",
+      "meaning": "空闲",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "親切",
+      "reading": "しんせつ",
+      "pos": "形2",
+      "meaning": "热情",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "好き",
+      "reading": null,
+      "pos": "形2",
+      "meaning": "喜欢",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "嫌い",
+      "reading": null,
+      "pos": "形2",
+      "meaning": "讨厌",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "便利",
+      "reading": null,
+      "pos": "形2",
+      "meaning": "方便",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "不便",
+      "reading": null,
+      "pos": "形2",
+      "meaning": "不方便",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "元気",
+      "reading": null,
+      "pos": "形2",
+      "meaning": "健康,有精神",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "簡単",
+      "reading": null,
+      "pos": "形2",
+      "meaning": "简单",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "ハンサム",
+      "reading": null,
+      "pos": "形2",
+      "meaning": "英俊,帅气",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "どんな",
+      "reading": null,
+      "pos": "疑",
+      "meaning": "什么样的,怎样的",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "どう",
+      "reading": null,
+      "pos": "副",
+      "meaning": "怎样,如何",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "いかが",
+      "reading": null,
+      "pos": "副",
+      "meaning": "如何",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "いろいろ",
+      "reading": null,
+      "pos": "副",
+      "meaning": "各种各样",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "でも",
+      "reading": null,
+      "pos": "连",
+      "meaning": "可是,不过",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "そして",
+      "reading": null,
+      "pos": "连",
+      "meaning": "而且,于是",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "ところで",
+      "reading": null,
+      "pos": "连",
+      "meaning": "(转换话题) 哎",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "あれえ",
+      "reading": null,
+      "pos": "叹",
+      "meaning": "咦",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "奈良",
+      "reading": "なら",
+      "pos": "专",
+      "meaning": "奈良",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "富士山",
+      "reading": "ふじさん",
+      "pos": "专",
+      "meaning": "富士山",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "もう少し",
+      "reading": "もうすこし",
+      "pos": null,
+      "meaning": "再～一点",
+      "category": null
+    },
+    {
+      "page": 150,
+      "word": "～中",
+      "reading": "じゅう",
+      "pos": "接尾",
+      "meaning": "整个,全部",
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "na-adj-desu",
+    "na-adj-negative",
+    "na-adj-noun",
+    "noun-past",
+    "donna-noun",
+    "dou-desuka",
+    "demo-soshite",
+    "common-na-adjectives"
+  ],
+  "expression_ids": [
+    "kirei-na-adj",
+    "ame-desu",
+    "aree",
+    "tokorode",
+    "juu-suffix",
+    "adjective-no",
+    "momiji-kouyou",
+    "shugaku-ryokou",
+    "weather-words"
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册（第二版）",
+    "lesson": "第12课 李さんは森さんより若いです（小李比森先生年轻）",
+    "pdf_pages": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      170
+    ],
+    "generated_at": "2026-12-21"
+  },
+  "dialogues": [
+    {
+      "id": "lesson12-d1",
+      "page": 161,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "李さんは 森さんより 若いです。",
+          "zh": "小李比森先生年轻。",
+          "zh_source": "ai",
+          "reading": "りさんは もりさんより わかいです。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "若",
+              "reading": "わか"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "日本より 中国の ほうが 広いです。",
+          "zh": "与日本相比，中国更辽阔。",
+          "zh_source": "ai",
+          "reading": "にほんより ちゅうごくの ほうが ひろいです。",
+          "ruby": [
+            {
+              "base": "日本",
+              "reading": "にほん"
+            },
+            {
+              "base": "中国",
+              "reading": "ちゅうごく"
+            },
+            {
+              "base": "広",
+              "reading": "ひろ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "神戸は 大阪ほど にぎやかでは ありません。",
+          "zh": "神户没有大阪那么繁华。",
+          "zh_source": "ai",
+          "reading": "こうべは おおさかほど にぎやかでは ありません。",
+          "ruby": [
+            {
+              "base": "神戸",
+              "reading": "こうべ"
+            },
+            {
+              "base": "大阪",
+              "reading": "おおさか"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "スポーツの 中で サッカーが いちばん おもしろいです。",
+          "zh": "在各种体育活动中，足球最有意思。",
+          "zh_source": "ai",
+          "reading": "スポーツの なかで サッカーが いちばん おもしろいです。",
+          "ruby": [
+            {
+              "base": "中",
+              "reading": "なか"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "北京は 東京より 寒いですか。",
+          "zh": "北京比东京冷吗？",
+          "zh_source": "ai",
+          "reading": "ペキンは とうきょうより さむいですか。",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "base": "寒",
+              "reading": "さむ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ, 北京は 東京より ずっと 寒いです。",
+          "zh": "是的，北京比东京冷得多。",
+          "zh_source": "ai",
+          "reading": "ええ, ペキンは とうきょうより ずっと さむいです。",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "base": "寒",
+              "reading": "さむ"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "日本語と 英語と どちらが 難しいですか。",
+          "zh": "日语和英语，哪个难？",
+          "zh_source": "ai",
+          "reading": "にほんごと えいごと どちらが むずかしいですか。",
+          "ruby": [
+            {
+              "base": "日本語",
+              "reading": "にほんご"
+            },
+            {
+              "base": "英語",
+              "reading": "えいご"
+            },
+            {
+              "base": "難",
+              "reading": "むずか"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "日本語の ほうが 難しいです。",
+          "zh": "日语更难。",
+          "zh_source": "ai",
+          "reading": "にほんごの ほうが むずかしいです。",
+          "ruby": [
+            {
+              "base": "日本語",
+              "reading": "にほんご"
+            },
+            {
+              "base": "難",
+              "reading": "むずか"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "森さんは テニスが 上手ですね。",
+          "zh": "森先生网球打得很好啊。",
+          "zh_source": "ai",
+          "reading": "もりさんは テニスが じょうずですね。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "上手",
+              "reading": "じょうず"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ, 長島さんほど 上手では ありません。",
+          "zh": "不，没有长岛先生打得那么好。",
+          "zh_source": "ai",
+          "reading": "いいえ, ながしまさんほど じょうずでは ありません。",
+          "ruby": [
+            {
+              "base": "長島",
+              "reading": "ながしま"
+            },
+            {
+              "base": "上手",
+              "reading": "じょうず"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "季節の 中で いつが いちばん 好きですか。",
+          "zh": "一年四季中，你最喜欢哪个季节？",
+          "zh_source": "ai",
+          "reading": "きせつの なかで いつが いちばん すきですか。",
+          "ruby": [
+            {
+              "base": "季節",
+              "reading": "きせつ"
+            },
+            {
+              "base": "中",
+              "reading": "なか"
+            },
+            {
+              "base": "好",
+              "reading": "す"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "わたしは 春が いちばん 好きです。",
+          "zh": "我最喜欢春天。",
+          "zh_source": "ai",
+          "reading": "わたしは はるが いちばん すきです。",
+          "ruby": [
+            {
+              "base": "春",
+              "reading": "はる"
+            },
+            {
+              "base": "好",
+              "reading": "す"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson12-d2",
+      "page": 166,
+      "title": "应用课文 お酒",
+      "part": 1,
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "長島さんは よく お酒を 飲みますか。",
+          "zh": "长岛先生经常喝酒吗？",
+          "zh_source": "ai",
+          "reading": "ながしまさんは よく おさけを のみますか。",
+          "ruby": [
+            {
+              "base": "長島",
+              "reading": "ながしま"
+            },
+            {
+              "base": "酒",
+              "reading": "さけ"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            }
+          ]
+        },
+        {
+          "speaker": "長島",
+          "jp": "ええ。お酒は 大好きですから, 毎晩 飲みますよ。",
+          "zh": "是的。因为非常喜欢酒，每天晚上都喝。",
+          "zh_source": "ai",
+          "reading": "ええ。おさけは だいすきですから, まいばん のみますよ。",
+          "ruby": [
+            {
+              "base": "酒",
+              "reading": "さけ"
+            },
+            {
+              "base": "大好",
+              "reading": "だいす"
+            },
+            {
+              "base": "毎晩",
+              "reading": "まいばん"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ビールと 日本酒と, どちらが 好きですか。",
+          "zh": "啤酒和日本酒，喜欢哪种？",
+          "zh_source": "ai",
+          "reading": "ビールと にほんしゅと, どちらが すきですか。",
+          "ruby": [
+            {
+              "base": "日本酒",
+              "reading": "にほんしゅ"
+            },
+            {
+              "base": "好",
+              "reading": "す"
+            }
+          ]
+        },
+        {
+          "speaker": "長島",
+          "jp": "どちらも 好きです。でも, 焼酎が いちばん 好きです。",
+          "zh": "都喜欢。不过，最喜欢烧酒。",
+          "zh_source": "ai",
+          "reading": "どちらも すきです。でも, しょうちゅうが いちばん すきです。",
+          "ruby": [
+            {
+              "base": "好",
+              "reading": "す"
+            },
+            {
+              "base": "焼酎",
+              "reading": "しょうちゅう"
+            },
+            {
+              "base": "好",
+              "reading": "す"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "焼酎は 最近 人気が ありますね。",
+          "zh": "烧酒最近很受欢迎啊。",
+          "zh_source": "ai",
+          "reading": "しょうちゅうは さいきん にんきが ありますね。",
+          "ruby": [
+            {
+              "base": "焼酎",
+              "reading": "しょうちゅう"
+            },
+            {
+              "base": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "base": "人気",
+              "reading": "にんき"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "小野さんも 焼酎が 好きですか。",
+          "zh": "小野你也喜欢烧酒吗？",
+          "zh_source": "ai",
+          "reading": "おのさんも しょうちゅうが すきですか。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "焼酎",
+              "reading": "しょうちゅう"
+            },
+            {
+              "base": "好",
+              "reading": "す"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "いいえ。わたしは 焼酎より ワインの ほうが いいです。でも, ビールも よく 飲みますよ。",
+          "zh": "不。比起烧酒，我更喜欢葡萄酒。不过，啤酒也常喝。",
+          "zh_source": "ai",
+          "reading": "いいえ。わたしは しょうちゅうより ワインの ほうが いいです。でも, ビールも よく のみますよ。",
+          "ruby": [
+            {
+              "base": "焼酎",
+              "reading": "しょうちゅう"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson12-d3",
+      "page": 166,
+      "title": "应用课文 お酒",
+      "part": 2,
+      "lines": [
+        {
+          "speaker": "長島",
+          "jp": "中国は お茶の 種類が 多いですね。",
+          "zh": "中国茶的种类真多啊。",
+          "zh_source": "ai",
+          "reading": "ちゅうごくは おちゃの しゅるいが おおいですね。",
+          "ruby": [
+            {
+              "base": "中国",
+              "reading": "ちゅうごく"
+            },
+            {
+              "base": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "base": "種類",
+              "reading": "しゅるい"
+            },
+            {
+              "base": "多",
+              "reading": "おお"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ええ。ウーロン茶, ジャスミン茶, 緑茶など, たくさん あります。",
+          "zh": "是的。有乌龙茶、茉莉花茶、绿茶等，有很多种。",
+          "zh_source": "ai",
+          "reading": "ええ。ウーロンちゃ, ジャスミンちゃ, りょくちゃなど, たくさん あります。",
+          "ruby": [
+            {
+              "base": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "base": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "base": "緑茶",
+              "reading": "りょくちゃ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "どの お茶が いちばん 人気が ありますか。",
+          "zh": "哪种茶最受欢迎呢？",
+          "zh_source": "ai",
+          "reading": "どの おちゃが いちばん にんきが ありますか。",
+          "ruby": [
+            {
+              "base": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "base": "人気",
+              "reading": "にんき"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "やっぱり ウーロン茶です。",
+          "zh": "还是乌龙茶。",
+          "zh_source": "ai",
+          "reading": "やっぱり ウーロンちゃです。",
+          "ruby": [
+            {
+              "base": "茶",
+              "reading": "ちゃ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "李さんも よく 飲みますか。",
+          "zh": "李先生也常喝茶吗？",
+          "zh_source": "ai",
+          "reading": "りさんも よく のみますか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ええ。毎日 ウーロン茶か ジャスミン茶を 飲みます。",
+          "zh": "是的。每天喝乌龙茶或茉莉花茶。",
+          "zh_source": "ai",
+          "reading": "ええ。まいにち ウーロンちゃか ジャスミンちゃを のみます。",
+          "ruby": [
+            {
+              "base": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "base": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "base": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            }
+          ]
+        },
+        {
+          "speaker": "長島",
+          "jp": "どちらが おいしいですか。",
+          "zh": "哪种好喝？",
+          "zh_source": "ai",
+          "reading": "どちらが おいしいですか。",
+          "ruby": []
+        },
+        {
+          "speaker": "李",
+          "jp": "どちらも おいしいですよ。わたしは ジャスミン茶の ほうが 好きですが…。",
+          "zh": "哪种都好喝。不过我更喜欢喝茉莉花茶……",
+          "zh_source": "ai",
+          "reading": "どちらも おいしいですよ。わたしは ジャスミンちゃの ほうが すきですが…。",
+          "ruby": [
+            {
+              "base": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "base": "好",
+              "reading": "す"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 170,
+      "word": "季節",
+      "reading": "きせつ",
+      "pos": "名",
+      "meaning": "季节",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "種類",
+      "reading": "しゅるい",
+      "pos": "名",
+      "meaning": "种类",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "冬",
+      "reading": "ふゆ",
+      "pos": "名",
+      "meaning": "冬天,冬季",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "背",
+      "reading": "せ",
+      "pos": "名",
+      "meaning": "个子",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "春",
+      "reading": "はる",
+      "pos": "名",
+      "meaning": "春天,春季",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "兄",
+      "reading": "あに",
+      "pos": "名",
+      "meaning": "哥哥,兄长",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "日本料理",
+      "reading": "にほんりょうり",
+      "pos": "名",
+      "meaning": "日式饭菜",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "最近",
+      "reading": "さいきん",
+      "pos": "名",
+      "meaning": "最近,近来",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "寿司",
+      "reading": "すし",
+      "pos": "名",
+      "meaning": "寿司",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "降ります",
+      "reading": "ふります",
+      "pos": "动1",
+      "meaning": "下(雨,雪),降(雨,雪)",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "ナシ",
+      "reading": null,
+      "pos": "名",
+      "meaning": "梨",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "若い",
+      "reading": "わかい",
+      "pos": "形1",
+      "meaning": "年轻",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "バナナ",
+      "reading": null,
+      "pos": "名",
+      "meaning": "香蕉",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "暖かい",
+      "reading": "あたたかい",
+      "pos": "形1",
+      "meaning": "暖和,温暖",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "ミカン",
+      "reading": null,
+      "pos": "名",
+      "meaning": "橘子",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "涼しい",
+      "reading": "すずしい",
+      "pos": "形1",
+      "meaning": "凉快",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "焼酎",
+      "reading": "しょうちゅう",
+      "pos": "名",
+      "meaning": "烧酒",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "速い",
+      "reading": "はやい",
+      "pos": "形1",
+      "meaning": "快",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "日本酒",
+      "reading": "にほんしゅ",
+      "pos": "名",
+      "meaning": "日本酒",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "大好き",
+      "reading": "だいすき",
+      "pos": "形2",
+      "meaning": "非常喜欢",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "紅茶",
+      "reading": "こうちゃ",
+      "pos": "名",
+      "meaning": "红茶",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "いちばん",
+      "reading": null,
+      "pos": "副",
+      "meaning": "最,第一",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "ウーロン茶",
+      "reading": "ウーロンちゃ",
+      "pos": "名",
+      "meaning": "乌龙茶",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "ずっと",
+      "reading": null,
+      "pos": "副",
+      "meaning": "…得多",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "ジャスミン茶",
+      "reading": "ジャスミンちゃ",
+      "pos": "名",
+      "meaning": "茉莉花茶",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "やはり/やっぱり",
+      "reading": null,
+      "pos": "副",
+      "meaning": "仍然,还是",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "緑茶",
+      "reading": "りょくちゃ",
+      "pos": "名",
+      "meaning": "绿茶",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "チョモランマ",
+      "reading": null,
+      "pos": "专",
+      "meaning": "珠穆朗玛峰",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "ジュース",
+      "reading": null,
+      "pos": "名",
+      "meaning": "果汁",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "人気があります",
+      "reading": "にんきがあります",
+      "pos": null,
+      "meaning": "受欢迎",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "人気",
+      "reading": "にんき",
+      "pos": "名",
+      "meaning": "声望,受欢迎",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "年間",
+      "reading": "ねんかん",
+      "pos": "名",
+      "meaning": "年间",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "席",
+      "reading": "せき",
+      "pos": "名",
+      "meaning": "座位,席位",
+      "category": null
+    },
+    {
+      "page": 170,
+      "word": "グラス",
+      "reading": null,
+      "pos": "名",
+      "meaning": "玻璃杯",
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "comparison-yori",
+    "comparison-houga",
+    "comparison-hodo",
+    "superlative-ichiban",
+    "dochira-question",
+    "superlative-question"
+  ],
+  "expression_ids": [
+    "saikin",
+    "ga-ii-desu",
+    "yappari",
+    "ga-trailing",
+    "osake"
+  ]
+}

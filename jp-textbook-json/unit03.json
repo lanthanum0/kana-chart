@@ -1,0 +1,1101 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第3单元末（实用会话·购物词汇·阅读文）",
+    "unit_no": 3,
+    "pdf_pages": [
+      171,
+      172,
+      173,
+      174,
+      175
+    ],
+    "generated_at": "2026-12-21"
+  },
+  "dialogues": [
+    {
+      "id": "unit3-d1",
+      "page": 172,
+      "title": "实用会话",
+      "lines": [
+        {
+          "speaker": "徐",
+          "jp": "お邪魔します。",
+          "zh": "打扰您了。",
+          "reading": "おじゃまします。",
+          "ruby": [
+            {
+              "base": "邪魔",
+              "reading": "じゃま"
+            }
+          ]
+        },
+        {
+          "speaker": "徐",
+          "jp": "あの、これ、つまらない物ですが…。",
+          "zh": "这是一点小意思。",
+          "reading": "あの、これ、つまらないものですが…。",
+          "ruby": [
+            {
+              "base": "物",
+              "reading": "もの"
+            }
+          ]
+        },
+        {
+          "speaker": "主人",
+          "jp": "どうもありがとうございます。",
+          "zh": "谢谢。",
+          "reading": "どうもありがとうございます。",
+          "ruby": []
+        },
+        {
+          "speaker": "主人",
+          "jp": "どうぞお入りください。",
+          "zh": "快请进。",
+          "reading": "どうぞおはいりください。",
+          "ruby": [
+            {
+              "base": "入り",
+              "reading": "はいり"
+            }
+          ]
+        },
+        {
+          "speaker": "徐",
+          "jp": "すてきなお庭ですね。",
+          "zh": "好漂亮的庭院啊！",
+          "reading": "すてきなおにわですね。",
+          "ruby": [
+            {
+              "base": "庭",
+              "reading": "にわ"
+            }
+          ]
+        },
+        {
+          "speaker": "主人",
+          "jp": "いいえ、狭い庭で…。",
+          "zh": "哪里，小小的院子……",
+          "reading": "いいえ、せまいにわで…。",
+          "ruby": [
+            {
+              "base": "狭",
+              "reading": "せま"
+            },
+            {
+              "base": "庭",
+              "reading": "にわ"
+            }
+          ]
+        },
+        {
+          "speaker": "主人",
+          "jp": "もう少しいかがですか。",
+          "zh": "再吃点吧。",
+          "reading": "もうすこしいかがですか。",
+          "ruby": [
+            {
+              "base": "少し",
+              "reading": "すこし"
+            }
+          ]
+        },
+        {
+          "speaker": "徐",
+          "jp": "おなかがいっぱいです。ありがとうございます。",
+          "zh": "我已经吃饱了，谢谢。",
+          "reading": "おなかがいっぱいです。ありがとうございます。",
+          "ruby": []
+        },
+        {
+          "speaker": "主人",
+          "jp": "徐さんは日本語がとても上手ですね。",
+          "zh": "小徐，你日语说得真不错。",
+          "reading": "じょさんはにほんごがとてもじょうずですね。",
+          "ruby": [
+            {
+              "base": "徐",
+              "reading": "じょ"
+            },
+            {
+              "base": "日本語",
+              "reading": "にほんご"
+            },
+            {
+              "base": "上手",
+              "reading": "じょうず"
+            }
+          ]
+        },
+        {
+          "speaker": "徐",
+          "jp": "ありがとうございます。でも、まだまだですよ。",
+          "zh": "谢谢您夸奖，不过还差得很远。",
+          "reading": "ありがとうございます。でも、まだまだですよ。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "unit3-read1",
+      "page": 171,
+      "title": "阅读文 李さんの手紙",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "小野さん",
+          "zh": "小野：",
+          "zh_source": "ai",
+          "reading": "おのさん",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "わたしは今京都にいます。",
+          "zh": "我现在在京都。",
+          "zh_source": "ai",
+          "reading": "わたしはいまきょうとにいます。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "京都",
+              "reading": "きょうと"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "おととい新幹線で来ました。",
+          "zh": "前天坐新干线来的。",
+          "zh_source": "ai",
+          "reading": "おとといしんかんせんできました。",
+          "ruby": [
+            {
+              "base": "新幹線",
+              "reading": "しんかんせん"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "京都は今紅葉がとてもきれいですよ。",
+          "zh": "京都现在红叶非常漂亮哦。",
+          "zh_source": "ai",
+          "reading": "きょうとはいまもみじがとてもきれいですよ。",
+          "ruby": [
+            {
+              "base": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "紅葉",
+              "reading": "もみじ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "京都の紅葉は本当にすばらしいですね。",
+          "zh": "京都的红叶真美啊。",
+          "zh_source": "ai",
+          "reading": "きょうとのもみじはほんとうにすばらしいですね。",
+          "ruby": [
+            {
+              "base": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "base": "紅葉",
+              "reading": "もみじ"
+            },
+            {
+              "base": "本当",
+              "reading": "ほんとう"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "わたしは日本の季節の中で、秋がいちばん好きです。",
+          "zh": "在日本的季节中，我最喜欢秋天。",
+          "zh_source": "ai",
+          "reading": "わたしはにほんのきせつのなかで、あきがいちばんすきです。",
+          "ruby": [
+            {
+              "base": "日本",
+              "reading": "にほん"
+            },
+            {
+              "base": "季節",
+              "reading": "きせつ"
+            },
+            {
+              "base": "中",
+              "reading": "なか"
+            },
+            {
+              "base": "秋",
+              "reading": "あき"
+            },
+            {
+              "base": "好き",
+              "reading": "すき"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "小野さんはどうですか。",
+          "zh": "小野你呢？",
+          "zh_source": "ai",
+          "reading": "おのさんはどうですか。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "京都にはお寺や神社がたくさんありますね。",
+          "zh": "京都有很多寺院和神社呢。",
+          "zh_source": "ai",
+          "reading": "きょうとにはおてらやじんじゃがたくさんありますね。",
+          "ruby": [
+            {
+              "base": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "base": "寺",
+              "reading": "てら"
+            },
+            {
+              "base": "神社",
+              "reading": "じんじゃ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "おとといは、金閣寺や八坂神社など、いろいろな所へ行きました。",
+          "zh": "前天去了金阁寺、八坂神社等好多地方。",
+          "zh_source": "ai",
+          "reading": "おとといは、きんかくじややさかじんじゃなど、いろいろなところへいきました。",
+          "ruby": [
+            {
+              "base": "金閣寺",
+              "reading": "きんかくじ"
+            },
+            {
+              "base": "八坂神社",
+              "reading": "やさかじんじゃ"
+            },
+            {
+              "base": "所",
+              "reading": "ところ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "天気がよかったですから、観光客がたくさんいました。",
+          "zh": "因为天气好，游客很多。",
+          "zh_source": "ai",
+          "reading": "てんきがよかったですから、かんこうきゃくがたくさんいました。",
+          "ruby": [
+            {
+              "base": "天気",
+              "reading": "てんき"
+            },
+            {
+              "base": "観光客",
+              "reading": "かんこうきゃく"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "どこもとてもにぎやかでした。",
+          "zh": "到处都非常热闹。",
+          "zh_source": "ai",
+          "reading": "どこもとてもにぎやかでした。",
+          "ruby": []
+        },
+        {
+          "speaker": null,
+          "jp": "昨日は奈良へ行きました。",
+          "zh": "昨天去了奈良。",
+          "zh_source": "ai",
+          "reading": "きのうはならへいきました。",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "奈良",
+              "reading": "なら"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "奈良もお寺が多いですね。",
+          "zh": "奈良也有很多寺院呢。",
+          "zh_source": "ai",
+          "reading": "ならもおてらがおおいですね。",
+          "ruby": [
+            {
+              "base": "奈良",
+              "reading": "なら"
+            },
+            {
+              "base": "寺",
+              "reading": "てら"
+            },
+            {
+              "base": "多",
+              "reading": "おお"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "でも、京都より静かでした。",
+          "zh": "不过比京都安静。",
+          "zh_source": "ai",
+          "reading": "でも、きょうとよりしずかでした。",
+          "ruby": [
+            {
+              "base": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "base": "静",
+              "reading": "しず"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "昨日は雨でしたから、観光客があまりいませんでした。",
+          "zh": "因为昨天下雨，游客不多。",
+          "zh_source": "ai",
+          "reading": "きのうはあめでしたから、かんこうきゃくがあまりいませんでした。",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "雨",
+              "reading": "あめ"
+            },
+            {
+              "base": "観光客",
+              "reading": "かんこうきゃく"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "東大寺で大仏を見ました。",
+          "zh": "在东大寺看了大佛。",
+          "zh_source": "ai",
+          "reading": "とうだいじでだいぶつをみました。",
+          "ruby": [
+            {
+              "base": "東大寺",
+              "reading": "とうだいじ"
+            },
+            {
+              "base": "大仏",
+              "reading": "だいぶつ"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "本当に大きかったです。",
+          "zh": "真的好大啊。",
+          "zh_source": "ai",
+          "reading": "ほんとうにおおきかったです。",
+          "ruby": [
+            {
+              "base": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "base": "大",
+              "reading": "おお"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "びっくりしました。",
+          "zh": "吓了一跳。",
+          "zh_source": "ai",
+          "reading": "びっくりしました。",
+          "ruby": []
+        },
+        {
+          "speaker": null,
+          "jp": "小野さんは、京都と奈良と、どちらが好きですか。",
+          "zh": "小野你喜欢京都还是奈良？",
+          "zh_source": "ai",
+          "reading": "おのさんは、きょうととならと、どちらがすきですか。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "base": "奈良",
+              "reading": "なら"
+            },
+            {
+              "base": "好き",
+              "reading": "すき"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "小野さんにお土産を買いました。",
+          "zh": "给小野你买了礼物。",
+          "zh_source": "ai",
+          "reading": "おのさんにおみやげをかいました。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "土産",
+              "reading": "みやげ"
+            },
+            {
+              "base": "買",
+              "reading": "か"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "とてもきれいな紅葉の絵はがきです。",
+          "zh": "是非常漂亮的红叶风景明信片。",
+          "zh_source": "ai",
+          "reading": "とてもきれいなもみじのえはがきです。",
+          "ruby": [
+            {
+              "base": "紅葉",
+              "reading": "もみじ"
+            },
+            {
+              "base": "絵",
+              "reading": "え"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "明日の夜帰ります。",
+          "zh": "明天晚上回去。",
+          "zh_source": "ai",
+          "reading": "あしたのよるかえります。",
+          "ruby": [
+            {
+              "base": "明日",
+              "reading": "あした"
+            },
+            {
+              "base": "夜",
+              "reading": "よる"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "では、また。",
+          "zh": "再见。",
+          "zh_source": "ai",
+          "reading": "では、また。",
+          "ruby": []
+        },
+        {
+          "speaker": null,
+          "jp": "11月25日",
+          "zh": "11月25日",
+          "zh_source": "ai",
+          "reading": "じゅういちがつにじゅうごにち",
+          "ruby": [
+            {
+              "base": "11月25日",
+              "reading": "じゅういちがつにじゅうごにち"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "李秀麗",
+          "zh": "李秀丽",
+          "zh_source": "ai",
+          "reading": "りしゅうれい",
+          "ruby": [
+            {
+              "base": "李秀麗",
+              "reading": "りしゅうれい"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 173,
+      "word": "屋上",
+      "reading": "おくじょう",
+      "pos": "名",
+      "meaning": "屋顶",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "靴売場",
+      "reading": "くつうりば",
+      "pos": "名",
+      "meaning": "鞋出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "遊園地",
+      "reading": "ゆうえんち",
+      "pos": "名",
+      "meaning": "游乐场",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "レストラン街",
+      "reading": "レストランがい",
+      "pos": "名",
+      "meaning": "餐饮街",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "本屋",
+      "reading": "ほんや",
+      "pos": "名",
+      "meaning": "书店",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "文房具売場",
+      "reading": "ぶんぼうぐうりば",
+      "pos": "名",
+      "meaning": "文具出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "催事場",
+      "reading": "さいじじょう",
+      "pos": "名",
+      "meaning": "特别推荐商品展示处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "家具売場",
+      "reading": "かぐうりば",
+      "pos": "名",
+      "meaning": "家具出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "食器売場",
+      "reading": "しょっきうりば",
+      "pos": "名",
+      "meaning": "餐具出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "家電売場",
+      "reading": "かでんうりば",
+      "pos": "名",
+      "meaning": "家电出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "スポーツ用品売場",
+      "reading": "スポーツようひんうりば",
+      "pos": "名",
+      "meaning": "体育用品出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "子供服売場",
+      "reading": "こどもふくうりば",
+      "pos": "名",
+      "meaning": "童装出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "おもちゃ売場",
+      "reading": "おもちゃうりば",
+      "pos": "名",
+      "meaning": "玩具出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "紳士服売場",
+      "reading": "しんしふくうりば",
+      "pos": "名",
+      "meaning": "男装出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "婦人服売場",
+      "reading": "ふじんふくうりば",
+      "pos": "名",
+      "meaning": "女装出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "化粧品売場",
+      "reading": "けしょうひんうりば",
+      "pos": "名",
+      "meaning": "化妆品出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "婦人小物売場",
+      "reading": "ふじんこものうりば",
+      "pos": "名",
+      "meaning": "女士用品出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "食料品売場",
+      "reading": "しょくりょうひんうりば",
+      "pos": "名",
+      "meaning": "食品出售处",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "サービスカウンター",
+      "reading": "サービスカウンター",
+      "pos": "名",
+      "meaning": "商品包装服务台",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "インフォメーションカウンター",
+      "reading": "インフォメーションカウンター",
+      "pos": "名",
+      "meaning": "问讯台",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "店内案内",
+      "reading": "てんないあんない",
+      "pos": "名",
+      "meaning": "店内指南",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "レジ",
+      "reading": "レジ",
+      "pos": "名",
+      "meaning": "收款台",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "店員",
+      "reading": "てんいん",
+      "pos": "名",
+      "meaning": "店员",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "トイレ",
+      "reading": "トイレ",
+      "pos": "名",
+      "meaning": "厕所",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "試着室",
+      "reading": "しちゃくしつ",
+      "pos": "名",
+      "meaning": "试衣间",
+      "category": "デパート"
+    },
+    {
+      "page": 173,
+      "word": "駐車場",
+      "reading": "ちゅうしゃじょう",
+      "pos": "名",
+      "meaning": "停车场",
+      "category": "デパート"
+    },
+    {
+      "page": 174,
+      "word": "ワイシャツ",
+      "reading": "ワイシャツ",
+      "pos": "名",
+      "meaning": "男衬衫",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "帽子",
+      "reading": "ぼうし",
+      "pos": "名",
+      "meaning": "帽子",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "コート",
+      "reading": "コート",
+      "pos": "名",
+      "meaning": "大衣、外衣",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "スーツ",
+      "reading": "スーツ",
+      "pos": "名",
+      "meaning": "套装",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ネクタイ",
+      "reading": "ネクタイ",
+      "pos": "名",
+      "meaning": "领带",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ズボン",
+      "reading": "ズボン",
+      "pos": "名",
+      "meaning": "裤子",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "Tシャツ",
+      "reading": "ティーシャツ",
+      "pos": "名",
+      "meaning": "T恤衫",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "スカート",
+      "reading": "スカート",
+      "pos": "名",
+      "meaning": "裙子",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ブラウス",
+      "reading": "ブラウス",
+      "pos": "名",
+      "meaning": "衬衫",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "セーター",
+      "reading": "セーター",
+      "pos": "名",
+      "meaning": "毛衣",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "カーディガン",
+      "reading": "カーディガン",
+      "pos": "名",
+      "meaning": "对襟毛衣",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ショルダーバッグ",
+      "reading": "ショルダーバッグ",
+      "pos": "名",
+      "meaning": "挎包",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ストッキング",
+      "reading": "ストッキング",
+      "pos": "名",
+      "meaning": "长筒袜",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "下着",
+      "reading": "したぎ",
+      "pos": "名",
+      "meaning": "内衣",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "靴下",
+      "reading": "くつした",
+      "pos": "名",
+      "meaning": "袜子",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "浴衣",
+      "reading": "ゆかた",
+      "pos": "名",
+      "meaning": "浴衣",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "水着",
+      "reading": "みずぎ",
+      "pos": "名",
+      "meaning": "泳衣",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "下駄",
+      "reading": "げた",
+      "pos": "名",
+      "meaning": "木屐",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "マフラー",
+      "reading": "マフラー",
+      "pos": "名",
+      "meaning": "围巾",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "手袋",
+      "reading": "てぶくろ",
+      "pos": "名",
+      "meaning": "手套",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ハンドバッグ",
+      "reading": "ハンドバッグ",
+      "pos": "名",
+      "meaning": "手提包",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "スーツケース",
+      "reading": "スーツケース",
+      "pos": "名",
+      "meaning": "旅行箱",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "サンダル",
+      "reading": "サンダル",
+      "pos": "名",
+      "meaning": "凉鞋",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "スニーカー",
+      "reading": "スニーカー",
+      "pos": "名",
+      "meaning": "轻便运动鞋",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "靴",
+      "reading": "くつ",
+      "pos": "名",
+      "meaning": "鞋",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ピアス",
+      "reading": "ピアス",
+      "pos": "名",
+      "meaning": "耳环",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ネックレス",
+      "reading": "ネックレス",
+      "pos": "名",
+      "meaning": "项链",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "指輪",
+      "reading": "ゆびわ",
+      "pos": "名",
+      "meaning": "戒指",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ブレスレット",
+      "reading": "ブレスレット",
+      "pos": "名",
+      "meaning": "手镯",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ブローチ",
+      "reading": "ブローチ",
+      "pos": "名",
+      "meaning": "胸针",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "イヤリング",
+      "reading": "イヤリング",
+      "pos": "名",
+      "meaning": "耳环",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "シャツ",
+      "reading": "シャツ",
+      "pos": "名",
+      "meaning": "衬衫",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ベスト",
+      "reading": "ベスト",
+      "pos": "名",
+      "meaning": "背心、马甲",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ベルト",
+      "reading": "ベルト",
+      "pos": "名",
+      "meaning": "腰带",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "ブーツ",
+      "reading": "ブーツ",
+      "pos": "名",
+      "meaning": "长筒靴",
+      "category": "服装"
+    },
+    {
+      "page": 174,
+      "word": "スカーフ",
+      "reading": "スカーフ",
+      "pos": "名",
+      "meaning": "披肩、围巾",
+      "category": "服装"
+    }
+  ],
+  "readings": [
+    {
+      "page": 175,
+      "title": "南北狭长的日本",
+      "text": "日本是由4个大岛和6000多个小岛组成的南北狭长的岛国。列岛长约3000公里，年平均气温6℃～22℃。火山多，国土的四分之三是山地。海拔3776米的富士山是日本最高山峰。"
+    }
+  ],
+  "grammar_ids": [],
+  "expression_ids": []
+}

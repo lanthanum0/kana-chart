@@ -69,6 +69,26 @@
               "id": "lesson09",
               "file": "lesson09.json",
               "title": "第9课 四川料理は辛いです"
+            },
+            {
+              "id": "lesson10",
+              "file": "lesson10.json",
+              "title": "第10课 京都の紅葉は有名です"
+            },
+            {
+              "id": "lesson11",
+              "file": "lesson11.json",
+              "title": "第11课 小野さんは歌が好きです"
+            },
+            {
+              "id": "lesson12",
+              "file": "lesson12.json",
+              "title": "第12课 李さんは森さんより若いです"
+            },
+            {
+              "id": "unit3-end",
+              "file": "unit03.json",
+              "title": "第3单元末"
             }
           ]
         }
