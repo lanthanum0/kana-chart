@@ -1,0 +1,997 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册（第二版）",
+    "lesson": "第9课 四川料理は辛いです（四川菜很辣）",
+    "pdf_pages": [
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      140
+    ],
+    "generated_at": "2026-12-21"
+  },
+  "dialogues": [
+    {
+      "id": "lesson9-d1",
+      "page": 131,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "四川料理は辛いです。",
+          "zh": "四川菜很辣。",
+          "zh_source": "ai",
+          "reading": "しせんりょうりはからいです",
+          "ruby": [
+            {
+              "base": "四川料理",
+              "reading": "しせんりょうり"
+            },
+            {
+              "base": "辛い",
+              "reading": "からい"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "このスープはあまり熱くないです。",
+          "zh": "这个汤不太烫。",
+          "zh_source": "ai",
+          "reading": "このスープはあまりあつくないです",
+          "ruby": [
+            {
+              "base": "熱くない",
+              "reading": "あつくない"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "旅行はとても楽しかったです。",
+          "zh": "旅行非常愉快。",
+          "zh_source": "ai",
+          "reading": "りょこうはとてもたのしかったです",
+          "ruby": [
+            {
+              "base": "旅行",
+              "reading": "りょこう"
+            },
+            {
+              "base": "楽しかった",
+              "reading": "たのしかった"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "中国は広い国です。",
+          "zh": "中国是一个幅员辽阔的国家。",
+          "zh_source": "ai",
+          "reading": "ちゅうごくはひろいくにです",
+          "ruby": [
+            {
+              "base": "中国",
+              "reading": "ちゅうごく"
+            },
+            {
+              "base": "広い",
+              "reading": "ひろい"
+            },
+            {
+              "base": "国",
+              "reading": "くに"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson9-d2",
+      "page": 131,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "天気はよかったですか。",
+          "zh": "天气好吗？",
+          "zh_source": "ai",
+          "reading": "てんきはよかったですか",
+          "ruby": [
+            {
+              "base": "天気",
+              "reading": "てんき"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ、あまりよくなかったです。",
+          "zh": "不，不太好。",
+          "zh_source": "ai",
+          "reading": "いいえ、あまりよくなかったです",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson9-d3",
+      "page": 131,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "天安門へ行きましたか。",
+          "zh": "去天安门了吗？",
+          "zh_source": "ai",
+          "reading": "てんあんもんへいきましたか",
+          "ruby": [
+            {
+              "base": "天安門",
+              "reading": "てんあんもん"
+            },
+            {
+              "base": "行き",
+              "reading": "いき"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "はい。とても大きい建物ですね。",
+          "zh": "是的。好大的建筑啊。",
+          "zh_source": "ai",
+          "reading": "はい。とてもおおきいたてものですね",
+          "ruby": [
+            {
+              "base": "大きい",
+              "reading": "おおきい"
+            },
+            {
+              "base": "建物",
+              "reading": "たてもの"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson9-d4",
+      "page": 131,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "万里の長城は北京から遠いですか。",
+          "zh": "万里长城离北京远吗？",
+          "zh_source": "ai",
+          "reading": "ばんりのちょうじょうはペキンからとおいですか",
+          "ruby": [
+            {
+              "base": "万里の長城",
+              "reading": "ばんりのちょうじょう"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "遠い",
+              "reading": "とおい"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ、あまり遠くないです。",
+          "zh": "不，不太远。",
+          "zh_source": "ai",
+          "reading": "いいえ、あまりとおくないです",
+          "ruby": [
+            {
+              "base": "遠くない",
+              "reading": "とおくない"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson9-d5",
+      "page": 131,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "北京ダックは食べましたか。",
+          "zh": "吃北京烤鸭了吗？",
+          "zh_source": "ai",
+          "reading": "ペキンダックはたべましたか",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "食べ",
+              "reading": "たべ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "はい、食べました。とてもおいしかったですよ。",
+          "zh": "是的，吃了。非常好吃。",
+          "zh_source": "ai",
+          "reading": "はい、たべました。とてもおいしかったですよ",
+          "ruby": [
+            {
+              "base": "食べ",
+              "reading": "たべ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson9-d6",
+      "page": 136,
+      "title": "应用课文 温泉",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "小野さん、この浴衣はちょっと小さいです。",
+          "zh": "小野，这件浴衣有点小。",
+          "zh_source": "ai",
+          "reading": "おのさん、このゆかたはちょっとちいさいです",
+          "ruby": [
+            {
+              "base": "浴衣",
+              "reading": "ゆかた"
+            },
+            {
+              "base": "小さい",
+              "reading": "ちいさい"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "あら、それは子供用ですよ。これをどうぞ。",
+          "zh": "哎呀，那是小孩用的。（取出大人用的）给你这个。",
+          "zh_source": "ai",
+          "reading": "あら、それはこどもようですよ。これをどうぞ",
+          "ruby": [
+            {
+              "base": "子供",
+              "reading": "こども"
+            },
+            {
+              "base": "用",
+              "reading": "よう"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "これはちょうどいいです。",
+          "zh": "这件正合适。",
+          "zh_source": "ai",
+          "reading": "これはちょうどいいです",
+          "ruby": []
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson9-d7",
+      "page": 136,
+      "title": "应用课文 温泉",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "李さん、熱くないですか。",
+          "zh": "小李，不烫吗？",
+          "zh_source": "ai",
+          "reading": "りさん、あつくないですか",
+          "ruby": [
+            {
+              "base": "熱くない",
+              "reading": "あつくない"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "いいえ、ちょうどいいです。とても気持ちがいいですね。",
+          "zh": "不烫，正合适。非常舒服啊。",
+          "zh_source": "ai",
+          "reading": "いいえ、ちょうどいいです。とてもきもちがいいですね",
+          "ruby": [
+            {
+              "base": "気持ち",
+              "reading": "きもち"
+            }
+          ]
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": "lesson9-d8",
+      "page": 136,
+      "title": "应用课文 温泉",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "小野さん、すばらしい眺めですね。",
+          "zh": "小野，景色真美啊。",
+          "zh_source": "ai",
+          "reading": "おのさん、すばらしいながめですね",
+          "ruby": [
+            {
+              "base": "眺め",
+              "reading": "ながめ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ、本当に。",
+          "zh": "嗯，真的。",
+          "zh_source": "ai",
+          "reading": "ええ、ほんとうに",
+          "ruby": [
+            {
+              "base": "本当に",
+              "reading": "ほんとうに"
+            }
+          ]
+        }
+      ],
+      "part": 3
+    },
+    {
+      "id": "lesson9-d9",
+      "page": 136,
+      "title": "应用课文 温泉",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "小野さん、それは何ですか。",
+          "zh": "小野，那是什么？",
+          "zh_source": "ai",
+          "reading": "おのさん、それはなんですか",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なん"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ああ、これは温泉のお湯です。李さんも飲みますか。",
+          "zh": "啊，这是温泉的热水。小李也喝吗？",
+          "zh_source": "ai",
+          "reading": "ああ、これはおんせんのおゆです。りさんものみますか",
+          "ruby": [
+            {
+              "base": "温泉",
+              "reading": "おんせん"
+            },
+            {
+              "base": "湯",
+              "reading": "ゆ"
+            },
+            {
+              "base": "飲み",
+              "reading": "のみ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ええ。あまりおいしくないですね。",
+          "zh": "嗯。（喝了一点）不太好吃。",
+          "zh_source": "ai",
+          "reading": "ええ。あまりおいしくないですね",
+          "ruby": []
+        }
+      ],
+      "part": 4
+    }
+  ],
+  "words": [
+    {
+      "page": 140,
+      "word": "料理",
+      "reading": "りょうり",
+      "pos": "名",
+      "meaning": "菜肴，饭菜",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "四川料理",
+      "reading": "しせんりょうり",
+      "pos": "名",
+      "meaning": "四川菜",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "スープ",
+      "reading": "スープ",
+      "pos": "名",
+      "meaning": "汤",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "北京ダック",
+      "reading": "ペキンダック",
+      "pos": "名",
+      "meaning": "北京烤鸭",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "食べ物",
+      "reading": "たべもの",
+      "pos": "名",
+      "meaning": "食物，食品",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "すき焼き",
+      "reading": "すきやき",
+      "pos": "名",
+      "meaning": "日式牛肉火锅",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "温泉",
+      "reading": "おんせん",
+      "pos": "名",
+      "meaning": "温泉",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "お湯",
+      "reading": "おゆ",
+      "pos": "名",
+      "meaning": "热水，开水",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "水",
+      "reading": "みず",
+      "pos": "名",
+      "meaning": "水，凉水",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "浴衣",
+      "reading": "ゆかた",
+      "pos": "名",
+      "meaning": "浴衣，夏季和服",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "眺め",
+      "reading": "ながめ",
+      "pos": "名",
+      "meaning": "景色，风景",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "薬",
+      "reading": "くすり",
+      "pos": "名",
+      "meaning": "药",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "天気",
+      "reading": "てんき",
+      "pos": "名",
+      "meaning": "天气",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "海",
+      "reading": "うみ",
+      "pos": "名",
+      "meaning": "大海",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "山",
+      "reading": "やま",
+      "pos": "名",
+      "meaning": "山",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "紙",
+      "reading": "かみ",
+      "pos": "名",
+      "meaning": "纸",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "ニュース",
+      "reading": "ニュース",
+      "pos": "名",
+      "meaning": "新闻",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "女性",
+      "reading": "じょせい",
+      "pos": "名",
+      "meaning": "女性",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "お客様",
+      "reading": "おきゃくさま",
+      "pos": "名",
+      "meaning": "来宾",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "グラス",
+      "reading": "グラス",
+      "pos": "名",
+      "meaning": "玻璃杯",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "歌舞伎",
+      "reading": "かぶき",
+      "pos": "名",
+      "meaning": "歌舞伎",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "気持ち",
+      "reading": "きもち",
+      "pos": "名",
+      "meaning": "心情",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "たくさん",
+      "reading": "たくさん",
+      "pos": "名",
+      "meaning": "很多",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "辛い",
+      "reading": "からい",
+      "pos": "形1",
+      "meaning": "辣",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "甘い",
+      "reading": "あまい",
+      "pos": "形1",
+      "meaning": "甜",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "塩辛い",
+      "reading": "しおからい",
+      "pos": "形1",
+      "meaning": "咸",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "しょっぱい",
+      "reading": "しょっぱい",
+      "pos": "形1",
+      "meaning": "咸",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "酸っぱい",
+      "reading": "すっぱい",
+      "pos": "形1",
+      "meaning": "酸",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "苦い",
+      "reading": "にがい",
+      "pos": "形1",
+      "meaning": "苦",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "おいしい",
+      "reading": "おいしい",
+      "pos": "形1",
+      "meaning": "好吃，可口",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "まずい",
+      "reading": "まずい",
+      "pos": "形1",
+      "meaning": "不好吃，难吃",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "熱い",
+      "reading": "あつい",
+      "pos": "形1",
+      "meaning": "热，烫",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "冷たい",
+      "reading": "つめたい",
+      "pos": "形1",
+      "meaning": "凉",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "楽しい",
+      "reading": "たのしい",
+      "pos": "形1",
+      "meaning": "愉快，快乐",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "おもしろい",
+      "reading": "おもしろい",
+      "pos": "形1",
+      "meaning": "有趣，有意思",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "つまらない",
+      "reading": "つまらない",
+      "pos": "形1",
+      "meaning": "无聊",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "広い",
+      "reading": "ひろい",
+      "pos": "形1",
+      "meaning": "广阔，宽敞",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "狭い",
+      "reading": "せまい",
+      "pos": "形1",
+      "meaning": "狭窄",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "大きい",
+      "reading": "おおきい",
+      "pos": "形1",
+      "meaning": "大",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "小さい",
+      "reading": "ちいさい",
+      "pos": "形1",
+      "meaning": "小",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "忙しい",
+      "reading": "いそがしい",
+      "pos": "形1",
+      "meaning": "忙，忙碌",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "いい",
+      "reading": "いい",
+      "pos": "形1",
+      "meaning": "好",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "悪い",
+      "reading": "わるい",
+      "pos": "形1",
+      "meaning": "不好，坏",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "すばらしい",
+      "reading": "すばらしい",
+      "pos": "形1",
+      "meaning": "极好，绝佳",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "遠い",
+      "reading": "とおい",
+      "pos": "形1",
+      "meaning": "远",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "近い",
+      "reading": "ちかい",
+      "pos": "形1",
+      "meaning": "近",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "高い",
+      "reading": "たかい",
+      "pos": "形1",
+      "meaning": "高，贵",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "低い",
+      "reading": "ひくい",
+      "pos": "形1",
+      "meaning": "低",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "安い",
+      "reading": "やすい",
+      "pos": "形1",
+      "meaning": "便宜",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "寒い",
+      "reading": "さむい",
+      "pos": "形1",
+      "meaning": "寒冷",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "暑い",
+      "reading": "あつい",
+      "pos": "形1",
+      "meaning": "（天气）热",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "青い",
+      "reading": "あおい",
+      "pos": "形1",
+      "meaning": "蓝色的",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "白い",
+      "reading": "しろい",
+      "pos": "形1",
+      "meaning": "白色的",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "新しい",
+      "reading": "あたらしい",
+      "pos": "形1",
+      "meaning": "新",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "古い",
+      "reading": "ふるい",
+      "pos": "形1",
+      "meaning": "旧",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "難しい",
+      "reading": "むずかしい",
+      "pos": "形1",
+      "meaning": "难",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "易しい",
+      "reading": "やさしい",
+      "pos": "形1",
+      "meaning": "容易",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "多い",
+      "reading": "おおい",
+      "pos": "形1",
+      "meaning": "多",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "少ない",
+      "reading": "すくない",
+      "pos": "形1",
+      "meaning": "少",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "かわいい",
+      "reading": "かわいい",
+      "pos": "形1",
+      "meaning": "可爱",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "本当に",
+      "reading": "ほんとうに",
+      "pos": "副",
+      "meaning": "真的，实在是",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "あまり",
+      "reading": "あまり",
+      "pos": "副",
+      "meaning": "不（太）～，不很～",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "とても／たいへん",
+      "reading": "とても／たいへん",
+      "pos": "副",
+      "meaning": "很，非常",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "少し／ちょっと",
+      "reading": "少し／ちょっと",
+      "pos": "副",
+      "meaning": "一点儿",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "全然",
+      "reading": "ぜんぜん",
+      "pos": "副",
+      "meaning": "根本（不），全然（不）",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "ちょうど",
+      "reading": "ちょうど",
+      "pos": "副",
+      "meaning": "正好，恰好",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "あら／あれ",
+      "reading": "あら／あれ",
+      "pos": "叹",
+      "meaning": "哎呀，咦",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "ああ",
+      "reading": "ああ",
+      "pos": "叹",
+      "meaning": "啊",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "天安門",
+      "reading": "てんあんもん",
+      "pos": "专",
+      "meaning": "天安门",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "万里の長城",
+      "reading": "ばんりのちょうじょう",
+      "pos": "专",
+      "meaning": "万里长城",
+      "category": null
+    },
+    {
+      "page": 140,
+      "word": "気持ちがいい",
+      "reading": "きもちがいい",
+      "pos": null,
+      "meaning": "感觉舒服，心情愉快",
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "i-adj-desu",
+    "i-adj-negative",
+    "i-adj-past",
+    "i-adj-noun",
+    "wo-wa",
+    "amari-negative",
+    "degree-adverbs"
+  ],
+  "expression_ids": [
+    "ooi-sukunai",
+    "you-suffix",
+    "ara-interjection",
+    "atsukunai-desuka",
+    "aa-interjection",
+    "choudo-ii",
+    "oyu-mizu",
+    "aji-hyougen"
+  ]
+}

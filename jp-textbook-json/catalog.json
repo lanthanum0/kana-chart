@@ -48,6 +48,22 @@
               "id": "lesson07",
               "file": "lesson07.json",
               "title": "第7课 李さんは毎日コーヒーを飲みます"
+            },
+            {
+              "id": "lesson08",
+              "file": "lesson08.json",
+              "title": "第8课 李さんは日本語で手紙を書きます"
+            }
+          ]
+        },
+        {
+          "id": "unit3",
+          "title": "第3单元",
+          "lessons": [
+            {
+              "id": "lesson09",
+              "file": "lesson09.json",
+              "title": "第9课 四川料理は辛いです"
             }
           ]
         }

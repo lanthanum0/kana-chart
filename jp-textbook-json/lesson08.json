@@ -1,0 +1,948 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册（第二版）",
+    "lesson": "第8课 李さんは日本語で手紙を書きます（小李用日语写信）",
+    "pdf_pages": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      124
+    ],
+    "generated_at": "2026-12-21"
+  },
+  "dialogues": [
+    {
+      "id": "lesson8-d1",
+      "page": 115,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "李さんは日本語で手紙を書きます。",
+          "zh": "小李用日语写信。",
+          "zh_source": "ai",
+          "reading": "りさんはにほんごでてがみをかきます",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "日本語",
+              "reading": "にほんご"
+            },
+            {
+              "base": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "base": "書",
+              "reading": "か"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "わたしは小野さんにお土産をあげます。",
+          "zh": "我送给小野女士一件礼物。",
+          "zh_source": "ai",
+          "reading": "わたしはおのさんにおみやげをあげます",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "土産",
+              "reading": "みやげ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "わたしは小野さんに辞書をもらいました。",
+          "zh": "我从小野女士那里得到了一本词典。",
+          "zh_source": "ai",
+          "reading": "わたしはおのさんにじしょをもらいました",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "辞書",
+              "reading": "じしょ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "李さんは明日長島さんに会います。",
+          "zh": "小李明天见长岛先生。",
+          "zh_source": "ai",
+          "reading": "りさんはあしたながしまさんにあいます",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "明日",
+              "reading": "あした"
+            },
+            {
+              "base": "長島",
+              "reading": "ながしま"
+            },
+            {
+              "base": "会",
+              "reading": "あ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson8-d2",
+      "page": 115,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "昨日、母に誕生日のプレゼントを送りました。",
+          "zh": "昨天我给妈妈寄了生日礼物。",
+          "zh_source": "ai",
+          "reading": "きのう、ははにたんじょうびのプレゼントをおくりました",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "母",
+              "reading": "はは"
+            },
+            {
+              "base": "誕生日",
+              "reading": "たんじょうび"
+            },
+            {
+              "base": "送",
+              "reading": "おく"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "何で送りましたか。",
+          "zh": "用什么寄的？",
+          "zh_source": "ai",
+          "reading": "なにでおくりましたか",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "送",
+              "reading": "おく"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "航空便で送りました。",
+          "zh": "用航空邮件寄的。",
+          "zh_source": "ai",
+          "reading": "こうくうびんでおくりました",
+          "ruby": [
+            {
+              "base": "航空便",
+              "reading": "こうくうびん"
+            },
+            {
+              "base": "送",
+              "reading": "おく"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson8-d3",
+      "page": 115,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "その映画のチケットをだれにあげますか。",
+          "zh": "那张电影票给谁？",
+          "zh_source": "ai",
+          "reading": "そのえいがのチケットをだれにあげますか",
+          "ruby": [
+            {
+              "base": "映画",
+              "reading": "えいが"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "李さんにあげます。",
+          "zh": "给小李。",
+          "zh_source": "ai",
+          "reading": "りさんにあげます",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson8-d4",
+      "page": 115,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "だれにそのパンフレットをもらいましたか。",
+          "zh": "那本小册子是从谁那里得到的？",
+          "zh_source": "ai",
+          "reading": "だれにそのパンフレットをもらいましたか",
+          "ruby": []
+        },
+        {
+          "speaker": "乙",
+          "jp": "長島さんにもらいました。",
+          "zh": "从长岛先生那里得到的。",
+          "zh_source": "ai",
+          "reading": "ながしまさんにもらいました",
+          "ruby": [
+            {
+              "base": "長島",
+              "reading": "ながしま"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson8-d5",
+      "page": 115,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "すみません、李さんはいますか。",
+          "zh": "请问，小李在吗？",
+          "zh_source": "ai",
+          "reading": "すみません、りさんはいますか",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "もう帰りましたよ。",
+          "zh": "已经回去了。",
+          "zh_source": "ai",
+          "reading": "もうかえりましたよ",
+          "ruby": [
+            {
+              "base": "帰",
+              "reading": "かえ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson8-d6",
+      "page": 120,
+      "title": "应用课文 スケジュール表",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "さっき長島さんに電話をもらいました。",
+          "zh": "刚才长岛先生打来了电话。",
+          "zh_source": "ai",
+          "reading": "さっきながしまさんにでんわをもらいました",
+          "ruby": [
+            {
+              "base": "長島",
+              "reading": "ながしま"
+            },
+            {
+              "base": "電話",
+              "reading": "でんわ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "スケジュール表の件ですか。",
+          "zh": "是日程表的事吗？",
+          "zh_source": "ai",
+          "reading": "スケジュールひょうのけんですか",
+          "ruby": [
+            {
+              "base": "表",
+              "reading": "ひょう"
+            },
+            {
+              "base": "件",
+              "reading": "けん"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "はい。",
+          "zh": "是的。",
+          "zh_source": "ai",
+          "reading": "はい",
+          "ruby": []
+        },
+        {
+          "speaker": "李",
+          "jp": "もうファックスで送りましたよ。",
+          "zh": "我已经用传真发过去了。",
+          "zh_source": "ai",
+          "reading": "もうファックスでおくりましたよ",
+          "ruby": [
+            {
+              "base": "送",
+              "reading": "おく"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "いつですか。",
+          "zh": "什么时候？",
+          "zh_source": "ai",
+          "reading": "いつですか",
+          "ruby": []
+        },
+        {
+          "speaker": "李",
+          "jp": "昨日の夕方です。もう一度送りますか。",
+          "zh": "是昨天晚上（傍晚）。要我再发一次吗？",
+          "zh_source": "ai",
+          "reading": "きのうのゆうがたです。もういちどおくりますか",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "夕方",
+              "reading": "ゆうがた"
+            },
+            {
+              "base": "一度",
+              "reading": "いちど"
+            },
+            {
+              "base": "送",
+              "reading": "おく"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ、お願いします。わたしはメールで送ります。",
+          "zh": "好的，拜托了。我用邮件发。",
+          "zh_source": "ai",
+          "reading": "ええ、おねがいします。わたしはメールでおくります",
+          "ruby": [
+            {
+              "base": "願",
+              "reading": "ねが"
+            },
+            {
+              "base": "送",
+              "reading": "おく"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "分かりました。",
+          "zh": "好的。",
+          "zh_source": "ai",
+          "reading": "わかりました",
+          "ruby": [
+            {
+              "base": "分",
+              "reading": "わ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "李さん、たった今長島さんにメールをもらいました。",
+          "zh": "小李，刚刚长岛先生发来了邮件。",
+          "zh_source": "ai",
+          "reading": "りさん、たったいまながしまさんにメールをもらいました",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "長島",
+              "reading": "ながしま"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ファックスは届きましたか。",
+          "zh": "传真到了吗？",
+          "zh_source": "ai",
+          "reading": "ファックスはとどきましたか",
+          "ruby": [
+            {
+              "base": "届",
+              "reading": "とど"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ、ファックスもメールも届きましたよ。",
+          "zh": "是的，传真和邮件都到了。",
+          "zh_source": "ai",
+          "reading": "ええ、ファックスもメールもとどきましたよ",
+          "ruby": [
+            {
+              "base": "届",
+              "reading": "とど"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "そうですか。よかったです。",
+          "zh": "是吗？太好了。",
+          "zh_source": "ai",
+          "reading": "そうですか。よかったです",
+          "ruby": []
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson8-d7",
+      "page": 120,
+      "title": "应用课文 スケジュール表",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "李さん、これ、どうぞ。箱根の写真集です。前に長島さんにもらいました。",
+          "zh": "小李，这个给你。是箱根的影集。以前长岛先生给我的。",
+          "zh_source": "ai",
+          "reading": "りさん、これ、どうぞ。はこねのしゃしんしゅうです。まえにながしまさんにもらいました",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "箱根",
+              "reading": "はこね"
+            },
+            {
+              "base": "写真集",
+              "reading": "しゃしんしゅう"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            },
+            {
+              "base": "長島",
+              "reading": "ながしま"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ありがとうございます。",
+          "zh": "谢谢。",
+          "zh_source": "ai",
+          "reading": "ありがとうございます",
+          "ruby": []
+        }
+      ],
+      "part": 2
+    }
+  ],
+  "words": [
+    {
+      "page": 124,
+      "word": "プレゼント",
+      "reading": "プレゼント",
+      "pos": "名",
+      "meaning": "礼物",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "チケット",
+      "reading": "チケット",
+      "pos": "名",
+      "meaning": "票",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "パンフレット",
+      "reading": "パンフレット",
+      "pos": "名",
+      "meaning": "小册子",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "記念品",
+      "reading": "きねんひん",
+      "pos": "名",
+      "meaning": "纪念品",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "スケジュール表",
+      "reading": "スケジュールひょう",
+      "pos": "名",
+      "meaning": "日程表",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "写真集",
+      "reading": "しゃしんしゅう",
+      "pos": "名",
+      "meaning": "影集",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "花",
+      "reading": "はな",
+      "pos": "名",
+      "meaning": "花",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "お金",
+      "reading": "おかね",
+      "pos": "名",
+      "meaning": "钱，金钱",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "ボールペン",
+      "reading": "ボールペン",
+      "pos": "名",
+      "meaning": "圆珠笔",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "宿題",
+      "reading": "しゅくだい",
+      "pos": "名",
+      "meaning": "作业",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "航空便",
+      "reading": "こうくうびん",
+      "pos": "名",
+      "meaning": "航空邮件",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "速達",
+      "reading": "そくたつ",
+      "pos": "名",
+      "meaning": "速递，快件",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "ファックス",
+      "reading": "ファックス",
+      "pos": "名",
+      "meaning": "传真",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "メール",
+      "reading": "メール",
+      "pos": "名",
+      "meaning": "邮件",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "電話番号",
+      "reading": "でんわばんごう",
+      "pos": "名",
+      "meaning": "电话号码",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "住所",
+      "reading": "じゅうしょ",
+      "pos": "名",
+      "meaning": "住址",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "名前",
+      "reading": "なまえ",
+      "pos": "名",
+      "meaning": "姓名",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "件",
+      "reading": "けん",
+      "pos": "名",
+      "meaning": "事件，事情",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "新聞紙",
+      "reading": "しんぶんし",
+      "pos": "名",
+      "meaning": "报纸",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "紙飛行機",
+      "reading": "かみひこうき",
+      "pos": "名",
+      "meaning": "纸折的飞机",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "チョコレート",
+      "reading": "チョコレート",
+      "pos": "名",
+      "meaning": "巧克力",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "アイスクリーム",
+      "reading": "アイスクリーム",
+      "pos": "名",
+      "meaning": "冰激凌",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "小麦粉",
+      "reading": "こむぎこ",
+      "pos": "名",
+      "meaning": "面粉",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "はし",
+      "reading": "はし",
+      "pos": "名",
+      "meaning": "筷子",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "スプーン",
+      "reading": "スプーン",
+      "pos": "名",
+      "meaning": "勺子",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "お兄さん",
+      "reading": "おにいさん",
+      "pos": "名",
+      "meaning": "哥哥",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "韓国語",
+      "reading": "かんこくご",
+      "pos": "名",
+      "meaning": "韩语",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "夕方",
+      "reading": "ゆうがた",
+      "pos": "名",
+      "meaning": "傍晚",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "昼休み",
+      "reading": "ひるやすみ",
+      "pos": "名",
+      "meaning": "午休",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "もらいます",
+      "reading": "もらいます",
+      "pos": "动1",
+      "meaning": "拿到，得到",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "会います",
+      "reading": "あいます",
+      "pos": "动1",
+      "meaning": "见",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "送ります",
+      "reading": "おくります",
+      "pos": "动1",
+      "meaning": "寄",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "作ります",
+      "reading": "つくります",
+      "pos": "动1",
+      "meaning": "做，制造",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "太ります",
+      "reading": "ふとります",
+      "pos": "动1",
+      "meaning": "胖",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "出します",
+      "reading": "だします",
+      "pos": "动1",
+      "meaning": "寄（信）",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "届きます",
+      "reading": "とどきます",
+      "pos": "动1",
+      "meaning": "收到，送到，寄到",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "かきます",
+      "reading": "かきます",
+      "pos": "动1",
+      "meaning": "画",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "貸します",
+      "reading": "かします",
+      "pos": "动1",
+      "meaning": "借出，借给",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "習います",
+      "reading": "ならいます",
+      "pos": "动1",
+      "meaning": "学习",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "あげます",
+      "reading": "あげます",
+      "pos": "动2",
+      "meaning": "给",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "かけます",
+      "reading": "かけます",
+      "pos": "动2",
+      "meaning": "打（电话）",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "借ります",
+      "reading": "かります",
+      "pos": "动2",
+      "meaning": "（向别人）借",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "教えます",
+      "reading": "おしえます",
+      "pos": "动2",
+      "meaning": "教",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "もう",
+      "reading": "もう",
+      "pos": "副",
+      "meaning": "已经",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "さっき",
+      "reading": "さっき",
+      "pos": "副",
+      "meaning": "刚才",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "たった今",
+      "reading": "たったいま",
+      "pos": "副",
+      "meaning": "刚刚",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "もう一度",
+      "reading": "もういちど",
+      "pos": "副",
+      "meaning": "再一次",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "前に",
+      "reading": "まえに",
+      "pos": "副",
+      "meaning": "以前",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "陳",
+      "reading": "ちん",
+      "pos": "专",
+      "meaning": "陈",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "どうですか",
+      "reading": "どうですか",
+      "pos": null,
+      "meaning": "怎么样，如何",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "お願いします",
+      "reading": "おねがいします",
+      "pos": null,
+      "meaning": "拜托了",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "分かりました",
+      "reading": "わかりました",
+      "pos": null,
+      "meaning": "明白了",
+      "category": null
+    },
+    {
+      "page": 124,
+      "word": "よかったです",
+      "reading": "よかったです",
+      "pos": null,
+      "meaning": "太好了",
+      "category": null
+    }
+  ],
+  "readings": [
+    {
+      "page": 124,
+      "title": "送花上门",
+      "text": "最近，在日本，为贺喜而送鲜花的人增加了，送鲜花上门服务非常流行。几乎所有的花店都实行送货上门服务。只要在店里办好手续，便可以把花送到全日本任何地方。手续也很简单，只需要去花店选好花就行了。既可以自己选择店里的品种，也可以采用先讲好金额，由店员进行搭配的方式。不仅可以指定发送日期，还可以附上赠言卡，堪称最贴切的礼物。现在，定购鲜花和贺卡，要求在夫人生日那天送达的男性在不断增加。"
+    }
+  ],
+  "grammar_ids": [
+    "de-tool",
+    "agemasu",
+    "moraimasu",
+    "ni-aimasu",
+    "yo-particle",
+    "mou"
+  ],
+  "expression_ids": [
+    "kara-moraimasu",
+    "agemasu-usage",
+    "sakki-tattaima",
+    "denwa-fax-mail-moraimasu",
+    "no-ken",
+    "onegaishimasu-request",
+    "wakarimashita",
+    "mo-mo",
+    "mae-ni-time",
+    "hakone"
+  ]
+}
