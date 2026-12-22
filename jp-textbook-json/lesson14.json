@@ -1,0 +1,677 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第14課 昨日 デパートへ 行って，買い物しました",
+    "pdf_pages": [
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      196
+    ],
+    "generated_at": "2026-12-22"
+  },
+  "dialogues": [
+    {
+      "id": "lesson14-d1",
+      "page": 187,
+      "title": "基本課文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "昨日 デパートへ 行って，買い物しました。",
+          "zh": "昨天去了百货商店，买了东西。",
+          "zh_source": "ai",
+          "reading": "きのう デパートへ いって，かいものしました。",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "行って",
+              "reading": "いって"
+            },
+            {
+              "base": "買い物",
+              "reading": "かいもの"
+            }
+          ]
+        },
+        {
+          "speaker": "李さん",
+          "jp": "李さんは 毎晩 ラジオを 聞いてから 寝ます。",
+          "zh": "小李每天晚上听完收音机后睡觉。",
+          "zh_source": "ai",
+          "reading": "りさんは まいばん ラジオを きいてから ねます。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "毎晩",
+              "reading": "まいばん"
+            },
+            {
+              "base": "聞いて",
+              "reading": "きいて"
+            },
+            {
+              "base": "寝ます",
+              "reading": "ねます"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "ここに 住所と 名前を 書いて ください。",
+          "zh": "请在这里写下地址和姓名。",
+          "zh_source": "ai",
+          "reading": "ここに じゅうしょと なまえを かいて ください。",
+          "ruby": [
+            {
+              "base": "住所",
+              "reading": "じゅうしょ"
+            },
+            {
+              "base": "名前",
+              "reading": "なまえ"
+            },
+            {
+              "base": "書いて",
+              "reading": "かいて"
+            }
+          ]
+        },
+        {
+          "speaker": "李さん",
+          "jp": "李さんは 毎朝 7時に 家を 出ます。",
+          "zh": "小李每天早上7点离开家。",
+          "zh_source": "ai",
+          "reading": "りさんは まいあさ しちじに いえを でます。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "毎朝",
+              "reading": "まいあさ"
+            },
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "出ます",
+              "reading": "でます"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson14-d2",
+      "page": 187,
+      "title": "A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "今日の 午後は 何を しますか。",
+          "zh": "今天下午做什么？",
+          "zh_source": "ai",
+          "reading": "きょうの ごごは なにを しますか。",
+          "ruby": [
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "午後",
+              "reading": "ごご"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "図書館へ 行って，勉強を します。それから 家へ 帰って，手紙を 書きます。",
+          "zh": "去图书馆学习。然后回家写信。",
+          "zh_source": "ai",
+          "reading": "としょかんへ いって，べんきょうを します。それから いえへ かえって，てがみを かきます。",
+          "ruby": [
+            {
+              "base": "図書館",
+              "reading": "としょかん"
+            },
+            {
+              "base": "行って",
+              "reading": "いって"
+            },
+            {
+              "base": "勉強",
+              "reading": "べんきょう"
+            },
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "帰って",
+              "reading": "かえって"
+            },
+            {
+              "base": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "base": "書きます",
+              "reading": "かきます"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson14-d3",
+      "page": 187,
+      "title": "B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "いつ 出かけますか。",
+          "zh": "什么时候出门？",
+          "zh_source": "ai",
+          "reading": "いつ でかけますか。",
+          "ruby": [
+            {
+              "base": "出かけます",
+              "reading": "でかけます"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "昼ご飯を 食べてから 出かけます。",
+          "zh": "吃过午饭后出门。",
+          "zh_source": "ai",
+          "reading": "ひるごはんを たべてから でかけます。",
+          "ruby": [
+            {
+              "base": "昼ご飯",
+              "reading": "ひるごはん"
+            },
+            {
+              "base": "食べて",
+              "reading": "たべて"
+            },
+            {
+              "base": "出かけます",
+              "reading": "でかけます"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson14-d4",
+      "page": 187,
+      "title": "C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "すみません、この 荷物を 中国へ 送って ください。",
+          "zh": "不好意思，请把这个行李寄到中国。",
+          "zh_source": "ai",
+          "reading": "すみません、この にもつを ちゅうごくへ おくって ください。",
+          "ruby": [
+            {
+              "base": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "base": "中国",
+              "reading": "ちゅうごく"
+            },
+            {
+              "base": "送って",
+              "reading": "おくって"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "船便ですか、航空便ですか。",
+          "zh": "海运还是航空邮件？",
+          "zh_source": "ai",
+          "reading": "ふなびんですか、こうくうびんですか。",
+          "ruby": [
+            {
+              "base": "船便",
+              "reading": "ふなびん"
+            },
+            {
+              "base": "航空便",
+              "reading": "こうくうびん"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "船便で お願いします。",
+          "zh": "请用海运。",
+          "zh_source": "ai",
+          "reading": "ふなびんで おねがいします。",
+          "ruby": [
+            {
+              "base": "船便",
+              "reading": "ふなびん"
+            },
+            {
+              "base": "お願い",
+              "reading": "おねがい"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson14-d5",
+      "page": 187,
+      "title": "D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "この バスは 駅前を 通りますか。",
+          "zh": "这辆公共汽车经过车站前吗？",
+          "zh_source": "ai",
+          "reading": "この バスは えきまえを とおりますか。",
+          "ruby": [
+            {
+              "base": "駅前",
+              "reading": "えきまえ"
+            },
+            {
+              "base": "通ります",
+              "reading": "とおります"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "はい、通ります。",
+          "zh": "是的，经过。",
+          "zh_source": "ai",
+          "reading": "はい、とおります。",
+          "ruby": [
+            {
+              "base": "通ります",
+              "reading": "とおります"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson14-d6",
+      "page": 192,
+      "title": "応用課文 原稿",
+      "part": 1,
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "吉田課長，原稿が できました。",
+          "zh": "吉田科长，稿子写好了。",
+          "zh_source": "ai",
+          "reading": "よしだかちょう，げんこうが できました。",
+          "ruby": [
+            {
+              "base": "吉田課長",
+              "reading": "よしだかちょう"
+            },
+            {
+              "base": "原稿",
+              "reading": "げんこう"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "箱根の 記事ですね。ちょっと 見せて ください。",
+          "zh": "是箱根的报道吧。请让我看一下。",
+          "zh_source": "ai",
+          "reading": "はこねの きじですね。ちょっと みせて ください。",
+          "ruby": [
+            {
+              "base": "箱根",
+              "reading": "はこね"
+            },
+            {
+              "base": "記事",
+              "reading": "きじ"
+            },
+            {
+              "base": "見せて",
+              "reading": "みせて"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson14-d7",
+      "page": 192,
+      "title": "応用課文 原稿",
+      "part": 2,
+      "lines": [
+        {
+          "speaker": "吉田",
+          "jp": "なかなか いいですね。いつ 書きましたか。",
+          "zh": "相当不错。什么时候写的？",
+          "zh_source": "ai",
+          "reading": "なかなか いいですね。いつ かきましたか。",
+          "ruby": [
+            {
+              "base": "書きました",
+              "reading": "かきました"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "昨日 会社で メモを 整理して，小野さんに 見せました。そして，アパートへ 帰ってから 書きました。",
+          "zh": "昨天在公司整理了笔记，给小野看了。然后回到公寓后写的。",
+          "zh_source": "ai",
+          "reading": "きのう かいしゃで メモを せいりして，おのさんに みせました。そして，アパートへ かえってから かきました。",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "base": "整理して",
+              "reading": "せいりして"
+            },
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "見せました",
+              "reading": "みせました"
+            },
+            {
+              "base": "帰ってから",
+              "reading": "かえってから"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "そうですか。大変でしたね。写真も できましたか。",
+          "zh": "这样啊。辛苦了。照片也做好了吗？",
+          "zh_source": "ai",
+          "reading": "そうですか。たいへんでしたね。しゃしんも できましたか。",
+          "ruby": [
+            {
+              "base": "大変",
+              "reading": "たいへん"
+            },
+            {
+              "base": "写真",
+              "reading": "しゃしん"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "はい。これから 長島さんの 事務所へ 行って，写真を 選びます。",
+          "zh": "是的。接下来去长岛先生的事务所，挑选照片。",
+          "zh_source": "ai",
+          "reading": "はい。これから ながしまさんの じむしょへ いって，しゃしんを えらびます。",
+          "ruby": [
+            {
+              "base": "長島",
+              "reading": "ながしま"
+            },
+            {
+              "base": "事務所",
+              "reading": "じむしょ"
+            },
+            {
+              "base": "行って",
+              "reading": "いって"
+            },
+            {
+              "base": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "base": "選びます",
+              "reading": "えらびます"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "そうですか。",
+          "zh": "这样啊。",
+          "zh_source": "ai",
+          "reading": "そうですか。",
+          "ruby": []
+        },
+        {
+          "speaker": "李",
+          "jp": "後で 写真も 見て くださいませんか。",
+          "zh": "之后也请您看看照片好吗？",
+          "zh_source": "ai",
+          "reading": "あとで しゃしんも みて くださいませんか。",
+          "ruby": [
+            {
+              "base": "後で",
+              "reading": "あとで"
+            },
+            {
+              "base": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "base": "見て",
+              "reading": "みて"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson14-d8",
+      "page": 192,
+      "title": "応用課文 原稿",
+      "part": 3,
+      "lines": [
+        {
+          "speaker": "吉田",
+          "jp": "李さん，もう 会社を 出ますか。",
+          "zh": "小李，已经要离开公司了吗？",
+          "zh_source": "ai",
+          "reading": "りさん，もう かいしゃを でますか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "base": "出ます",
+              "reading": "でます"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "はい。銀行で お金を 下ろしてから 行きます。",
+          "zh": "是的。取了钱后再去。",
+          "zh_source": "ai",
+          "reading": "はい。ぎんこうで おかねを おろしてから いきます。",
+          "ruby": [
+            {
+              "base": "銀行",
+              "reading": "ぎんこう"
+            },
+            {
+              "base": "お金",
+              "reading": "おかね"
+            },
+            {
+              "base": "下ろしてから",
+              "reading": "おろしてから"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "じゃあ，郵便局の 近くを 通りますね。すみませんが，この 手紙を 出して ください。",
+          "zh": "那么，会经过邮局附近吧。不好意思，请把这封信寄出去。",
+          "zh_source": "ai",
+          "reading": "じゃあ，ゆうびんきょくの ちかくを とおりますね。すみませんが，この てがみを だして ください。",
+          "ruby": [
+            {
+              "base": "郵便局",
+              "reading": "ゆうびんきょく"
+            },
+            {
+              "base": "近く",
+              "reading": "ちかく"
+            },
+            {
+              "base": "通ります",
+              "reading": "とおります"
+            },
+            {
+              "base": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "base": "出して",
+              "reading": "だして"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "はい。速達で 出しますか。",
+          "zh": "好的。要用快递寄吗？",
+          "zh_source": "ai",
+          "reading": "はい。そくたつで だしますか。",
+          "ruby": [
+            {
+              "base": "速達",
+              "reading": "そくたつ"
+            },
+            {
+              "base": "出します",
+              "reading": "だします"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "ええ，そうして ください。",
+          "zh": "嗯，请那样做。",
+          "zh_source": "ai",
+          "reading": "ええ，そうして ください。",
+          "ruby": []
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 187,
+      "word": "買い物します",
+      "reading": "かいものします",
+      "pos": "动3",
+      "meaning": "买东西",
+      "category": null
+    },
+    {
+      "page": 187,
+      "word": "出ます",
+      "reading": "でます",
+      "pos": "动2",
+      "meaning": "离开",
+      "category": null
+    },
+    {
+      "page": 187,
+      "word": "それから",
+      "reading": "それから",
+      "pos": "副",
+      "meaning": "然后",
+      "category": null
+    },
+    {
+      "page": 187,
+      "word": "出かけます",
+      "reading": "でかけます",
+      "pos": "动2",
+      "meaning": "外出",
+      "category": null
+    },
+    {
+      "page": 187,
+      "word": "船便",
+      "reading": "ふなびん",
+      "pos": "名",
+      "meaning": "海运",
+      "category": null
+    },
+    {
+      "page": 187,
+      "word": "駅前",
+      "reading": "えきまえ",
+      "pos": "名",
+      "meaning": "车站一带",
+      "category": null
+    },
+    {
+      "page": 187,
+      "word": "通ります",
+      "reading": "とおります",
+      "pos": "动1",
+      "meaning": "通过，经过",
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "te-form",
+    "te-sequence",
+    "te-kara-sequence",
+    "te-kudasai",
+    "place-wo-passage"
+  ],
+  "expression_ids": [
+    "sorekara-sequence",
+    "kaimono-shimasu",
+    "ekimae",
+    "nakanaka",
+    "te-kudasaimasenka",
+    "mou-immediate",
+    "sumimasen-ga-request",
+    "sou-shite-kudasai",
+    "okane-wo-oroshimasu"
+  ]
+}

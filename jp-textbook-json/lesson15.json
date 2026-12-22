@@ -1,0 +1,1043 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第15課 小野さんは 今 新聞を 読んで います",
+    "pdf_pages": [
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      206
+    ],
+    "generated_at": "2026-12-22"
+  },
+  "dialogues": [
+    {
+      "id": "lesson15-d1",
+      "page": 197,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "小野さんは 今 新聞を 読んで います。",
+          "zh": "小野女士现在正在看报。",
+          "zh_source": "ai",
+          "reading": "おのさんは いま しんぶんを よんで います。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "新聞",
+              "reading": "しんぶん"
+            },
+            {
+              "base": "読",
+              "reading": "よ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "ここで 写真を 撮っても いいですか。",
+          "zh": "这里可以拍照吗？",
+          "zh_source": "ai",
+          "reading": "ここで しゃしんを とっても いいですか。",
+          "ruby": [
+            {
+              "base": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "base": "撮",
+              "reading": "と"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "飛行機の 中で タバコを 吸っては いけません。",
+          "zh": "飞机上不能吸烟。",
+          "zh_source": "ai",
+          "reading": "ひこうきの なかで タバコを すっては いけません。",
+          "ruby": [
+            {
+              "base": "飛行機",
+              "reading": "ひこうき"
+            },
+            {
+              "base": "中",
+              "reading": "なか"
+            },
+            {
+              "base": "吸",
+              "reading": "す"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "日曜日，小野さんは 公園で ボートに 乗りました。",
+          "zh": "星期天，小野女士在公园里划了船。",
+          "zh_source": "ai",
+          "reading": "にちようび，おのさんは こうえんで ボートに のりました。",
+          "ruby": [
+            {
+              "base": "日曜日",
+              "reading": "にちようび"
+            },
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "公園",
+              "reading": "こうえん"
+            },
+            {
+              "base": "乗",
+              "reading": "の"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson15-d2",
+      "page": 197,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "もしもし，森さん？ 今 どこですか。",
+          "zh": "喂，是森先生吗？现在在哪儿？",
+          "zh_source": "ai",
+          "reading": "もしもし，もりさん？ いま どこですか。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "今",
+              "reading": "いま"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "今 市役所の 前を 歩いて います。",
+          "zh": "我现在正从市政府门前走过。",
+          "zh_source": "ai",
+          "reading": "いま しやくしょの まえを あるいて います。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "市役所",
+              "reading": "しやくしょ"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            },
+            {
+              "base": "歩",
+              "reading": "ある"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson15-d3",
+      "page": 197,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "すみません，この 辞書を 借りても いいですか。",
+          "zh": "请问，可以借这本词典吗？",
+          "zh_source": "ai",
+          "reading": "すみません，この じしょを かりても いいですか。",
+          "ruby": [
+            {
+              "base": "辞書",
+              "reading": "じしょ"
+            },
+            {
+              "base": "借",
+              "reading": "か"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いえ，ちょっと…。今 使って います。",
+          "zh": "不好意思，有点不方便……我现在正在用。",
+          "zh_source": "ai",
+          "reading": "いえ，ちょっと…。いま つかって います。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "使",
+              "reading": "つか"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson15-d4",
+      "page": 197,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "すみません，ここに 座っても いいですか。",
+          "zh": "请问，我可以坐在这里吗？",
+          "zh_source": "ai",
+          "reading": "すみません，ここに すわっても いいですか。",
+          "ruby": [
+            {
+              "base": "座",
+              "reading": "すわ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ，どうぞ。",
+          "zh": "可以，请坐。",
+          "zh_source": "ai",
+          "reading": "ええ，どうぞ。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson15-d5",
+      "page": 197,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "あっ，ここで 携帯電話を 使っては いけませんよ。",
+          "zh": "啊，这里不能用手机哦。",
+          "zh_source": "ai",
+          "reading": "あっ，ここで けいたいでんわを つかっては いけませんよ。",
+          "ruby": [
+            {
+              "base": "携帯電話",
+              "reading": "けいたいでんわ"
+            },
+            {
+              "base": "使",
+              "reading": "つか"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "すみません。これから 気を つけます。",
+          "zh": "对不起。以后我会注意的。",
+          "zh_source": "ai",
+          "reading": "すみません。これから きを つけます。",
+          "ruby": [
+            {
+              "base": "気",
+              "reading": "き"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson15-d6",
+      "page": 202,
+      "title": "应用课文 風邪",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "もしもし，小野です。どうしました？",
+          "zh": "喂，我是小野。怎么了？",
+          "zh_source": "ai",
+          "reading": "もしもし，おのです。どうしました？",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ちょっと 熱が あります。今日 会社を 休んでも いいですか。",
+          "zh": "我有点发烧。今天可以请假吗？",
+          "zh_source": "ai",
+          "reading": "ちょっと ねつが あります。きょう かいしゃを やすんでも いいですか。",
+          "ruby": [
+            {
+              "base": "熱",
+              "reading": "ねつ"
+            },
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "base": "休",
+              "reading": "やす"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ，もちろんです。あまり 無理を しては いけませんよ。",
+          "zh": "嗯，当然可以。别太勉强自己了。",
+          "zh_source": "ai",
+          "reading": "ええ，もちろんです。あまり むりを しては いけませんよ。",
+          "ruby": [
+            {
+              "base": "無理",
+              "reading": "むり"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "はい，分かりました。あのう，吉田課長は？",
+          "zh": "好的，我知道了。那个，吉田科长呢？",
+          "zh_source": "ai",
+          "reading": "はい，わかりました。あのう，よしだかちょうは？",
+          "ruby": [
+            {
+              "base": "分",
+              "reading": "わ"
+            },
+            {
+              "base": "吉田",
+              "reading": "よしだ"
+            },
+            {
+              "base": "課長",
+              "reading": "かちょう"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "今 会議室で 打ち合わせを して います。後で 伝えます。",
+          "zh": "他现在正在会议室商量事情。我待会儿转告他。",
+          "zh_source": "ai",
+          "reading": "いま かいぎしつで うちあわせを して います。あとで つたえます。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "会議室",
+              "reading": "かいぎしつ"
+            },
+            {
+              "base": "打",
+              "reading": "う"
+            },
+            {
+              "base": "合",
+              "reading": "あ"
+            },
+            {
+              "base": "後",
+              "reading": "あと"
+            },
+            {
+              "base": "伝",
+              "reading": "つた"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "お願いします。",
+          "zh": "那就麻烦您了。",
+          "zh_source": "ai",
+          "reading": "おねがいします。",
+          "ruby": [
+            {
+              "base": "願",
+              "reading": "ねが"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "もう 病院に 行きましたか。",
+          "zh": "已经去医院了吗？",
+          "zh_source": "ai",
+          "reading": "もう びょういんに いきましたか。",
+          "ruby": [
+            {
+              "base": "病院",
+              "reading": "びょういん"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "いいえ，まだです。",
+          "zh": "还没去。",
+          "zh_source": "ai",
+          "reading": "いいえ，まだです。",
+          "ruby": []
+        },
+        {
+          "speaker": "小野",
+          "jp": "じゃあ，病院に 行ってから，ゆっくり 休んで ください。",
+          "zh": "那就先去医院，然后好好休息吧。",
+          "zh_source": "ai",
+          "reading": "じゃあ，びょういんに いってから，ゆっくり やすんで ください。",
+          "ruby": [
+            {
+              "base": "病院",
+              "reading": "びょういん"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "休",
+              "reading": "やす"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "はい，ありがとう ございます。",
+          "zh": "好的，谢谢您。",
+          "zh_source": "ai",
+          "reading": "はい，ありがとう ございます。",
+          "ruby": []
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson15-d7",
+      "page": 202,
+      "title": "应用课文 風邪",
+      "lines": [
+        {
+          "speaker": "医者",
+          "jp": "風邪ですね。温かい 物を 食べて，十分 睡眠を とって ください。それから 今晩 お風呂に 入っては いけませんよ。",
+          "zh": "是感冒了。请吃些热乎的东西，保证充足的睡眠。还有，今晚不能洗澡哦。",
+          "zh_source": "ai",
+          "reading": "かぜですね。あたたかい ものを たべて，じゅうぶん すいみんを とって ください。それから こんばん おふろに はいっては いけませんよ。",
+          "ruby": [
+            {
+              "base": "風邪",
+              "reading": "かぜ"
+            },
+            {
+              "base": "温",
+              "reading": "あたた"
+            },
+            {
+              "base": "物",
+              "reading": "もの"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            },
+            {
+              "base": "十分",
+              "reading": "じゅうぶん"
+            },
+            {
+              "base": "睡眠",
+              "reading": "すいみん"
+            },
+            {
+              "base": "今晩",
+              "reading": "こんばん"
+            },
+            {
+              "base": "風呂",
+              "reading": "ふろ"
+            },
+            {
+              "base": "入",
+              "reading": "はい"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "分かりました。",
+          "zh": "知道了。",
+          "zh_source": "ai",
+          "reading": "わかりました。",
+          "ruby": [
+            {
+              "base": "分",
+              "reading": "わ"
+            }
+          ]
+        },
+        {
+          "speaker": "医者",
+          "jp": "では，薬を 出します。薬局に 行って，もらって ください。",
+          "zh": "那我给您开药。请到药房去取。",
+          "zh_source": "ai",
+          "reading": "では，くすりを だします。やっきょくに いって，もらって ください。",
+          "ruby": [
+            {
+              "base": "薬",
+              "reading": "くすり"
+            },
+            {
+              "base": "出",
+              "reading": "だ"
+            },
+            {
+              "base": "薬局",
+              "reading": "やっきょく"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ありがとう ございました。",
+          "zh": "谢谢您。",
+          "zh_source": "ai",
+          "reading": "ありがとう ございました。",
+          "ruby": []
+        },
+        {
+          "speaker": "医者",
+          "jp": "お大事に。",
+          "zh": "请多保重。",
+          "zh_source": "ai",
+          "reading": "おだいじに。",
+          "ruby": [
+            {
+              "base": "大事",
+              "reading": "だいじ"
+            }
+          ]
+        }
+      ],
+      "part": 2
+    }
+  ],
+  "words": [
+    {
+      "page": 199,
+      "word": "立入禁止",
+      "reading": "たちいりきんし",
+      "pos": null,
+      "meaning": "禁止入内",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "駐車禁止",
+      "reading": "ちゅうしゃきんし",
+      "pos": null,
+      "meaning": "禁止停车",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "進入禁止",
+      "reading": "しんにゅうきんし",
+      "pos": null,
+      "meaning": "禁止进入",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "車両通行止",
+      "reading": "しゃりょうつうこうどめ",
+      "pos": null,
+      "meaning": "车辆禁止通行",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "右折禁止",
+      "reading": "うせつきんし",
+      "pos": null,
+      "meaning": "禁止右转",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "左折禁止",
+      "reading": "させつきんし",
+      "pos": null,
+      "meaning": "禁止左转",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "駐輪禁止",
+      "reading": "ちゅうりんきんし",
+      "pos": null,
+      "meaning": "禁止停放自行车",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "一方通行",
+      "reading": "いっぽうつうこう",
+      "pos": null,
+      "meaning": "单向通行",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "止まれ",
+      "reading": "とまれ",
+      "pos": null,
+      "meaning": "停车",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "禁煙",
+      "reading": "きんえん",
+      "pos": null,
+      "meaning": "禁止吸烟",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "火気厳禁",
+      "reading": "かきげんきん",
+      "pos": null,
+      "meaning": "严禁烟火",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "飲食禁止",
+      "reading": "いんしょくきんし",
+      "pos": null,
+      "meaning": "禁止饮食",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "ポイ捨て禁止",
+      "reading": "ポイすてきんし",
+      "pos": null,
+      "meaning": "禁止乱扔废弃物",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "使用禁止",
+      "reading": "しようきんし",
+      "pos": null,
+      "meaning": "禁止使用",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "遊泳禁止",
+      "reading": "ゆうえいきんし",
+      "pos": null,
+      "meaning": "禁止游泳",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "関係者以外立入禁止",
+      "reading": "かんけいしゃいがいたちいりきんし",
+      "pos": null,
+      "meaning": "无关者禁止入内",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "放送禁止",
+      "reading": "ほうそうきんし",
+      "pos": null,
+      "meaning": "禁止播放",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 199,
+      "word": "禁帯出",
+      "reading": "きんたいしゅつ",
+      "pos": null,
+      "meaning": "禁止带出",
+      "category": "注意、禁止事项"
+    },
+    {
+      "page": 206,
+      "word": "ボート",
+      "reading": "ボート",
+      "pos": "名",
+      "meaning": "小船，小艇",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "ベンチ",
+      "reading": "ベンチ",
+      "pos": "名",
+      "meaning": "长椅，长凳",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "市役所",
+      "reading": "しやくしょ",
+      "pos": "名",
+      "meaning": "市政府",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "携帯電話",
+      "reading": "けいたいでんわ",
+      "pos": "名",
+      "meaning": "手机",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "風邪",
+      "reading": "かぜ",
+      "pos": "名",
+      "meaning": "感冒",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "熱",
+      "reading": "ねつ",
+      "pos": "名",
+      "meaning": "发烧，体温",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "睡眠",
+      "reading": "すいみん",
+      "pos": "名",
+      "meaning": "睡眠",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "お風呂",
+      "reading": "おふろ",
+      "pos": "名",
+      "meaning": "澡堂，浴室",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "薬局",
+      "reading": "やっきょく",
+      "pos": "名",
+      "meaning": "药店",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "クーラー",
+      "reading": "クーラー",
+      "pos": "名",
+      "meaning": "空调",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "火",
+      "reading": "ひ",
+      "pos": "名",
+      "meaning": "火",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "気",
+      "reading": "き",
+      "pos": "名",
+      "meaning": "精神，意识",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "打ち合わせ",
+      "reading": "うちあわせ",
+      "pos": "名",
+      "meaning": "事先商量，碰头，商洽",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "無理",
+      "reading": "むり",
+      "pos": "名",
+      "meaning": "勉强，难以办到",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "撮影禁止",
+      "reading": "さつえいきんし",
+      "pos": "名",
+      "meaning": "禁止拍照",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "乗ります",
+      "reading": "のります",
+      "pos": "动1",
+      "meaning": "乘坐，乘",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "使います",
+      "reading": "つかいます",
+      "pos": "动1",
+      "meaning": "用，使用",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "座ります",
+      "reading": "すわります",
+      "pos": "动1",
+      "meaning": "坐，落座",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "入ります",
+      "reading": "はいります",
+      "pos": "动1",
+      "meaning": "进入，加入",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "申します",
+      "reading": "もうします",
+      "pos": "动1",
+      "meaning": "是，说，讲，告诉",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "とります",
+      "reading": "とります",
+      "pos": "动1",
+      "meaning": "取，取得",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "歌います",
+      "reading": "うたいます",
+      "pos": "动1",
+      "meaning": "唱，歌唱",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "伝えます",
+      "reading": "つたえます",
+      "pos": "动2",
+      "meaning": "说，传达，转告",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "止めます",
+      "reading": "とめます",
+      "pos": "动2",
+      "meaning": "停；制止",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "温かい",
+      "reading": "あたたかい",
+      "pos": "形1",
+      "meaning": "热乎，温暖",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "大丈夫",
+      "reading": "だいじょうぶ",
+      "pos": "形2",
+      "meaning": "没关系，放心",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "だめ",
+      "reading": "だめ",
+      "pos": "形2",
+      "meaning": "不行，不可以",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "十分",
+      "reading": "じゅうぶん",
+      "pos": "副",
+      "meaning": "好好地，充足地",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "もちろん",
+      "reading": "もちろん",
+      "pos": "副",
+      "meaning": "当然，不用说",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "ゆっくり",
+      "reading": "ゆっくり",
+      "pos": "副",
+      "meaning": "好好地，安静地",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "もしもし",
+      "reading": "もしもし",
+      "pos": "叹",
+      "meaning": "喂",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "いえ",
+      "reading": "いえ",
+      "pos": "叹",
+      "meaning": "不，不是",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "お大事に",
+      "reading": "おだいじに",
+      "pos": null,
+      "meaning": "请多保重",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "いけません",
+      "reading": "いけません",
+      "pos": null,
+      "meaning": "不行，不可以",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "かまいません",
+      "reading": "かまいません",
+      "pos": null,
+      "meaning": "没关系，不要紧",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "まだです",
+      "reading": "まだです",
+      "pos": null,
+      "meaning": "还没有，仍然……没有",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "気をつけます",
+      "reading": "きをつけます",
+      "pos": null,
+      "meaning": "注意",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "無理をします",
+      "reading": "むりをします",
+      "pos": null,
+      "meaning": "勉强",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "睡眠をとります",
+      "reading": "すいみんをとります",
+      "pos": null,
+      "meaning": "睡觉",
+      "category": null
+    },
+    {
+      "page": 206,
+      "word": "お風呂に入ります",
+      "reading": "おふろにはいります",
+      "pos": null,
+      "meaning": "洗澡",
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "te-iru-progressive",
+    "te-mo-ii-permission",
+    "tewa-ikenai-prohibition",
+    "attachment-ni",
+    "destination-ni"
+  ],
+  "expression_ids": [
+    "permission-response",
+    "booto-ni-norimasu",
+    "mochiron-desu",
+    "muri-wo-shitewa-ikenai",
+    "yukkuri",
+    "kusuri-wo-dashimasu",
+    "odaiji-ni",
+    "telephone-opening"
+  ]
+}

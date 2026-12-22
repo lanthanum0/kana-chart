@@ -1,0 +1,575 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第13课 机の上に本が3冊あります",
+    "pdf_pages": [
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      186
+    ],
+    "generated_at": "2026-12-22"
+  },
+  "dialogues": [
+    {
+      "id": "lesson13-d1",
+      "page": 177,
+      "title": "基本課文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "机の上に本が3冊あります。",
+          "zh": "桌子上有3本书。",
+          "zh_source": "ai",
+          "reading": "つくえのうえにほんがさんさつあります。",
+          "ruby": [
+            {
+              "base": "机",
+              "reading": "つくえ"
+            },
+            {
+              "base": "上",
+              "reading": "うえ"
+            },
+            {
+              "base": "本",
+              "reading": "ほん"
+            },
+            {
+              "base": "冊",
+              "reading": "さつ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "李さんは毎日7時間働きます。",
+          "zh": "小李每天工作7个小时。",
+          "zh_source": "ai",
+          "reading": "りさんはまいにちしちじかんはたらきます。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "base": "時間",
+              "reading": "じかん"
+            },
+            {
+              "base": "働",
+              "reading": "はたら"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "李さんは1週間に2回プールへ行きます。",
+          "zh": "小李一周去游泳池两次。",
+          "zh_source": "ai",
+          "reading": "りさんはいっしゅうかんににかいぷーるへいきます。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "週間",
+              "reading": "しゅうかん"
+            },
+            {
+              "base": "回",
+              "reading": "かい"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "午後郵便局へ荷物を出しに行きます。",
+          "zh": "下午去邮局寄包裹。",
+          "zh_source": "ai",
+          "reading": "ごごゆうびんきょくへにもつをだしにいきます。",
+          "ruby": [
+            {
+              "base": "午後",
+              "reading": "ごご"
+            },
+            {
+              "base": "郵便局",
+              "reading": "ゆうびんきょく"
+            },
+            {
+              "base": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "base": "出",
+              "reading": "だ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson13-d2",
+      "page": 177,
+      "title": "基本課文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "すみません、はがきを5枚ください。",
+          "zh": "对不起，请给我5张明信片。",
+          "zh_source": "ai",
+          "reading": "すみません、はがきをごまいください。",
+          "ruby": [
+            {
+              "base": "枚",
+              "reading": "まい"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "はい。5枚で250円です。",
+          "zh": "好的。5张250日元。",
+          "zh_source": "ai",
+          "reading": "はい。ごまいでにひゃくごじゅうえんです。",
+          "ruby": [
+            {
+              "base": "枚",
+              "reading": "まい"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson13-d3",
+      "page": 177,
+      "title": "基本課文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "よく映画を見ますか。",
+          "zh": "你经常看电影吗？",
+          "zh_source": "ai",
+          "reading": "よくえいがをみますか。",
+          "ruby": [
+            {
+              "base": "映画",
+              "reading": "えいが"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ、1か月に2回ぐらい見ます。",
+          "zh": "嗯，大约一个月看两次。",
+          "zh_source": "ai",
+          "reading": "ええ、いっかげつににかいぐらいみます。",
+          "ruby": [
+            {
+              "base": "月",
+              "reading": "げつ"
+            },
+            {
+              "base": "回",
+              "reading": "かい"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson13-d4",
+      "page": 177,
+      "title": "基本課文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "家から会社までどのぐらいかかりますか。",
+          "zh": "从家到公司要花多长时间？",
+          "zh_source": "ai",
+          "reading": "いえからかいしゃまでどのぐらいかかりますか。",
+          "ruby": [
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "電車で1時間ぐらいかかります。",
+          "zh": "坐电车大约要花1小时。",
+          "zh_source": "ai",
+          "reading": "でんしゃでいちじかんぐらいかかります。",
+          "ruby": [
+            {
+              "base": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "base": "時間",
+              "reading": "じかん"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson13-d5",
+      "page": 177,
+      "title": "基本課文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "昨日何をしましたか。",
+          "zh": "昨天做了什么？",
+          "zh_source": "ai",
+          "reading": "きのうなにをしましたか。",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "新宿へ映画を見に行きました。",
+          "zh": "去新宿看电影了。",
+          "zh_source": "ai",
+          "reading": "しんじゅくへえいがをみにいきました。",
+          "ruby": [
+            {
+              "base": "新宿",
+              "reading": "しんじゅく"
+            },
+            {
+              "base": "映画",
+              "reading": "えいが"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson13-d6",
+      "page": 182,
+      "title": "応用課文 居酒屋",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "これから森さんと近くのお店へ飲みに行きます。李さんもいっしょにどうですか。",
+          "zh": "现在要和森先生一起去附近的店喝酒。小李也一起去怎么样？",
+          "zh_source": "ai",
+          "reading": "これからもりさんとちかくのおみせへのみにいきます。りさんもいっしょにどうですか。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "近",
+              "reading": "ちか"
+            },
+            {
+              "base": "店",
+              "reading": "みせ"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "えっ、いいですか。お願いします。",
+          "zh": "咦，可以吗？那就拜托了。",
+          "zh_source": "ai",
+          "reading": "えっ、いいですか。おねがいします。",
+          "ruby": [
+            {
+              "base": "願",
+              "reading": "ねが"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "森さんたちはこのお店へよく来ますか。",
+          "zh": "森先生，你们经常来这家店吗？",
+          "zh_source": "ai",
+          "reading": "もりさんたちはこのおみせへよくきますか。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "店",
+              "reading": "みせ"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ええ、ぼくは週に2回ぐらい来ます。",
+          "zh": "嗯，我一周来两次左右。",
+          "zh_source": "ai",
+          "reading": "ええ、ぼくはしゅうににかいぐらいきます。",
+          "ruby": [
+            {
+              "base": "週",
+              "reading": "しゅう"
+            },
+            {
+              "base": "回",
+              "reading": "かい"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "わたしもよく来ます。",
+          "zh": "我也经常来。",
+          "zh_source": "ai",
+          "reading": "わたしもよくきます。",
+          "ruby": [
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "あのう、すみません。とりあえず生ビールを3つお願いします。",
+          "zh": "那个，打扰一下。先来三杯生啤酒。",
+          "zh_source": "ai",
+          "reading": "あのう、すみません。とりあえずなまびーるをみっつおねがいします。",
+          "ruby": [
+            {
+              "base": "生",
+              "reading": "なま"
+            },
+            {
+              "base": "願",
+              "reading": "ねが"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "生ビールが1杯300円ですか。",
+          "zh": "生啤酒一杯300日元吗？",
+          "zh_source": "ai",
+          "reading": "なまびーるがいっぱいさんびゃくえんですか。",
+          "ruby": [
+            {
+              "base": "生",
+              "reading": "なま"
+            },
+            {
+              "base": "杯",
+              "reading": "はい"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ここはお酒も食べ物も安いです。焼き鳥は5本で400円ですからね。",
+          "zh": "这里酒和食物都很便宜。烤鸡肉串5串400日元。",
+          "zh_source": "ai",
+          "reading": "ここはおさけもたべものもやすいです。やきとりはごほんでよんひゃくえんですからね。",
+          "ruby": [
+            {
+              "base": "酒",
+              "reading": "さけ"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            },
+            {
+              "base": "物",
+              "reading": "もの"
+            },
+            {
+              "base": "安",
+              "reading": "やす"
+            },
+            {
+              "base": "焼",
+              "reading": "や"
+            },
+            {
+              "base": "鳥",
+              "reading": "とり"
+            },
+            {
+              "base": "本",
+              "reading": "ほん"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "唐揚げや肉じゃがは1皿350円です。",
+          "zh": "炸鸡块和土豆炖肉一盘350日元。",
+          "zh_source": "ai",
+          "reading": "からあげやにくじゃがはいっさらさんびゃくごじゅうえんです。",
+          "ruby": [
+            {
+              "base": "揚",
+              "reading": "あ"
+            },
+            {
+              "base": "肉",
+              "reading": "にく"
+            },
+            {
+              "base": "皿",
+              "reading": "さら"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ほかのお店はいくらぐらいですか。",
+          "zh": "其他店大约多少钱？",
+          "zh_source": "ai",
+          "reading": "ほかのおみせはいくらぐらいですか。",
+          "ruby": [
+            {
+              "base": "店",
+              "reading": "みせ"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "生ビールはだいたい1杯400円か450円ですね。",
+          "zh": "生啤酒大概一杯400日元或450日元。",
+          "zh_source": "ai",
+          "reading": "なまびーるはだいたいいっぱいよんひゃくえんかよんひゃくごじゅうえんですね。",
+          "ruby": [
+            {
+              "base": "生",
+              "reading": "なま"
+            },
+            {
+              "base": "杯",
+              "reading": "はい"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "焼き鳥は1本150円ぐらいですよ。",
+          "zh": "烤鸡肉串一串大约150日元。",
+          "zh_source": "ai",
+          "reading": "やきとりはいっぽんひゃくごじゅうえんぐらいですよ。",
+          "ruby": [
+            {
+              "base": "焼",
+              "reading": "や"
+            },
+            {
+              "base": "鳥",
+              "reading": "とり"
+            },
+            {
+              "base": "本",
+              "reading": "ほん"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "じゃあ、ここは安いですね。",
+          "zh": "那么，这里很便宜呢。",
+          "zh_source": "ai",
+          "reading": "じゃあ、ここはやすいですね。",
+          "ruby": [
+            {
+              "base": "安",
+              "reading": "やす"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [],
+  "grammar_ids": [
+    "quantity-counter",
+    "duration-quantity",
+    "frequency-per-period",
+    "purpose-of-movement",
+    "quantity-de"
+  ],
+  "expression_ids": [
+    "kurai-gurai",
+    "dono-gurai-kakarimasu",
+    "nomi-ni-ikimasu",
+    "toriaezu"
+  ]
+}

@@ -91,6 +91,27 @@
               "title": "第3单元末"
             }
           ]
+        },
+        {
+          "id": "unit4",
+          "title": "第4单元",
+          "lessons": [
+            {
+              "id": "lesson13",
+              "file": "lesson13.json",
+              "title": "第13课 机の上に本が3冊あります"
+            },
+            {
+              "id": "lesson14",
+              "file": "lesson14.json",
+              "title": "第14课 昨日 デパートへ 行って，買い物しました"
+            },
+            {
+              "id": "lesson15",
+              "file": "lesson15.json",
+              "title": "第15课 小野さんは 今 新聞を 読んで います"
+            }
+          ]
         }
       ]
     }
