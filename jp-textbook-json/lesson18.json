@@ -1,0 +1,777 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第18课 携帯電話は とても 小さく なりました",
+    "pdf_pages": [
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      242
+    ],
+    "generated_at": "2026-12-23"
+  },
+  "dialogues": [
+    {
+      "id": "lesson18-d1",
+      "page": 233,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "携帯電話は とても 小さく なりました。",
+          "zh": "手机变得非常小了。",
+          "zh_source": "ai",
+          "reading": "けいたいでんわは とてもちいさくなりました。",
+          "ruby": [
+            {
+              "base": "携帯電話",
+              "reading": "けいたいでんわ"
+            },
+            {
+              "base": "小さく",
+              "reading": "ちいさく"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "テレビの 音を 大きく します。",
+          "zh": "把电视的声音调大。",
+          "zh_source": "ai",
+          "reading": "テレビのおとをおおきくします。",
+          "ruby": [
+            {
+              "base": "音",
+              "reading": "おと"
+            },
+            {
+              "base": "大きく",
+              "reading": "おおきく"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "息子は 医者に なりました。",
+          "zh": "儿子成为医生了。",
+          "zh_source": "ai",
+          "reading": "むすこはいしゃになりました。",
+          "ruby": [
+            {
+              "base": "息子",
+              "reading": "むすこ"
+            },
+            {
+              "base": "医者",
+              "reading": "いしゃ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "部屋を きれいに して ください。",
+          "zh": "请把房间打扫干净。",
+          "zh_source": "ai",
+          "reading": "へやをきれいにしてください。",
+          "ruby": [
+            {
+              "base": "部屋",
+              "reading": "へや"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson18-d2",
+      "page": 233,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "風邪は どうですか。",
+          "zh": "感冒怎么样了？",
+          "zh_source": "ai",
+          "reading": "かぜはどうですか。",
+          "ruby": [
+            {
+              "base": "風邪",
+              "reading": "かぜ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ゆうべ 薬を 飲みましたが、まだ よく なりません。",
+          "zh": "昨晚吃了药，但还没有好转。",
+          "zh_source": "ai",
+          "reading": "ゆうべくすりをのみましたが、まだよくなりません。",
+          "ruby": [
+            {
+              "base": "薬",
+              "reading": "くすり"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson18-d3",
+      "page": 233,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "旅行の 荷物は 軽い ほうが いいですよ。",
+          "zh": "旅行的行李还是轻一点好。",
+          "zh_source": "ai",
+          "reading": "りょこうのにもつはかるいほうがいいですよ。",
+          "ruby": [
+            {
+              "base": "旅行",
+              "reading": "りょこう"
+            },
+            {
+              "base": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "base": "軽い",
+              "reading": "かるい"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "はい。できるだけ 軽く します。",
+          "zh": "好的。我会尽量弄轻。",
+          "zh_source": "ai",
+          "reading": "はい。できるだけかるくします。",
+          "ruby": [
+            {
+              "base": "軽く",
+              "reading": "かるく"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson18-d4",
+      "page": 233,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "お嬢さんは おいくつですか。",
+          "zh": "您女儿多大了？",
+          "zh_source": "ai",
+          "reading": "おじょうさんはおいくつですか。",
+          "ruby": [
+            {
+              "base": "お嬢さん",
+              "reading": "おじょうさん"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "今年 7歳に なりました。",
+          "zh": "今年7岁了。",
+          "zh_source": "ai",
+          "reading": "ことしななさいになりました。",
+          "ruby": [
+            {
+              "base": "今年",
+              "reading": "ことし"
+            },
+            {
+              "base": "歳",
+              "reading": "さい"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson18-d5",
+      "page": 233,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "あのう、ちょっと うるさいですよ。",
+          "zh": "那个，有点吵哦。",
+          "zh_source": "ai",
+          "reading": "あのう、ちょっとうるさいですよ。",
+          "ruby": [
+            {
+              "base": "",
+              "reading": ""
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "あっ、すみません。静かに します。",
+          "zh": "啊，对不起。我会安静的。",
+          "zh_source": "ai",
+          "reading": "あっ、すみません。しずかにします。",
+          "ruby": [
+            {
+              "base": "静かに",
+              "reading": "しずかに"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson18-d6",
+      "page": 238,
+      "title": "应用课文 新春セール",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "小野さん、今日は たくさん 買いますか。",
+          "zh": "小野，今天要买很多东西吗？",
+          "zh_source": "ai",
+          "reading": "おのさん、きょうはたくさんかいますか。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "今日",
+              "reading": "きょう"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ。お正月は 洋服が 安く なりますから、まとめて 買います。",
+          "zh": "是的。因为过年服装会降价，所以我一起买。",
+          "zh_source": "ai",
+          "reading": "ええ。おしょうがつはようふくがやすくなりますから、まとめてかいます。",
+          "ruby": [
+            {
+              "base": "お正月",
+              "reading": "おしょうがつ"
+            },
+            {
+              "base": "洋服",
+              "reading": "ようふく"
+            },
+            {
+              "base": "安く",
+              "reading": "やすく"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "どのぐらい 安く なりますか。",
+          "zh": "会便宜多少？",
+          "zh_source": "ai",
+          "reading": "どのぐらいやすくなりますか。",
+          "ruby": [
+            {
+              "base": "安く",
+              "reading": "やすく"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "だいたい 定価の 3割引か 半額に なります。",
+          "zh": "大概打七折或半价。",
+          "zh_source": "ai",
+          "reading": "だいたいていかのさんわりびきかはんがくになります。",
+          "ruby": [
+            {
+              "base": "定価",
+              "reading": "ていか"
+            },
+            {
+              "base": "3割引",
+              "reading": "さんわりびき"
+            },
+            {
+              "base": "半額",
+              "reading": "はんがく"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "半額ですか？わたしも 新しい 洋服が 欲しく なりました。",
+          "zh": "半价吗？我也想要新衣服了。",
+          "zh_source": "ai",
+          "reading": "はんがくですか。わたしもあたらしいようふくがほしくなりました。",
+          "ruby": [
+            {
+              "base": "半額",
+              "reading": "はんがく"
+            },
+            {
+              "base": "新しい",
+              "reading": "あたらしい"
+            },
+            {
+              "base": "洋服",
+              "reading": "ようふく"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "赤と 青と、どちらが いいですか。",
+          "zh": "红色和蓝色，哪个好？",
+          "zh_source": "ai",
+          "reading": "あかとあおと、どちらがいいですか。",
+          "ruby": [
+            {
+              "base": "赤",
+              "reading": "あか"
+            },
+            {
+              "base": "青",
+              "reading": "あお"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "赤い ほうが いいですね。よく 似合いますよ。",
+          "zh": "红色的比较好。很适合你哦。",
+          "zh_source": "ai",
+          "reading": "あかいほうがいいですね。よくにあいますよ。",
+          "ruby": [
+            {
+              "base": "赤い",
+              "reading": "あかい"
+            },
+            {
+              "base": "似合います",
+              "reading": "にあいます"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "そうですか。じゃあ、これに します。",
+          "zh": "是吗？那就选这个。",
+          "zh_source": "ai",
+          "reading": "そうですか。じゃあ、これにします。",
+          "ruby": []
+        },
+        {
+          "speaker": "店員",
+          "jp": "間もなく タイムサービスの 時間です。さらに お安く しますよ。",
+          "zh": "马上到限时特价时间了，还会进一步降价哦。",
+          "zh_source": "ai",
+          "reading": "まもなくタイムサービスのじかんです。さらにおやすくしますよ。",
+          "ruby": [
+            {
+              "base": "時間",
+              "reading": "じかん"
+            },
+            {
+              "base": "安く",
+              "reading": "やすく"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "もう すぐ 6時に なりますから、タイムサービスが 始まります。",
+          "zh": "马上就到6点了，限时特价要开始了。",
+          "zh_source": "ai",
+          "reading": "もうすぐろくじになりますから、タイムサービスがはじまります。",
+          "ruby": [
+            {
+              "base": "6時",
+              "reading": "ろくじ"
+            },
+            {
+              "base": "始まります",
+              "reading": "はじまります"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "タイムサービス？",
+          "zh": "限时特价？",
+          "zh_source": "ai",
+          "reading": "タイムサービス。",
+          "ruby": []
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ、今から 7時まで もっと 安く なります。さあ、行きましょう。",
+          "zh": "嗯，从现在到7点会更便宜。走吧。",
+          "zh_source": "ai",
+          "reading": "ええ、いまからしちじまでもっとやすくなります。さあ、いきましょう。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "7時",
+              "reading": "しちじ"
+            },
+            {
+              "base": "安く",
+              "reading": "やすく"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 242,
+      "word": "音",
+      "reading": "おと",
+      "pos": "名",
+      "meaning": "声音，响声",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "声",
+      "reading": "こえ",
+      "pos": "名",
+      "meaning": "声音",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "空気",
+      "reading": "くうき",
+      "pos": "名",
+      "meaning": "空气",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "息子",
+      "reading": "むすこ",
+      "pos": "名",
+      "meaning": "儿子",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "医者",
+      "reading": "いしゃ",
+      "pos": "名",
+      "meaning": "医生",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "お嬢さん",
+      "reading": "おじょうさん",
+      "pos": "名",
+      "meaning": "令爱",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "社会人",
+      "reading": "しゃかいじん",
+      "pos": "名",
+      "meaning": "社会的一员，成人",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "旅行ガイド",
+      "reading": "りょこうガイド",
+      "pos": "名",
+      "meaning": "旅行导游",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "学者",
+      "reading": "がくしゃ",
+      "pos": "名",
+      "meaning": "学者",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "パイロット",
+      "reading": "パイロット",
+      "pos": "名",
+      "meaning": "飞行员",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "デザイナー",
+      "reading": "デザイナー",
+      "pos": "名",
+      "meaning": "设计者，设计家",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "タイムサービス",
+      "reading": "タイムサービス",
+      "pos": "名",
+      "meaning": "时段廉价销售",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "新春セール",
+      "reading": "しんしゅんセール",
+      "pos": "名",
+      "meaning": "新年大甩卖",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "3割引",
+      "reading": "さんわりびき",
+      "pos": "名",
+      "meaning": "七折",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "定価",
+      "reading": "ていか",
+      "pos": "名",
+      "meaning": "定价",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "半額",
+      "reading": "はんがく",
+      "pos": "名",
+      "meaning": "半价",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "値段",
+      "reading": "ねだん",
+      "pos": "名",
+      "meaning": "价格",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "シャツ",
+      "reading": "シャツ",
+      "pos": "名",
+      "meaning": "衬衫",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "スカート",
+      "reading": "スカート",
+      "pos": "名",
+      "meaning": "裙子",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "色",
+      "reading": "いろ",
+      "pos": "名",
+      "meaning": "颜色",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "赤",
+      "reading": "あか",
+      "pos": "名",
+      "meaning": "红色",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "青",
+      "reading": "あお",
+      "pos": "名",
+      "meaning": "蓝色",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "お正月",
+      "reading": "おしょうがつ",
+      "pos": "名",
+      "meaning": "过年，新年",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "時間",
+      "reading": "じかん",
+      "pos": "名",
+      "meaning": "时间",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "将来",
+      "reading": "しょうらい",
+      "pos": "名",
+      "meaning": "将来",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "準備",
+      "reading": "じゅんび",
+      "pos": "名",
+      "meaning": "准备",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "病気",
+      "reading": "びょうき",
+      "pos": "名",
+      "meaning": "疾病",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "なります",
+      "reading": "なります",
+      "pos": "动1",
+      "meaning": "变，当，成为，变成",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "開きます",
+      "reading": "あきます",
+      "pos": "动1",
+      "meaning": "开",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "似合います",
+      "reading": "にあいます",
+      "pos": "动1",
+      "meaning": "适合，相称",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "うるさい",
+      "reading": "うるさい",
+      "pos": "形1",
+      "meaning": "闹，使人心烦",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "シンプル",
+      "reading": "シンプル",
+      "pos": "形2",
+      "meaning": "单纯，简洁",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "間もなく",
+      "reading": "まもなく",
+      "pos": "副",
+      "meaning": "马上，一会儿，不久",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "もうすぐ",
+      "reading": "もうすぐ",
+      "pos": "副",
+      "meaning": "马上",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "さらに／もっと",
+      "reading": "さらに／もっと",
+      "pos": "副",
+      "meaning": "更加，更",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "さあ",
+      "reading": "さあ",
+      "pos": "叹",
+      "meaning": "啊，喂",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "できるだけ",
+      "reading": "できるだけ",
+      "pos": null,
+      "meaning": "尽量，尽可能",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "まとめて",
+      "reading": "まとめて",
+      "pos": null,
+      "meaning": "一下子，一起，汇总，汇集",
+      "category": null
+    },
+    {
+      "page": 242,
+      "word": "今から",
+      "reading": "いまから",
+      "pos": null,
+      "meaning": "从现在起",
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "lesson18-grammar",
+    "lesson18-grammar-2",
+    "lesson18-grammar-3",
+    "lesson18-grammar-4",
+    "lesson18-grammar-5",
+    "lesson18-grammar-6"
+  ],
+  "expression_ids": [
+    "lesson18-expression",
+    "lesson18-expression-2",
+    "3",
+    "lesson18-expression-3",
+    "lesson18-expression-4",
+    "lesson18-expression-5",
+    "lesson18-expression-6"
+  ],
+  "readings": [
+    {
+      "page": 242,
+      "title": "专栏 家电超市",
+      "description": "教材专栏说明文字，不属于对话、语法、表达及词语讲解或单词表。",
+      "raw": "他店より さらに お安く します；家电超市"
+    }
+  ]
+}

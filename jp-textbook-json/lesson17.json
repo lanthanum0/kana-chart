@@ -1,0 +1,1100 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第17课 わたしは 新しい 洋服が 欲しいです",
+    "pdf_pages": [
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      232
+    ],
+    "generated_at": "2026-12-23"
+  },
+  "dialogues": [
+    {
+      "id": "lesson17-d1",
+      "page": 223,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "わたしは 新しい 洋服が 欲しいです。",
+          "zh": "我想要一套新西服。",
+          "zh_source": "ai",
+          "reading": "わたしは あたらしい ようふくが ほしいです。",
+          "ruby": [
+            {
+              "base": "新",
+              "reading": "あたら"
+            },
+            {
+              "base": "洋服",
+              "reading": "ようふく"
+            },
+            {
+              "base": "欲",
+              "reading": "ほ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "わたしは 映画を 見たいです。",
+          "zh": "我想看电影。",
+          "zh_source": "ai",
+          "reading": "わたしは えいがを みたいです。",
+          "ruby": [
+            {
+              "base": "映画",
+              "reading": "えいが"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "いっしょに お茶を 飲みませんか。",
+          "zh": "一起喝杯茶好吗？",
+          "zh_source": "ai",
+          "reading": "いっしょに おちゃを のみませんか。",
+          "ruby": [
+            {
+              "base": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "ちょっと 休みましょう。",
+          "zh": "休息一下吧。",
+          "zh_source": "ai",
+          "reading": "ちょっと やすみましょう。",
+          "ruby": [
+            {
+              "base": "休",
+              "reading": "やす"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson17-d2",
+      "page": 223,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "今 何が いちばん 欲しいですか。",
+          "zh": "你现在最想要什么？",
+          "zh_source": "ai",
+          "reading": "いま なにが いちばん ほしいですか。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "欲",
+              "reading": "ほ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "安い 車が 欲しいです。",
+          "zh": "我想要一辆便宜的车。",
+          "zh_source": "ai",
+          "reading": "やすい くるまが ほしいです。",
+          "ruby": [
+            {
+              "base": "安",
+              "reading": "やす"
+            },
+            {
+              "base": "車",
+              "reading": "くるま"
+            },
+            {
+              "base": "欲",
+              "reading": "ほ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson17-d3",
+      "page": 223,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "今日 デパートへ 買い物に 行きます。李さんも いっしょに どうですか。",
+          "zh": "今天我要去百货商店买东西。小李，你也一起去怎么样？",
+          "zh_source": "ai",
+          "reading": "きょう デパートへ かいものに いきます。りさんも いっしょに どうですか。",
+          "ruby": [
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "買",
+              "reading": "か"
+            },
+            {
+              "base": "物",
+              "reading": "もの"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "はい，ぜひ 行きたいです。",
+          "zh": "好啊，我很想去。",
+          "zh_source": "ai",
+          "reading": "はい，ぜひ いきたいです。",
+          "ruby": [
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson17-d4",
+      "page": 223,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "李さん，何を 食べたいですか。",
+          "zh": "小李，你想吃什么？",
+          "zh_source": "ai",
+          "reading": "りさん，なにを たべたいですか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "何でも いいです。",
+          "zh": "什么都行。",
+          "zh_source": "ai",
+          "reading": "なんでも いいです。",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なん"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson17-d5",
+      "page": 223,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "土曜日の 午後，コンサートへ 行きませんか。",
+          "zh": "星期六下午一起去听音乐会好吗？",
+          "zh_source": "ai",
+          "reading": "どようびの ごご，コンサートへ いきませんか。",
+          "ruby": [
+            {
+              "base": "土曜日",
+              "reading": "どようび"
+            },
+            {
+              "base": "午後",
+              "reading": "ごご"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいですね。行きましょう。",
+          "zh": "好啊，一起去吧。",
+          "zh_source": "ai",
+          "reading": "いいですね。いきましょう。",
+          "ruby": [
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson17-d6",
+      "page": 228,
+      "title": "应用课文 初詣",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "小野さんは 何を お願いしましたか。",
+          "zh": "小野，你许了什么愿？",
+          "zh_source": "ai",
+          "reading": "おのさんは なにを おねがいしましたか。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "願",
+              "reading": "ねが"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "健康と 恋愛です。",
+          "zh": "健康和爱情。",
+          "zh_source": "ai",
+          "reading": "けんこうと れんあいです。",
+          "ruby": [
+            {
+              "base": "健康",
+              "reading": "けんこう"
+            },
+            {
+              "base": "恋愛",
+              "reading": "れんあい"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "恋愛ですか？",
+          "zh": "爱情？",
+          "zh_source": "ai",
+          "reading": "れんあいですか？",
+          "ruby": [
+            {
+              "base": "恋愛",
+              "reading": "れんあい"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ。今年中に 結婚したいです。",
+          "zh": "嗯，我想今年之内结婚。",
+          "zh_source": "ai",
+          "reading": "ええ。ことしじゅうに けっこんしたいです。",
+          "ruby": [
+            {
+              "base": "今年中",
+              "reading": "ことしじゅう"
+            },
+            {
+              "base": "結婚",
+              "reading": "けっこん"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "相手は いますか。",
+          "zh": "有对象了吗？",
+          "zh_source": "ai",
+          "reading": "あいては いますか。",
+          "ruby": [
+            {
+              "base": "相手",
+              "reading": "あいて"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "いいえ。まず 恋人が 欲しいですね。",
+          "zh": "还没有。得先找个男朋友啊。",
+          "zh_source": "ai",
+          "reading": "いいえ。まず こいびとが ほしいですね。",
+          "ruby": [
+            {
+              "base": "恋人",
+              "reading": "こいびと"
+            },
+            {
+              "base": "欲",
+              "reading": "ほ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "どんな 男性が いいですか。",
+          "zh": "你喜欢什么样的男士？",
+          "zh_source": "ai",
+          "reading": "どんな だんせいが いいですか。",
+          "ruby": [
+            {
+              "base": "男性",
+              "reading": "だんせい"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "まじめで 優しい 人が いいですね。",
+          "zh": "我喜欢认真又温柔的人。",
+          "zh_source": "ai",
+          "reading": "まじめで やさしい ひとが いいですね。",
+          "ruby": [
+            {
+              "base": "優",
+              "reading": "やさ"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "じゃあ，森さんは どうですか。",
+          "zh": "那森先生怎么样？",
+          "zh_source": "ai",
+          "reading": "じゃあ，もりさんは どうですか。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ？",
+          "zh": "（脸红）啊？",
+          "zh_source": "ai",
+          "reading": "ええ？",
+          "ruby": []
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson17-d7",
+      "page": 228,
+      "title": "应用课文 初詣",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "ちょっと 寒いですね。温かい 物を 食べませんか。",
+          "zh": "有点冷呢。一起吃点热的东西好吗？",
+          "zh_source": "ai",
+          "reading": "ちょっと さむいですね。あたたかい ものを たべませんか。",
+          "ruby": [
+            {
+              "base": "寒",
+              "reading": "さむ"
+            },
+            {
+              "base": "温",
+              "reading": "あたた"
+            },
+            {
+              "base": "物",
+              "reading": "もの"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "そうですね。",
+          "zh": "好啊。",
+          "zh_source": "ai",
+          "reading": "そうですね。",
+          "ruby": []
+        },
+        {
+          "speaker": "小野",
+          "jp": "何が いいですか。",
+          "zh": "吃什么好呢？",
+          "zh_source": "ai",
+          "reading": "なにが いいですか。",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なに"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "何でも いいですよ。",
+          "zh": "什么都行呀。",
+          "zh_source": "ai",
+          "reading": "なんでも いいですよ。",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なん"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "じゃあ，お汁粉は どうですか。いい お店を 知って います。そこに 行きましょう。",
+          "zh": "那吃年糕小豆汤怎么样？我知道一家不错的店。我们去那儿吧。",
+          "zh_source": "ai",
+          "reading": "じゃあ，おしるこは どうですか。いい おみせを しって います。そこに いきましょう。",
+          "ruby": [
+            {
+              "base": "汁粉",
+              "reading": "しるこ"
+            },
+            {
+              "base": "店",
+              "reading": "みせ"
+            },
+            {
+              "base": "知",
+              "reading": "し"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "お汁粉？ぜひ 食べたいです。",
+          "zh": "年糕小豆汤？我很想尝尝。",
+          "zh_source": "ai",
+          "reading": "おしるこ？ぜひ たべたいです。",
+          "ruby": [
+            {
+              "base": "汁粉",
+              "reading": "しるこ"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            }
+          ]
+        }
+      ],
+      "part": 2
+    }
+  ],
+  "words": [
+    {
+      "page": 227,
+      "word": "生まれます",
+      "reading": "うまれます",
+      "pos": null,
+      "meaning": "出生",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "赤ちゃん",
+      "reading": "あかちゃん",
+      "pos": null,
+      "meaning": "婴儿",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "幼稚園",
+      "reading": "ようちえん",
+      "pos": null,
+      "meaning": "幼儿园",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "幼児",
+      "reading": "ようじ",
+      "pos": null,
+      "meaning": "幼儿",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "入学式",
+      "reading": "にゅうがくしき",
+      "pos": null,
+      "meaning": "开学典礼",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "小学校",
+      "reading": "しょうがっこう",
+      "pos": null,
+      "meaning": "小学",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "中学校",
+      "reading": "ちゅうがっこう",
+      "pos": null,
+      "meaning": "初中",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "高等学校",
+      "reading": "こうとうがっこう",
+      "pos": null,
+      "meaning": "高中",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "部活動",
+      "reading": "ぶかつどう",
+      "pos": null,
+      "meaning": "俱乐部活动",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "卒業式",
+      "reading": "そつぎょうしき",
+      "pos": null,
+      "meaning": "毕业典礼",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "塾",
+      "reading": "じゅく",
+      "pos": null,
+      "meaning": "私塾",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "予備校",
+      "reading": "よびこう",
+      "pos": null,
+      "meaning": "补习学校",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "受験",
+      "reading": "じゅけん",
+      "pos": null,
+      "meaning": "报考，应试",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "専門学校",
+      "reading": "せんもんがっこう",
+      "pos": null,
+      "meaning": "专科学校，职业学校",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "大学",
+      "reading": "だいがく",
+      "pos": null,
+      "meaning": "大学",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "大学院",
+      "reading": "だいがくいん",
+      "pos": null,
+      "meaning": "研究生院",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "就職活動",
+      "reading": "しゅうしょくかつどう",
+      "pos": null,
+      "meaning": "找工作",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "就職",
+      "reading": "しゅうしょく",
+      "pos": null,
+      "meaning": "就职，就业",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "転職",
+      "reading": "てんしょく",
+      "pos": null,
+      "meaning": "改行，转业",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "リストラ",
+      "reading": "リストラ",
+      "pos": null,
+      "meaning": "人员解雇，下岗",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "お見合い",
+      "reading": "おみあい",
+      "pos": null,
+      "meaning": "相亲",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "恋愛",
+      "reading": "れんあい",
+      "pos": null,
+      "meaning": "恋爱",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "結婚",
+      "reading": "けっこん",
+      "pos": null,
+      "meaning": "结婚",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "結婚式",
+      "reading": "けっこんしき",
+      "pos": null,
+      "meaning": "结婚典礼",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "新婚旅行",
+      "reading": "しんこんりょこう",
+      "pos": null,
+      "meaning": "新婚旅行",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "共働き",
+      "reading": "ともばたらき",
+      "pos": null,
+      "meaning": "双职工",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "離婚",
+      "reading": "りこん",
+      "pos": null,
+      "meaning": "离婚",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "再婚",
+      "reading": "さいこん",
+      "pos": null,
+      "meaning": "再婚",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "妊娠",
+      "reading": "にんしん",
+      "pos": null,
+      "meaning": "怀孕",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "出産",
+      "reading": "しゅっさん",
+      "pos": null,
+      "meaning": "生孩子",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "子育て",
+      "reading": "こそだて",
+      "pos": null,
+      "meaning": "抚养孩子",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "定年退職",
+      "reading": "ていねんたいしょく",
+      "pos": null,
+      "meaning": "退休",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "老後",
+      "reading": "ろうご",
+      "pos": null,
+      "meaning": "晚年",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "死にます",
+      "reading": "しにます",
+      "pos": null,
+      "meaning": "死",
+      "category": "一生"
+    },
+    {
+      "page": 227,
+      "word": "葬式",
+      "reading": "そうしき",
+      "pos": null,
+      "meaning": "葬礼",
+      "category": "一生"
+    },
+    {
+      "page": 232,
+      "word": "洋服",
+      "reading": "ようふく",
+      "pos": "名",
+      "meaning": "西服",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "セーター",
+      "reading": "セーター",
+      "pos": "名",
+      "meaning": "毛衣",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "ノートパソコン",
+      "reading": "ノートパソコン",
+      "pos": "名",
+      "meaning": "笔记本电脑",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "バイク",
+      "reading": "バイク",
+      "pos": "名",
+      "meaning": "摩托车",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "お汁粉",
+      "reading": "おしるこ",
+      "pos": "名",
+      "meaning": "年糕小豆汤",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "天ぷら",
+      "reading": "てんぷら",
+      "pos": "名",
+      "meaning": "天麸罗",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "初詣",
+      "reading": "はつもうで",
+      "pos": "名",
+      "meaning": "新年后首次参拜",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "健康",
+      "reading": "けんこう",
+      "pos": "名",
+      "meaning": "健康",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "恋愛",
+      "reading": "れんあい",
+      "pos": "名",
+      "meaning": "恋爱",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "ドラマ",
+      "reading": "ドラマ",
+      "pos": "名",
+      "meaning": "连续剧",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "相手",
+      "reading": "あいて",
+      "pos": "名",
+      "meaning": "对象，对方",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "恋人",
+      "reading": "こいびと",
+      "pos": "名",
+      "meaning": "恋人",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "先輩",
+      "reading": "せんぱい",
+      "pos": "名",
+      "meaning": "前辈",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "男性",
+      "reading": "だんせい",
+      "pos": "名",
+      "meaning": "男性",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "外国人",
+      "reading": "がいこくじん",
+      "pos": "名",
+      "meaning": "外国人",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "夏",
+      "reading": "なつ",
+      "pos": "名",
+      "meaning": "夏天",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "今年",
+      "reading": "ことし",
+      "pos": "名",
+      "meaning": "今年",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "始めます",
+      "reading": "はじめます",
+      "pos": "动2",
+      "meaning": "开始",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "連絡します",
+      "reading": "れんらくします",
+      "pos": "动3",
+      "meaning": "联系",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "欲しい",
+      "reading": "ほしい",
+      "pos": "形1",
+      "meaning": "想要",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "立派",
+      "reading": "りっぱ",
+      "pos": "形1",
+      "meaning": "美观，杰出",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "今度",
+      "reading": "こんど",
+      "pos": "副",
+      "meaning": "下次；这回",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "ぜひ",
+      "reading": "ぜひ",
+      "pos": "副",
+      "meaning": "一定",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "そろそろ",
+      "reading": "そろそろ",
+      "pos": "副",
+      "meaning": "快要",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "まず",
+      "reading": "まず",
+      "pos": "副",
+      "meaning": "先，首先",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "ベートーベン",
+      "reading": "ベートーベン",
+      "pos": "专",
+      "meaning": "贝多芬",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "ショパン",
+      "reading": "ショパン",
+      "pos": "专",
+      "meaning": "肖邦",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "故宮",
+      "reading": "こきゅう",
+      "pos": "专",
+      "meaning": "故宫",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "ヨーロッパ",
+      "reading": "ヨーロッパ",
+      "pos": "专",
+      "meaning": "欧洲",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "香港",
+      "reading": "ホンコン",
+      "pos": "专",
+      "meaning": "香港",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "スイス",
+      "reading": "スイス",
+      "pos": "专",
+      "meaning": "瑞士",
+      "category": null
+    },
+    {
+      "page": 232,
+      "word": "～中に",
+      "reading": "～じゅうに",
+      "pos": null,
+      "meaning": null,
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "lesson17-grammar",
+    "lesson17-grammar-2",
+    "lesson17-grammar-3",
+    "lesson17-grammar-4",
+    "lesson17-grammar-5",
+    "lesson17-grammar-6"
+  ],
+  "expression_ids": [
+    "lesson17-expression",
+    "lesson17-expression-2",
+    "lesson17-expression-3",
+    "lesson17-expression-4",
+    "lesson17-expression-5"
+  ],
+  "readings": [
+    {
+      "page": 232,
+      "title": "专栏 新年的首次参拜",
+      "description": "文化专栏，不属于四类。",
+      "raw": "日本人庆祝阳历新年。“初詣”是新年来临后初次参拜寺庙、神社的意思。1月的前3天（1月1日～3日），数不胜数的人去参拜寺庙、神社，祈求在新的一年里身体健康等等。在日本，从1月到2月是应试的季节，参拜的人中有许多是祈求考试合格的考生。\n有的人去附近的寺庙、神社，也有的人特意乘电车、公共汽车去稍远的寺庙、神社参拜。\n东京周边比较受欢迎的“初詣”的著名场所，有“明治神宮（东京都）”“成田山新勝寺（千葉县）”“川崎大師（神奈川县）”。每年1月的前3天，仅这3个场所就有900万人以上光顾、参拜。"
+    }
+  ]
+}

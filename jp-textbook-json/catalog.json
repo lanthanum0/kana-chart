@@ -110,6 +110,26 @@
               "id": "lesson15",
               "file": "lesson15.json",
               "title": "第15课 小野さんは 今 新聞を 読んで います"
+            },
+            {
+              "id": "lesson16",
+              "file": "lesson16.json",
+              "title": "第16课 ホテルの 部屋は 広くて 明るいです"
+            },
+            {
+              "id": "lesson17",
+              "file": "lesson17.json",
+              "title": "第17课 わたしは 新しい 洋服が 欲しいです"
+            },
+            {
+              "id": "lesson18",
+              "file": "lesson18.json",
+              "title": "第18课 携帯電話は とても 小さく なりました"
+            },
+            {
+              "id": "unit4-end",
+              "file": "unit04.json",
+              "title": "第4单元末"
             }
           ]
         }

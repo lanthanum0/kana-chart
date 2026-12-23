@@ -1,0 +1,1229 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第4单元末（小李的公司生活—②）",
+    "unit_no": 4,
+    "pdf_pages": [
+      217,
+      218,
+      219,
+      220,
+      221
+    ],
+    "generated_at": "2026-12-23"
+  },
+  "dialogues": [
+    {
+      "id": "unit4-d1",
+      "page": 217,
+      "title": "阅读文 吉田課長",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "吉田課長は今居酒屋でビールを飲んでいます。",
+          "zh": "吉田科长现在在小酒馆喝着啤酒。",
+          "reading": "よしだかちょうはいまいざかやでビールをのんでいます。",
+          "ruby": [
+            {
+              "base": "吉田課長",
+              "reading": "よしだかちょう"
+            },
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "居酒屋",
+              "reading": "いざかや"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "吉田課長は東京の郊外に住んでいます。結婚していて，子供が２人います。奥さんは明るくて楽しい人です。そして料理が上手です。上の子は女の子で，中学生です。おとなしくて優しいです。下の子は男の子で，小学生です。体はあまり大きくないですが，とても元気です。",
+          "zh": "吉田科长住在东京郊外。已婚，有两个孩子。夫人性格开朗，整天乐呵呵的，而且做得一手好菜。他们的孩子老大是女儿，现在是初中生，性情温顺、待人和善。老二是男孩，还在上小学，个儿不怎么高却很有精神。",
+          "reading": "よしだかちょうはとうきょうのこうがいにすんでいます。けっこんしていて，こどもがふたりいます。おくさんはあかるくてたのしいひとです。そしてりょうりがじょうずです。うえのこはおんなのこで，ちゅうがくせいです。おとなしくてやさしいです。したのこはおとこのこで，しょうがくせいです。からだはあまりおおきくないですが，とてもげんきです。",
+          "ruby": [
+            {
+              "base": "吉田課長",
+              "reading": "よしだかちょう"
+            },
+            {
+              "base": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "base": "郊外",
+              "reading": "こうがい"
+            },
+            {
+              "base": "住",
+              "reading": "す"
+            },
+            {
+              "base": "結婚",
+              "reading": "けっこん"
+            },
+            {
+              "base": "子供",
+              "reading": "こども"
+            },
+            {
+              "base": "２人",
+              "reading": "ふたり"
+            },
+            {
+              "base": "奥",
+              "reading": "おく"
+            },
+            {
+              "base": "明",
+              "reading": "あか"
+            },
+            {
+              "base": "楽",
+              "reading": "たの"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "base": "上手",
+              "reading": "じょうず"
+            },
+            {
+              "base": "上",
+              "reading": "うえ"
+            },
+            {
+              "base": "子",
+              "reading": "こ"
+            },
+            {
+              "base": "女",
+              "reading": "おんな"
+            },
+            {
+              "base": "子",
+              "reading": "こ"
+            },
+            {
+              "base": "中学生",
+              "reading": "ちゅうがくせい"
+            },
+            {
+              "base": "優",
+              "reading": "やさ"
+            },
+            {
+              "base": "下",
+              "reading": "した"
+            },
+            {
+              "base": "子",
+              "reading": "こ"
+            },
+            {
+              "base": "男",
+              "reading": "おとこ"
+            },
+            {
+              "base": "子",
+              "reading": "こ"
+            },
+            {
+              "base": "小学生",
+              "reading": "しょうがくせい"
+            },
+            {
+              "base": "体",
+              "reading": "からだ"
+            },
+            {
+              "base": "大",
+              "reading": "おお"
+            },
+            {
+              "base": "元気",
+              "reading": "げんき"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "吉田課長は会社員です。毎朝６時半ごろ家を出ます。家から会社まで，片道２時間半かかります。駅までバスで行って，電車に乗ります。そして，途中で１回乗り換えます。いつも本を持っていて，電車に乗ってから，必ず本を読みます。１週間に３冊ぐらい読みます。",
+          "zh": "吉田科长是公司职员。每天早上6点半左右离开家，从家到公司单程要花两个半小时。坐公共汽车到电车站，然后乘电车，中途还要换乘一次。他总是带着书，上了电车后必定要看书。一个星期可以看3本左右。",
+          "reading": "よしだかちょうはかいしゃいんです。まいあさろくじはんごろいえをでます。いえからかいしゃまで，かたみちにじかんはんかかります。えきまでバスでいって，でんしゃにのります。そして，とちゅうでいっかいのりかえます。いつもほんをもっていて，でんしゃにのってから，かならずほんをよみます。いっしゅうかんにさんさつぐらいよみます。",
+          "ruby": [
+            {
+              "base": "吉田課長",
+              "reading": "よしだかちょう"
+            },
+            {
+              "base": "会社員",
+              "reading": "かいしゃいん"
+            },
+            {
+              "base": "毎朝",
+              "reading": "まいあさ"
+            },
+            {
+              "base": "６時半",
+              "reading": "ろくじはん"
+            },
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "出",
+              "reading": "で"
+            },
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "base": "片道",
+              "reading": "かたみち"
+            },
+            {
+              "base": "２時間半",
+              "reading": "にじかんはん"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "base": "乗",
+              "reading": "の"
+            },
+            {
+              "base": "途中",
+              "reading": "とちゅう"
+            },
+            {
+              "base": "１回",
+              "reading": "いっかい"
+            },
+            {
+              "base": "乗",
+              "reading": "の"
+            },
+            {
+              "base": "換",
+              "reading": "か"
+            },
+            {
+              "base": "本",
+              "reading": "ほん"
+            },
+            {
+              "base": "持",
+              "reading": "も"
+            },
+            {
+              "base": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "base": "乗",
+              "reading": "の"
+            },
+            {
+              "base": "必",
+              "reading": "かなら"
+            },
+            {
+              "base": "本",
+              "reading": "ほん"
+            },
+            {
+              "base": "読",
+              "reading": "よ"
+            },
+            {
+              "base": "１週間",
+              "reading": "いっしゅうかん"
+            },
+            {
+              "base": "３冊",
+              "reading": "さんさつ"
+            },
+            {
+              "base": "読",
+              "reading": "よ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "吉田課長は１日に20本以上タバコを吸います。しかし，駅も電車の中も禁煙です。タバコを吸ってはいけませんから，吉田課長はいつも我慢します。",
+          "zh": "吉田科长一天要吸20多支香烟。但是，车站和电车内都禁止吸烟。由于不允许吸烟，他总得忍着。",
+          "reading": "よしだかちょうはいちにちににじゅっぽんいじょうタバコをすいます。しかし，えきもでんしゃのなかもきんえんです。タバコをすってはいけませんから，よしだかちょうはいつもがまんします。",
+          "ruby": [
+            {
+              "base": "吉田課長",
+              "reading": "よしだかちょう"
+            },
+            {
+              "base": "１日",
+              "reading": "いちにち"
+            },
+            {
+              "base": "20本",
+              "reading": "にじゅっぽん"
+            },
+            {
+              "base": "以上",
+              "reading": "いじょう"
+            },
+            {
+              "base": "吸",
+              "reading": "す"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            },
+            {
+              "base": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "base": "中",
+              "reading": "なか"
+            },
+            {
+              "base": "禁煙",
+              "reading": "きんえん"
+            },
+            {
+              "base": "吸",
+              "reading": "す"
+            },
+            {
+              "base": "吉田課長",
+              "reading": "よしだかちょう"
+            },
+            {
+              "base": "我慢",
+              "reading": "がまん"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "駅から会社までは歩いて５分ぐらいです。毎朝会社の近くの喫茶店に寄って，コーヒーを飲みます。",
+          "zh": "从电车站走到公司需要5分钟左右。他每天早上都要取道公司附近的咖啡馆喝咖啡。",
+          "reading": "えきからかいしゃまではあるいてごふんぐらいです。まいあさかいしゃのちかくのきっさてんによって，コーヒーをのみます。",
+          "ruby": [
+            {
+              "base": "駅",
+              "reading": "えき"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "base": "歩",
+              "reading": "ある"
+            },
+            {
+              "base": "５分",
+              "reading": "ごふん"
+            },
+            {
+              "base": "毎朝",
+              "reading": "まいあさ"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "base": "近",
+              "reading": "ちか"
+            },
+            {
+              "base": "喫茶店",
+              "reading": "きっさてん"
+            },
+            {
+              "base": "寄",
+              "reading": "よ"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "吉田課長は毎晩６時ごろ会社を出て，８時半ごろ家に着きます。でも，週に１回，飲みに行きます。毎週金曜日は，お酒を飲んでから帰ります。金曜日は遅く帰ってもいいです。土曜日は休みですから。",
+          "zh": "吉田科长每天晚上6点左右离开公司，8点半左右到家。但是，他每个星期都要去喝一次酒。每逢周五，喝完酒才回家。因为星期六休息，所以星期五晚一点回家也没关系。",
+          "reading": "よしだかちょうはまいばんろくじごろかいしゃをでて，はちじはんごろいえにつきます。でも，しゅうにいっかい，のみにいきます。まいしゅうきんようびは，おさけをのんでからかえります。きんようびはおそくかえってもいいです。どようびはやすみですから。",
+          "ruby": [
+            {
+              "base": "吉田課長",
+              "reading": "よしだかちょう"
+            },
+            {
+              "base": "毎晩",
+              "reading": "まいばん"
+            },
+            {
+              "base": "６時",
+              "reading": "ろくじ"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "base": "出",
+              "reading": "で"
+            },
+            {
+              "base": "８時半",
+              "reading": "はちじはん"
+            },
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "着",
+              "reading": "つ"
+            },
+            {
+              "base": "週",
+              "reading": "しゅう"
+            },
+            {
+              "base": "１回",
+              "reading": "いっかい"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "毎週",
+              "reading": "まいしゅう"
+            },
+            {
+              "base": "金曜日",
+              "reading": "きんようび"
+            },
+            {
+              "base": "酒",
+              "reading": "さけ"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            },
+            {
+              "base": "金曜日",
+              "reading": "きんようび"
+            },
+            {
+              "base": "遅",
+              "reading": "おそ"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            },
+            {
+              "base": "土曜日",
+              "reading": "どようび"
+            },
+            {
+              "base": "休",
+              "reading": "やす"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit4-d2",
+      "page": 218,
+      "title": "实用场景对话 乘出租车",
+      "lines": [
+        {
+          "speaker": "乘客",
+          "jp": "東京タワーまでいくらぐらいかかりますか。",
+          "zh": "到东京塔需要多少钱？",
+          "reading": "とうきょうタワーまでいくらぐらいかかりますか。",
+          "ruby": [
+            {
+              "base": "東京",
+              "reading": "とうきょう"
+            }
+          ]
+        },
+        {
+          "speaker": "司机",
+          "jp": "2,000円ぐらいですね。",
+          "zh": "大约2 000日元吧。",
+          "reading": "にせんえんぐらいですね。",
+          "ruby": [
+            {
+              "base": "2,000円",
+              "reading": "にせんえん"
+            }
+          ]
+        }
+      ],
+      "part": 1,
+      "scene": "询问到目的地需要多少钱。"
+    },
+    {
+      "id": "unit4-d3",
+      "page": 218,
+      "title": "实用场景对话 乘出租车",
+      "lines": [
+        {
+          "speaker": "乘客",
+          "jp": "東京タワーまでお願いします。",
+          "zh": "请到东京塔。",
+          "reading": "とうきょうタワーまでおねがいします。",
+          "ruby": [
+            {
+              "base": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "base": "願",
+              "reading": "ねが"
+            }
+          ]
+        },
+        {
+          "speaker": "司机",
+          "jp": "はい。かしこまりました。",
+          "zh": "好的，知道了。",
+          "reading": "はい。かしこまりました。",
+          "ruby": []
+        }
+      ],
+      "part": 2,
+      "scene": "告知目的地。"
+    },
+    {
+      "id": "unit4-d4",
+      "page": 218,
+      "title": "实用场景对话 乘出租车",
+      "lines": [
+        {
+          "speaker": "乘客",
+          "jp": "そこを左に曲がってください。",
+          "zh": "请在那里向左转。",
+          "reading": "そこをひだりにまがってください。",
+          "ruby": [
+            {
+              "base": "左",
+              "reading": "ひだり"
+            },
+            {
+              "base": "曲",
+              "reading": "ま"
+            }
+          ]
+        },
+        {
+          "speaker": "司机",
+          "jp": "そこを左ですね。",
+          "zh": "在那里向左呀。",
+          "reading": "そこをひだりですね。",
+          "ruby": [
+            {
+              "base": "左",
+              "reading": "ひだり"
+            }
+          ]
+        }
+      ],
+      "part": 3,
+      "scene": "快到目的地了，告知行进方法。"
+    },
+    {
+      "id": "unit4-d5",
+      "page": 218,
+      "title": "实用场景对话 乘出租车",
+      "lines": [
+        {
+          "speaker": "乘客",
+          "jp": "ここで止めてください。",
+          "zh": "请停在这里。",
+          "reading": "ここでとめてください。",
+          "ruby": [
+            {
+              "base": "止",
+              "reading": "と"
+            }
+          ]
+        },
+        {
+          "speaker": "司机",
+          "jp": "はい。ありがとうございます。1,890円です。",
+          "zh": "好的。谢谢。是1 890日元。",
+          "reading": "はい。ありがとうございます。せんはっぴゃくきゅうじゅうえんです。",
+          "ruby": [
+            {
+              "base": "1,890円",
+              "reading": "せんはっぴゃくきゅうじゅうえん"
+            }
+          ]
+        }
+      ],
+      "part": 4,
+      "scene": "到达目的地。停车，付费。"
+    },
+    {
+      "id": "unit4-d6",
+      "page": 221,
+      "title": "日本风情 体育运动",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": null,
+          "reading": null,
+          "ruby": [],
+          "zh": "相扑、剑术、柔道是起源于日本的体育运动。其中，相扑被称作日本的“国技（代表该国家的体育运动）”，近些年来颇受外国人的欢迎。棒球、橄榄球虽然是从外国传入日本的体育运动，但其球迷很多，在日本也很受欢迎。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 219,
+      "word": "顔",
+      "reading": "かお",
+      "pos": null,
+      "meaning": "脸",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "額／おでこ",
+      "reading": "ひたい／おでこ",
+      "pos": null,
+      "meaning": "额头",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "まゆ毛",
+      "reading": "まゆげ",
+      "pos": null,
+      "meaning": "眉毛",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "まつ毛",
+      "reading": "まつげ",
+      "pos": null,
+      "meaning": "睫毛",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "目",
+      "reading": "め",
+      "pos": null,
+      "meaning": "眼睛",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "鼻",
+      "reading": "はな",
+      "pos": null,
+      "meaning": "鼻子",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "耳",
+      "reading": "みみ",
+      "pos": null,
+      "meaning": "耳朵",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "頬",
+      "reading": "ほほ",
+      "pos": null,
+      "meaning": "面颊",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "歯",
+      "reading": "は",
+      "pos": null,
+      "meaning": "牙齿",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "口",
+      "reading": "くち",
+      "pos": null,
+      "meaning": "口，嘴",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "唇",
+      "reading": "くちびる",
+      "pos": null,
+      "meaning": "唇",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "舌",
+      "reading": "した",
+      "pos": null,
+      "meaning": "舌头",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "あご",
+      "reading": "あご",
+      "pos": null,
+      "meaning": "下颌",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "ひげ",
+      "reading": "ひげ",
+      "pos": null,
+      "meaning": "胡须",
+      "category": "顔"
+    },
+    {
+      "page": 219,
+      "word": "体",
+      "reading": "からだ",
+      "pos": null,
+      "meaning": "身体",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "頭",
+      "reading": "あたま",
+      "pos": null,
+      "meaning": "头",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "髪",
+      "reading": "かみ",
+      "pos": null,
+      "meaning": "头发",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "首",
+      "reading": "くび",
+      "pos": null,
+      "meaning": "脖子",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "肩",
+      "reading": "かた",
+      "pos": null,
+      "meaning": "肩",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "脇",
+      "reading": "わき",
+      "pos": null,
+      "meaning": "腋下",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "腕",
+      "reading": "うで",
+      "pos": null,
+      "meaning": "胳膊",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "ひじ",
+      "reading": "ひじ",
+      "pos": null,
+      "meaning": "肘",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "手首",
+      "reading": "てくび",
+      "pos": null,
+      "meaning": "手腕",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "手",
+      "reading": "て",
+      "pos": null,
+      "meaning": "手",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "手のひら",
+      "reading": "てのひら",
+      "pos": null,
+      "meaning": "手掌",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "指",
+      "reading": "ゆび",
+      "pos": null,
+      "meaning": "手指",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "爪",
+      "reading": "つめ",
+      "pos": null,
+      "meaning": "指甲",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "胸",
+      "reading": "むね",
+      "pos": null,
+      "meaning": "胸",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "腹／おなか",
+      "reading": "はら／おなか",
+      "pos": null,
+      "meaning": "腹",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "おへそ",
+      "reading": "おへそ",
+      "pos": null,
+      "meaning": "肚脐",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "脚",
+      "reading": "あし",
+      "pos": null,
+      "meaning": "腿",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "もも",
+      "reading": "もも",
+      "pos": null,
+      "meaning": "大腿",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "ひざ",
+      "reading": "ひざ",
+      "pos": null,
+      "meaning": "膝",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "ふくらはぎ",
+      "reading": "ふくらはぎ",
+      "pos": null,
+      "meaning": "小腿",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "足",
+      "reading": "あし",
+      "pos": null,
+      "meaning": "脚",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "足首",
+      "reading": "あしくび",
+      "pos": null,
+      "meaning": "脚腕",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "かかと",
+      "reading": "かかと",
+      "pos": null,
+      "meaning": "脚后跟",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "つま先",
+      "reading": "つまさき",
+      "pos": null,
+      "meaning": "脚尖",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "背中",
+      "reading": "せなか",
+      "pos": null,
+      "meaning": "后背",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "腰",
+      "reading": "こし",
+      "pos": null,
+      "meaning": "腰部",
+      "category": "体"
+    },
+    {
+      "page": 219,
+      "word": "尻",
+      "reading": "しり",
+      "pos": null,
+      "meaning": "臀部",
+      "category": "体"
+    },
+    {
+      "page": 220,
+      "word": "風邪を引く",
+      "reading": "かぜをひく",
+      "pos": null,
+      "meaning": "感冒",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "鼻水が出る",
+      "reading": "はなみずがでる",
+      "pos": null,
+      "meaning": "流鼻涕",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "咳が出る",
+      "reading": "せきがでる",
+      "pos": null,
+      "meaning": "咳嗽",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "くしゃみが出る",
+      "reading": "くしゃみがでる",
+      "pos": null,
+      "meaning": "打喷嚏",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "頭痛がする",
+      "reading": "ずつうがする",
+      "pos": null,
+      "meaning": "头疼",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "おなかが痛い",
+      "reading": "おなかがいたい",
+      "pos": null,
+      "meaning": "肚子疼",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "熱がある",
+      "reading": "ねつがある",
+      "pos": null,
+      "meaning": "发烧",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "腫れる",
+      "reading": "はれる",
+      "pos": null,
+      "meaning": "肿胀",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "骨折する",
+      "reading": "こっせつする",
+      "pos": null,
+      "meaning": "骨折",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "歯が痛い",
+      "reading": "はがいたい",
+      "pos": null,
+      "meaning": "牙疼",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "うがいをする",
+      "reading": "うがいをする",
+      "pos": null,
+      "meaning": "漱口",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "薬",
+      "reading": "くすり",
+      "pos": null,
+      "meaning": "药",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "塗り薬",
+      "reading": "ぬりぐすり",
+      "pos": null,
+      "meaning": "外敷药",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "目薬",
+      "reading": "めぐすり",
+      "pos": null,
+      "meaning": "眼药",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "漢方薬",
+      "reading": "かんぽうやく",
+      "pos": null,
+      "meaning": "中药",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "体温計",
+      "reading": "たいおんけい",
+      "pos": null,
+      "meaning": "体温计",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "健康保険証",
+      "reading": "けんこうほけんしょう",
+      "pos": null,
+      "meaning": "健康保险证明",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "けがをする",
+      "reading": "けがをする",
+      "pos": null,
+      "meaning": "受伤",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "病気になる",
+      "reading": "びょうきになる",
+      "pos": null,
+      "meaning": "生病",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "おなかを壊す",
+      "reading": "おなかをこわす",
+      "pos": null,
+      "meaning": "坏肚子",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "火傷をする",
+      "reading": "やけどをする",
+      "pos": null,
+      "meaning": "烧伤",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "寒気がする",
+      "reading": "さむけがする",
+      "pos": null,
+      "meaning": "打寒战",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "吐き気がする",
+      "reading": "はきけがする",
+      "pos": null,
+      "meaning": "想呕吐",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "めまいがする",
+      "reading": "めまいがする",
+      "pos": null,
+      "meaning": "头晕",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "のどが痛い",
+      "reading": "のどがいたい",
+      "pos": null,
+      "meaning": "嗓子痛",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "のどが渇く",
+      "reading": "のどがかわく",
+      "pos": null,
+      "meaning": "口渴",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 220,
+      "word": "食欲がない",
+      "reading": "しょくよくがない",
+      "pos": null,
+      "meaning": "没有食欲",
+      "category": "有关疾病的词语"
+    },
+    {
+      "page": 221,
+      "word": "国技",
+      "reading": "こくぎ",
+      "pos": null,
+      "meaning": "代表该国家的体育运动",
+      "category": "体育运动"
+    },
+    {
+      "page": 221,
+      "word": "剣道",
+      "reading": "けんどう",
+      "pos": null,
+      "meaning": "剑术",
+      "category": "体育运动"
+    },
+    {
+      "page": 221,
+      "word": "柔道",
+      "reading": "じゅうどう",
+      "pos": null,
+      "meaning": "柔道",
+      "category": "体育运动"
+    },
+    {
+      "page": 221,
+      "word": "野球",
+      "reading": "やきゅう",
+      "pos": null,
+      "meaning": "棒球",
+      "category": "体育运动"
+    },
+    {
+      "page": 221,
+      "word": "ラグビー",
+      "reading": "ラグビー",
+      "pos": null,
+      "meaning": "橄榄球",
+      "category": "体育运动"
+    },
+    {
+      "page": 221,
+      "word": "相撲",
+      "reading": "すもう",
+      "pos": null,
+      "meaning": "相扑",
+      "category": "体育运动"
+    }
+  ],
+  "grammar_ids": [],
+  "expression_ids": []
+}

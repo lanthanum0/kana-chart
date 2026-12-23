@@ -1,0 +1,696 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第16课 ホテルの 部屋は 広くて 明るいです",
+    "pdf_pages": [
+      207,
+      208,
+      209,
+      210,
+      211,
+      212
+    ],
+    "generated_at": "2026-12-23"
+  },
+  "dialogues": [
+    {
+      "id": "lesson16-d1",
+      "page": 207,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "ホテルの 部屋は 広くて 明るいです。",
+          "zh": "宾馆的房间又宽敞又明亮。",
+          "zh_source": "ai",
+          "reading": "ホテルの へやは ひろくて あかるいです。",
+          "ruby": [
+            {
+              "base": "部屋",
+              "reading": "へや"
+            },
+            {
+              "base": "広",
+              "reading": "ひろ"
+            },
+            {
+              "base": "明",
+              "reading": "あか"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "この コンピュータの 操作は 簡単で 便利です。",
+          "zh": "这台电脑的操作简单又方便。",
+          "zh_source": "ai",
+          "reading": "この コンピュータの そうさは かんたんで べんりです。",
+          "ruby": [
+            {
+              "base": "操作",
+              "reading": "そうさ"
+            },
+            {
+              "base": "簡単",
+              "reading": "かんたん"
+            },
+            {
+              "base": "便利",
+              "reading": "べんり"
+            }
+          ]
+        },
+        {
+          "speaker": "森さん",
+          "jp": "森さんは 車を 持って います。",
+          "zh": "森先生有车。",
+          "zh_source": "ai",
+          "reading": "もりさんは くるまを もって います。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "車",
+              "reading": "くるま"
+            },
+            {
+              "base": "持",
+              "reading": "も"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "3か月 パソコンを 練習しましたが、まだ あまり できません。",
+          "zh": "我练习电脑三个月了，但还不太会。",
+          "zh_source": "ai",
+          "reading": "さんかげつ パソコンを れんしゅうしましたが、まだ あまり できません。",
+          "ruby": [
+            {
+              "base": "練習",
+              "reading": "れんしゅう"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson16-d2",
+      "page": 207,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "森さんは どんな 人ですか。",
+          "zh": "森先生是怎样的人？",
+          "zh_source": "ai",
+          "reading": "もりさんは どんな ひとですか。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "背が 高くて 脚が 長くて、ハンサムな 人です。",
+          "zh": "个子高，腿长，是个英俊的人。",
+          "zh_source": "ai",
+          "reading": "せが たかくて あしが ながくて、ハンサムな ひとです。",
+          "ruby": [
+            {
+              "base": "背",
+              "reading": "せ"
+            },
+            {
+              "base": "高",
+              "reading": "たか"
+            },
+            {
+              "base": "脚",
+              "reading": "あし"
+            },
+            {
+              "base": "長",
+              "reading": "なが"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson16-d3",
+      "page": 207,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "日本は どうですか。",
+          "zh": "日本怎么样？",
+          "zh_source": "ai",
+          "reading": "にほんは どうですか。",
+          "ruby": [
+            {
+              "base": "日本",
+              "reading": "にほん"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "町が きれいで 安全ですが、物が 高いですね。",
+          "zh": "城市很漂亮，也很安全，不过东西很贵。",
+          "zh_source": "ai",
+          "reading": "まちが きれいで あんぜんですが、ものが たかいですね。",
+          "ruby": [
+            {
+              "base": "町",
+              "reading": "まち"
+            },
+            {
+              "base": "安全",
+              "reading": "あんぜん"
+            },
+            {
+              "base": "物",
+              "reading": "もの"
+            },
+            {
+              "base": "高",
+              "reading": "たか"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson16-d4",
+      "page": 207,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "スミスさんは 会社員ですか。",
+          "zh": "史密斯先生是公司职员吗？",
+          "zh_source": "ai",
+          "reading": "スミスさんは かいしゃいんですか。",
+          "ruby": [
+            {
+              "base": "会社員",
+              "reading": "かいしゃいん"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ。旅行会社の 社員で、営業部の 部長です。",
+          "zh": "是的。他是旅行社的职员，营业部部长。",
+          "zh_source": "ai",
+          "reading": "ええ。りょこうがいしゃの しゃいんで、えいぎょうぶの ぶちょうです。",
+          "ruby": [
+            {
+              "base": "旅行会社",
+              "reading": "りょこうがいしゃ"
+            },
+            {
+              "base": "社員",
+              "reading": "しゃいん"
+            },
+            {
+              "base": "営業部",
+              "reading": "えいぎょうぶ"
+            },
+            {
+              "base": "部長",
+              "reading": "ぶちょう"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson16-d5",
+      "page": 207,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "長島さんは どこに 住んで いますか。",
+          "zh": "长岛先生住在哪里？",
+          "zh_source": "ai",
+          "reading": "ながしまさんは どこに すんで いますか。",
+          "ruby": [
+            {
+              "base": "長島",
+              "reading": "ながしま"
+            },
+            {
+              "base": "住",
+              "reading": "す"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "家族と いっしょに 渋谷に 住んで います。",
+          "zh": "和家人一起住在涩谷。",
+          "zh_source": "ai",
+          "reading": "かぞくと いっしょに しぶやに すんで います。",
+          "ruby": [
+            {
+              "base": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "base": "渋谷",
+              "reading": "しぶや"
+            },
+            {
+              "base": "住",
+              "reading": "す"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson16-d6",
+      "page": 212,
+      "title": "应用课文 展示场",
+      "part": 1,
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "大きくて きれいな 建物ですね。",
+          "zh": "又大又漂亮的建筑物啊。",
+          "zh_source": "ai",
+          "reading": "おおきくて きれいな たてものですね。",
+          "ruby": [
+            {
+              "base": "大",
+              "reading": "おお"
+            },
+            {
+              "base": "建物",
+              "reading": "たてもの"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ええ。日本の 有名な 建築家の 設計で、最新の 展示場です。",
+          "zh": "是的。这是日本著名建筑师设计的最新展览馆。",
+          "zh_source": "ai",
+          "reading": "ええ。にほんの ゆうめいな けんちくかの せっけいで、さいしんの てんじじょうです。",
+          "ruby": [
+            {
+              "base": "日本",
+              "reading": "にほん"
+            },
+            {
+              "base": "有名",
+              "reading": "ゆうめい"
+            },
+            {
+              "base": "建築家",
+              "reading": "けんちくか"
+            },
+            {
+              "base": "設計",
+              "reading": "せっけい"
+            },
+            {
+              "base": "最新",
+              "reading": "さいしん"
+            },
+            {
+              "base": "展示場",
+              "reading": "てんじじょう"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "デザインが ユニークで、形が おもしろいですね。",
+          "zh": "设计很独特，形状也很有意思。",
+          "zh_source": "ai",
+          "reading": "デザインが ユニークで、かたちが おもしろいですね。",
+          "ruby": [
+            {
+              "base": "形",
+              "reading": "かたち"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "警備の 人が いろいろな 所に いますね。",
+          "zh": "保安人员在各个地方。",
+          "zh_source": "ai",
+          "reading": "けいびの ひとが いろいろな ところに いますね。",
+          "ruby": [
+            {
+              "base": "警備",
+              "reading": "けいび"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "所",
+              "reading": "ところ"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ここは 駅から 近くて、入場料も 安いです。たくさんの 人が 来ますから、警備が 厳重です。",
+          "zh": "这里离车站很近，入场费也便宜。因为会来很多人，所以警备很严密。",
+          "zh_source": "ai",
+          "reading": "ここは えきから ちかくて、にゅうじょうりょうも やすいです。たくさんの ひとが きますから、けいびが げんじゅうです。",
+          "ruby": [
+            {
+              "base": "駅",
+              "reading": "えき"
+            },
+            {
+              "base": "近",
+              "reading": "ちか"
+            },
+            {
+              "base": "入場料",
+              "reading": "にゅうじょうりょう"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            },
+            {
+              "base": "警備",
+              "reading": "けいび"
+            },
+            {
+              "base": "厳重",
+              "reading": "げんじゅう"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "あっ、李さん、IDカードは ありますか。",
+          "zh": "啊，李先生，有身份证件吗？",
+          "zh_source": "ai",
+          "reading": "あっ、りさん、アイディーカードは ありますか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "安心して ください。ちゃんと 持って います。（拿出身份证件）ほら。",
+          "zh": "请放心。我好好地带着呢。（拿出身份证件）你看。",
+          "zh_source": "ai",
+          "reading": "あんしんして ください。ちゃんと もって います。ほら。",
+          "ruby": [
+            {
+              "base": "安心",
+              "reading": "あんしん"
+            },
+            {
+              "base": "持",
+              "reading": "も"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "入り口は 狭いですが、中は とても 広いですね。",
+          "zh": "入口虽然狭窄，但里面非常宽敞。",
+          "zh_source": "ai",
+          "reading": "いりぐちは せまいですが、なかは とても ひろいですね。",
+          "ruby": [
+            {
+              "base": "入口",
+              "reading": "いりぐち"
+            },
+            {
+              "base": "狭",
+              "reading": "せま"
+            },
+            {
+              "base": "中",
+              "reading": "なか"
+            },
+            {
+              "base": "広",
+              "reading": "ひろ"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ええ。天井が 高くて、窓が 多くて、とても 明るいです。",
+          "zh": "是的。天花板很高，窗户很多，非常明亮。",
+          "zh_source": "ai",
+          "reading": "ええ。てんじょうが たかくて、まどが おおくて、とても あかるいです。",
+          "ruby": [
+            {
+              "base": "天井",
+              "reading": "てんじょう"
+            },
+            {
+              "base": "高",
+              "reading": "たか"
+            },
+            {
+              "base": "窓",
+              "reading": "まど"
+            },
+            {
+              "base": "多",
+              "reading": "おお"
+            },
+            {
+              "base": "明",
+              "reading": "あか"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "クリスマスツリーの 横に 赤くて 大きい 看板が ありますね。あれは 何ですか。",
+          "zh": "圣诞树旁边有一块又红又大的牌子。那是什么？",
+          "zh_source": "ai",
+          "reading": "クリスマスツリーの よこに あかくて おおきい かんばんが ありますね。あれは なんですか。",
+          "ruby": [
+            {
+              "base": "横",
+              "reading": "よこ"
+            },
+            {
+              "base": "赤",
+              "reading": "あか"
+            },
+            {
+              "base": "大",
+              "reading": "おお"
+            },
+            {
+              "base": "看板",
+              "reading": "かんばん"
+            },
+            {
+              "base": "何",
+              "reading": "なん"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ああ、あれは 航空会社の 広告ですよ。ずいぶん 派手ですね。",
+          "zh": "啊，那是航空公司的广告。相当花哨啊。",
+          "zh_source": "ai",
+          "reading": "ああ、あれは こうくうがいしゃの こうこくですよ。ずいぶん はでですね。",
+          "ruby": [
+            {
+              "base": "航空会社",
+              "reading": "こうくうがいしゃ"
+            },
+            {
+              "base": "広告",
+              "reading": "こうこく"
+            },
+            {
+              "base": "派手",
+              "reading": "はで"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "派手ですが、わたしは 嫌いじゃ ありませんよ。",
+          "zh": "虽然花哨，但我并不讨厌。",
+          "zh_source": "ai",
+          "reading": "はでですが、わたしは きらいじゃ ありませんよ。",
+          "ruby": [
+            {
+              "base": "嫌",
+              "reading": "きら"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 207,
+      "word": "明るい",
+      "reading": "あかるい",
+      "pos": null,
+      "meaning": "明亮",
+      "category": null
+    },
+    {
+      "page": 207,
+      "word": "持ちます",
+      "reading": "もちます",
+      "pos": null,
+      "meaning": "有，拥有",
+      "category": null
+    },
+    {
+      "page": 207,
+      "word": "まだ",
+      "reading": "まだ",
+      "pos": null,
+      "meaning": "还，尚",
+      "category": null
+    },
+    {
+      "page": 207,
+      "word": "旅行会社",
+      "reading": "りょこうがいしゃ",
+      "pos": null,
+      "meaning": "旅行社",
+      "category": null
+    },
+    {
+      "page": 207,
+      "word": "営業部",
+      "reading": "えいぎょうぶ",
+      "pos": null,
+      "meaning": "营业部",
+      "category": null
+    },
+    {
+      "page": 207,
+      "word": "住みます",
+      "reading": "すみます",
+      "pos": null,
+      "meaning": "住，居住",
+      "category": null
+    },
+    {
+      "page": 212,
+      "word": "デザイン",
+      "reading": "デザイン",
+      "pos": null,
+      "meaning": "设计",
+      "category": null
+    },
+    {
+      "page": 212,
+      "word": "ユニーク",
+      "reading": "ユニーク",
+      "pos": null,
+      "meaning": "独特",
+      "category": null
+    },
+    {
+      "page": 212,
+      "word": "厳重",
+      "reading": "げんじゅう",
+      "pos": null,
+      "meaning": "森严",
+      "category": null
+    },
+    {
+      "page": 212,
+      "word": "安心します",
+      "reading": "あんしんします",
+      "pos": null,
+      "meaning": "放心",
+      "category": null
+    },
+    {
+      "page": 212,
+      "word": "天井",
+      "reading": "てんじょう",
+      "pos": null,
+      "meaning": "天棚",
+      "category": null
+    },
+    {
+      "page": 212,
+      "word": "クリスマスツリー",
+      "reading": "クリスマスツリー",
+      "pos": null,
+      "meaning": "圣诞树",
+      "category": null
+    },
+    {
+      "page": 212,
+      "word": "横",
+      "reading": "よこ",
+      "pos": null,
+      "meaning": "旁边",
+      "category": null
+    },
+    {
+      "page": 212,
+      "word": "看板",
+      "reading": "かんばん",
+      "pos": null,
+      "meaning": "牌子",
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "lesson16-grammar",
+    "lesson16-grammar-2",
+    "1-2",
+    "lesson16-grammar-3",
+    "lesson16-grammar-4",
+    "lesson16-grammar-5"
+  ],
+  "expression_ids": [
+    "lesson16-expression",
+    "lesson16-expression-2",
+    "id",
+    "lesson16-expression-3",
+    "lesson16-expression-4",
+    "lesson16-expression-5",
+    "lesson16-expression-6",
+    "lesson16-expression-7"
+  ]
+}
