@@ -2429,7 +2429,7 @@
       ]
     },
     {
-      "id": "lesson16-expression",
+      "id": "se-ga-takakute",
       "page": 210,
       "title": "背が 高くて 脚が 長くて",
       "reading": null,
@@ -2444,7 +2444,7 @@
       ]
     },
     {
-      "id": "lesson16-expression-2",
+      "id": "nyujoryo",
       "page": 210,
       "title": "入場料",
       "reading": "にゅうじょうりょう",
@@ -2482,7 +2482,7 @@
       ]
     },
     {
-      "id": "lesson16-expression-3",
+      "id": "chanto",
       "page": 211,
       "title": "ちゃんと",
       "reading": null,
@@ -2501,7 +2501,7 @@
       ]
     },
     {
-      "id": "lesson16-expression-4",
+      "id": "hora",
       "page": 211,
       "title": "ほら",
       "reading": null,
@@ -2520,7 +2520,7 @@
       ]
     },
     {
-      "id": "lesson16-expression-5",
+      "id": "zuibun",
       "page": 211,
       "title": "ずいぶん",
       "reading": null,
@@ -2543,7 +2543,7 @@
       ]
     },
     {
-      "id": "lesson16-expression-6",
+      "id": "hade",
       "page": 211,
       "title": "派手",
       "reading": "はで",
@@ -2562,7 +2562,7 @@
       ]
     },
     {
-      "id": "lesson16-expression-7",
+      "id": "kirai-ja-arimasen",
       "page": 211,
       "title": "嫌いじゃ ありません",
       "reading": "きらいじゃ ありません",
@@ -2581,7 +2581,7 @@
       ]
     },
     {
-      "id": "lesson17-expression",
+      "id": "hoshii-nomimasenka",
       "page": 226,
       "title": "“欲しいです”和“飲みませんか” [愿望、希望和邀请]",
       "explanation": "“（あなたは）何が 欲しいですか（你想要什么？）”“何を 食べたいですか（你想吃什么？）”等直接询问他人的愿望、希望等的表达方式，可用于朋友之间、父母对孩子、学校的教师对学生等场合。但是，对方是长辈、上级时，这种说法会显得不太礼貌，因而对长辈、上级及不太熟的人说话时，应该像基本课文中那样，使用“どうですか”或“～ませんか”等。\n另外，别人邀请自己参加某一活动时，也可以用“～ましょう”回答。因为“～ましょう”有一起、共同做某事的含义，既可以用于提议，也可以用于对别人提议的回答。应用课文中小野的“行きましょう（去吧。）”就是一例。（☞本课“语法解释4”）",
@@ -2612,7 +2612,7 @@
       ]
     },
     {
-      "id": "lesson17-expression-2",
+      "id": "juu-ni",
       "page": 226,
       "title": "今年中に",
       "explanation": "第10课学习了表示整个范围的场所、时间的“～中”的用法（☞第10课“表达及词语讲解5”），应用课文中学习其后续助词“に”的用法。“～中に”表示该期间结束之前的意思。一般接在表示未来某一特定时间的词后，如“今日”“明日”“今週”“来週”“今年”等后面。“今日”“明日”“今年”后续“～中に”时，“～中に”读“～じゅうに”；“～週”“～月”后续“～中に”时，“～中に”读“～ちゅうに”。",
@@ -2639,7 +2639,7 @@
       ]
     },
     {
-      "id": "lesson17-expression-3",
+      "id": "zehi",
       "page": 226,
       "title": "ぜひ",
       "explanation": "表示“一定”“必定”等意思，后续“～たい”“～てください”“～ましょう”等，是表达强烈愿望、意志、提议的形式。",
@@ -2662,7 +2662,7 @@
       ]
     },
     {
-      "id": "lesson17-expression-4",
+      "id": "oshiruko",
       "page": 226,
       "title": "お汁粉",
       "explanation": "“お汁粉”是一种把小豆煮熟后，用糖调制而成的羹。有时里面放年糕一起煮了吃。",
@@ -2676,7 +2676,7 @@
       ]
     },
     {
-      "id": "lesson17-expression-5",
+      "id": "hatsumoude",
       "page": 227,
       "title": "初詣",
       "explanation": "日本过阳历新年。1月1日至3日称为“三が日”，有去神社、寺庙参拜的习俗，叫做“初詣”。殿宇前面设有投钱的箱子，一般先把钱投到箱子里面，然后合掌祈祷。祈祷的内容，有关于考试、结婚、恋爱、健康、工作等等，种类很多。人们往往从很远的地方赶到那些有名的神社、寺庙参拜。",
@@ -2690,7 +2690,7 @@
       ]
     },
     {
-      "id": "lesson18-expression",
+      "id": "koe-to-oto",
       "page": 236,
       "title": "声 和 音",
       "reading": "こえ／おと",
@@ -2714,7 +2714,7 @@
       ]
     },
     {
-      "id": "lesson18-expression-2",
+      "id": "matomete",
       "page": 236,
       "title": "まとめて",
       "reading": null,
@@ -2747,7 +2747,7 @@
       ]
     },
     {
-      "id": "lesson18-expression-3",
+      "id": "niaimasu",
       "page": 236,
       "title": "似合います",
       "reading": "にあいます",
@@ -2775,7 +2775,7 @@
       ]
     },
     {
-      "id": "lesson18-expression-4",
+      "id": "mamonaku-mou-sugu",
       "page": 236,
       "title": "間もなく 和 もう すぐ",
       "reading": "まもなく／もうすぐ",
@@ -2799,7 +2799,7 @@
       ]
     },
     {
-      "id": "lesson18-expression-5",
+      "id": "sarani-motto",
       "page": 237,
       "title": "さらに 和 もっと",
       "reading": "さらに／もっと",
@@ -2823,7 +2823,7 @@
       ]
     },
     {
-      "id": "lesson18-expression-6",
+      "id": "saa",
       "page": 237,
       "title": "さあ",
       "reading": null,
@@ -2865,7 +2865,7 @@
         "なければなりません",
         "ないと"
       ],
-      "id": "lesson19-expression",
+      "id": "nakereba-naito",
       "lessons": [
         "lesson19"
       ]
@@ -2887,7 +2887,7 @@
         "上級",
         "高級"
       ],
-      "id": "lesson19-expression-2",
+      "id": "shoshinsha-joukyuusha",
       "lessons": [
         "lesson19"
       ]
@@ -2911,7 +2911,7 @@
         "何度も",
         "何杯も"
       ],
-      "id": "lesson19-expression-3",
+      "id": "nandomo",
       "lessons": [
         "lesson19"
       ]
@@ -2934,7 +2934,7 @@
       "hit_words": [
         "だいぶ"
       ],
-      "id": "lesson19-expression-4",
+      "id": "daibu",
       "lessons": [
         "lesson19"
       ]
@@ -2953,7 +2953,7 @@
       "hit_words": [
         "大丈夫"
       ],
-      "id": "lesson19-expression-5",
+      "id": "daijoubu-desu",
       "lessons": [
         "lesson19"
       ]
@@ -2977,7 +2977,7 @@
         "写真を撮ることができます",
         "ことが できます"
       ],
-      "id": "lesson20-expression",
+      "id": "shashin-toru-koto-ga-dekimasu",
       "lessons": [
         "lesson20"
       ]
@@ -3000,7 +3000,7 @@
       "hit_words": [
         "みんなで"
       ],
-      "id": "lesson20-expression-2",
+      "id": "minnade",
       "lessons": [
         "lesson20"
       ]
@@ -3024,7 +3024,7 @@
         "趣味",
         "興味"
       ],
-      "id": "lesson20-expression-3",
+      "id": "shumi-to-kyoumi",
       "lessons": [
         "lesson20"
       ]
@@ -3047,7 +3047,7 @@
       "hit_words": [
         "ごちそうします"
       ],
-      "id": "lesson20-expression-4",
+      "id": "gochisou-shimasu",
       "lessons": [
         "lesson20"
       ]
@@ -3089,7 +3089,7 @@
         "この ほうが いい",
         "あの ほうが いい"
       ],
-      "id": "lesson21-expression",
+      "id": "sono-hou-ga-ii",
       "lessons": [
         "lesson21"
       ]
@@ -3103,7 +3103,7 @@
       "hit_words": [
         "連休"
       ],
-      "id": "lesson21-expression-2",
+      "id": "renkyu",
       "lessons": [
         "lesson21"
       ]
@@ -3117,7 +3117,7 @@
       "hit_words": [
         "何度か"
       ],
-      "id": "lesson21-expression-3",
+      "id": "nandoka",
       "lessons": [
         "lesson21"
       ]
@@ -3140,7 +3140,7 @@
       "hit_words": [
         "過ぎ"
       ],
-      "id": "lesson21-expression-4",
+      "id": "sugi",
       "lessons": [
         "lesson21"
       ]
@@ -3154,9 +3154,37 @@
       "hit_words": [
         "歌舞伎"
       ],
-      "id": "lesson21-expression-5",
+      "id": "kabuki",
       "lessons": [
         "lesson21"
+      ]
+    },
+    {
+      "id": "zangyou",
+      "title": "残業",
+      "reading": "ざんぎょう",
+      "explanation": "公司职员在工作时间以外工作，称为“残業(加班)”。以前一般以为日本的工薪人员无一例外地都要加班，但近年来一部分年轻人为了提高自己的生活质量，不仅不主动、积极地加班，甚至即使上司要求加班也予以拒绝。不过，与此同时，由于工作量大，上班时间内无法完成，所以不拿报酬在超出规定的加班时间后仍继续加班的人也为数不少。",
+      "examples": [],
+      "hit_words": [
+        "残業"
+      ],
+      "page": 247,
+      "lessons": [
+        "lesson19"
+      ]
+    },
+    {
+      "id": "ski",
+      "title": "スキー",
+      "reading": null,
+      "explanation": "日本地形南北狭长，全国多山，因此许多地方冬天积雪，具备享受滑雪、单板滑雪等冬季体育运动的条件。这样，城市里的人们也开车或乘坐滑雪旅游专车、火车等涌向滑雪场。应用课文中的“新潟县苗场滑雪场”从东京开车两个小时左右即可到达。\n\n滑雪场配备不同的滑道，滑雪技术水平不一的人可以尽情享受。山坡平缓的部分是面向初学者的滑道，山坡陡峭的部分是面向熟练者的滑道。有时，会发生初学者在不知情的情况下滑进熟练者的滑道，因而受伤的事故，因此应用课文中小野提醒小李注意。",
+      "examples": [],
+      "hit_words": [
+        "スキー"
+      ],
+      "page": 247,
+      "lessons": [
+        "lesson19"
       ]
     }
   ]

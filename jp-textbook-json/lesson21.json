@@ -842,18 +842,18 @@
     }
   ],
   "grammar_ids": [
-    "lesson21-grammar",
-    "lesson21-grammar-2",
-    "lesson21-grammar-3",
-    "lesson21-grammar-4",
-    "lesson21-grammar-5"
+    "ta-form",
+    "ta-koto-ga-arimasu",
+    "ta-atode",
+    "hou-ga-ii-ta",
+    "mashouka"
   ],
   "expression_ids": [
-    "lesson21-expression",
-    "lesson21-expression-2",
-    "lesson21-expression-3",
-    "lesson21-expression-4",
-    "lesson21-expression-5"
+    "sono-hou-ga-ii",
+    "renkyu",
+    "nandoka",
+    "sugi",
+    "kabuki"
   ],
   "readings": [
     {

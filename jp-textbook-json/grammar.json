@@ -2602,7 +2602,7 @@
       ]
     },
     {
-      "id": "lesson16-grammar",
+      "id": "i-adj-te",
       "page": 208,
       "title": "一类形 て 一类形",
       "structure": "一类形容词词干い→くて",
@@ -2626,7 +2626,7 @@
       ]
     },
     {
-      "id": "lesson16-grammar-2",
+      "id": "na-adj-de",
       "page": 208,
       "title": "二类形 で 二类形",
       "structure": "二类形容词+で",
@@ -2650,7 +2650,7 @@
       ]
     },
     {
-      "id": "1-2",
+      "id": "noun-de",
       "page": 208,
       "title": "名1で 名2",
       "structure": "名词1で 名词2",
@@ -2670,7 +2670,7 @@
       ]
     },
     {
-      "id": "lesson16-grammar-3",
+      "id": "te-iru-resultative",
       "page": 209,
       "title": "动て います②",
       "structure": "动词て形+います",
@@ -2700,7 +2700,7 @@
       ]
     },
     {
-      "id": "lesson16-grammar-4",
+      "id": "ga-adversative",
       "page": 209,
       "title": "小句が、小句",
       "structure": "小句が、小句",
@@ -2724,7 +2724,7 @@
       ]
     },
     {
-      "id": "lesson16-grammar-5",
+      "id": "mada-negative",
       "page": 209,
       "title": "まだ＋动（否定）",
       "structure": "まだ+动词否定形",
@@ -2749,7 +2749,7 @@
       ]
     },
     {
-      "id": "lesson17-grammar",
+      "id": "ga-hoshii",
       "page": 224,
       "title": "名が 欲しいです",
       "explanation": "表示愿望时，使用“[名词1]は [名词2]が 欲しいです”这一表达形式。“名词1”是愿望的主体，“名词2”表示愿望的对象。",
@@ -2777,7 +2777,7 @@
       ]
     },
     {
-      "id": "lesson17-grammar-2",
+      "id": "tai-form",
       "page": 224,
       "title": "名を 动たいです",
       "explanation": "表达相当于汉语“想～”的意思时，使用“[名词1]は [名词2]を ～たいです”。“名词1”是愿望的主体，“名词2”表示希望进行动作的对象。“たい”前接动词“ます形”去掉“ます”的形式。\n使用“欲しいです”或“～たいです”的时候，如果是陈述句，则第一人称“わたし”是主语。如句子是疑问句则第二人称“あなた”是主语。这两种情况的主语都可以从句子的前后关系中判断出来，因此常常省略。",
@@ -2838,7 +2838,7 @@
       ]
     },
     {
-      "id": "lesson17-grammar-3",
+      "id": "masen-ka",
       "page": 224,
       "title": "动ませんか",
       "explanation": "动词的否定形式“～ません”加上表示疑问的“か”，表面上是一种疑问形式，但其语法功能是表示提议。",
@@ -2866,7 +2866,7 @@
       ]
     },
     {
-      "id": "lesson17-grammar-4",
+      "id": "mashou",
       "page": 225,
       "title": "动ましょう",
       "explanation": "把动词“ます形”的“ます”换成“ましょう”，可表示提议。",
@@ -2894,7 +2894,7 @@
       ]
     },
     {
-      "id": "lesson17-grammar-5",
+      "id": "question-word-demo",
       "page": 225,
       "title": "疑问词＋でも",
       "explanation": "表示在任何情况下事态都相同时，使用“疑问词＋でも”。",
@@ -2924,7 +2924,7 @@
       ]
     },
     {
-      "id": "lesson17-grammar-6",
+      "id": "ne-softening",
       "page": 225,
       "title": "ね ② [缓和语气]",
       "explanation": "第4课我们学习了表示确认的“ね”（☞第4课“语法解释4”），“ね”也有舒缓自己的心情或想法并将之传达给对方的用法。",
@@ -2952,7 +2952,7 @@
       ]
     },
     {
-      "id": "lesson18-grammar",
+      "id": "i-adj-narimasu",
       "page": 234,
       "title": "一类形 なります",
       "structure": "一类形容词词尾い变成く＋なります",
@@ -2981,7 +2981,7 @@
       ]
     },
     {
-      "id": "lesson18-grammar-2",
+      "id": "i-adj-shimasu",
       "page": 234,
       "title": "一类形 します",
       "structure": "一类形容词词尾い变成く＋します",
@@ -3005,7 +3005,7 @@
       ]
     },
     {
-      "id": "lesson18-grammar-3",
+      "id": "ni-narimasu",
       "page": 234,
       "title": "二类形/名 に なります",
       "structure": "二类形容词/名词＋に なります",
@@ -3034,7 +3034,7 @@
       ]
     },
     {
-      "id": "lesson18-grammar-4",
+      "id": "ni-shimasu",
       "page": 235,
       "title": "二类形/名 に します",
       "structure": "二类形容词/名词＋に します",
@@ -3063,7 +3063,7 @@
       ]
     },
     {
-      "id": "lesson18-grammar-5",
+      "id": "hou-ga-ii-adj",
       "page": 235,
       "title": "一类形/二类形 ほうが いいです",
       "structure": "一类形容词＋ほうが いいです；二类形容词＋な＋ほうが いいです",
@@ -3095,7 +3095,7 @@
       ]
     },
     {
-      "id": "lesson18-grammar-6",
+      "id": "transitive-intransitive",
       "page": 235,
       "title": "自动词和他动词",
       "structure": "自动词＋が；他动词＋を",
@@ -3139,7 +3139,7 @@
       "hit_words": [
         "ない"
       ],
-      "id": "lesson19-grammar",
+      "id": "nai-form",
       "lessons": [
         "lesson19"
       ]
@@ -3168,7 +3168,7 @@
         "ないで ください",
         "ないでください"
       ],
-      "id": "lesson19-grammar-2",
+      "id": "naide-kudasai",
       "lessons": [
         "lesson19"
       ]
@@ -3199,7 +3199,7 @@
         "ないと いけません",
         "ないといけません"
       ],
-      "id": "lesson19-grammar-3",
+      "id": "nakereba-narimasen",
       "lessons": [
         "lesson19"
       ]
@@ -3228,7 +3228,7 @@
         "なくても いいです",
         "なくてもいいです"
       ],
-      "id": "lesson19-grammar-4",
+      "id": "nakutemo-ii",
       "lessons": [
         "lesson19"
       ]
@@ -3276,7 +3276,7 @@
       "hit_words": [
         "が"
       ],
-      "id": "lesson19-grammar-5",
+      "id": "ga-new-info",
       "lessons": [
         "lesson19"
       ]
@@ -3292,7 +3292,7 @@
         "基本形",
         "ます形"
       ],
-      "id": "lesson20-grammar",
+      "id": "dictionary-form",
       "lessons": [
         "lesson20"
       ]
@@ -3322,7 +3322,7 @@
         "できます",
         "できません"
       ],
-      "id": "lesson20-grammar-2",
+      "id": "koto-ga-dekimasu",
       "lessons": [
         "lesson20"
       ]
@@ -3350,7 +3350,7 @@
       "hit_words": [
         "ことです"
       ],
-      "id": "lesson20-grammar-3",
+      "id": "koto-desu",
       "lessons": [
         "lesson20"
       ]
@@ -3378,7 +3378,7 @@
       "hit_words": [
         "前に"
       ],
-      "id": "lesson20-grammar-4",
+      "id": "mae-ni",
       "lessons": [
         "lesson20"
       ]
@@ -3414,7 +3414,7 @@
         "だれか",
         "何か"
       ],
-      "id": "lesson20-grammar-5",
+      "id": "question-word-ka",
       "lessons": [
         "lesson20"
       ]
@@ -3442,7 +3442,7 @@
       "hit_words": [
         "よね"
       ],
-      "id": "lesson20-grammar-6",
+      "id": "yone",
       "lessons": [
         "lesson20"
       ]
@@ -3515,7 +3515,7 @@
         "た形",
         "て形"
       ],
-      "id": "lesson21-grammar",
+      "id": "ta-form",
       "lessons": [
         "lesson21"
       ]
@@ -3550,7 +3550,7 @@
         "一度も",
         "ことが ありますか"
       ],
-      "id": "lesson21-grammar-2",
+      "id": "ta-koto-ga-arimasu",
       "lessons": [
         "lesson21"
       ]
@@ -3579,7 +3579,7 @@
         "た 後で",
         "の 後で"
       ],
-      "id": "lesson21-grammar-3",
+      "id": "ta-atode",
       "lessons": [
         "lesson21"
       ]
@@ -3608,7 +3608,7 @@
         "た ほうが いい",
         "ない ほうが いい"
       ],
-      "id": "lesson21-grammar-4",
+      "id": "hou-ga-ii-ta",
       "lessons": [
         "lesson21"
       ]
@@ -3644,7 +3644,7 @@
       "hit_words": [
         "ましょうか"
       ],
-      "id": "lesson21-grammar-5",
+      "id": "mashouka",
       "lessons": [
         "lesson21"
       ]

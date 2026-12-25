@@ -558,7 +558,424 @@
       ]
     }
   ],
-  "words": [],
+  "words": [
+    {
+      "word": "荷物",
+      "reading": "にもつ",
+      "pos": "名",
+      "meaning": "包裹",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "はがき",
+      "reading": "はがき",
+      "pos": "名",
+      "meaning": "明信片",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "切手",
+      "reading": "きって",
+      "pos": "名",
+      "meaning": "邮票",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "引き出し",
+      "reading": "ひきだし",
+      "pos": "名",
+      "meaning": "抽屉",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "アルバム",
+      "reading": "アルバム",
+      "pos": "名",
+      "meaning": "相册",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "タバコ",
+      "reading": "タバコ",
+      "pos": "名",
+      "meaning": "烟，烟草",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "漫画",
+      "reading": "まんが",
+      "pos": "名",
+      "meaning": "漫画",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "ガレージ",
+      "reading": "ガレージ",
+      "pos": "名",
+      "meaning": "车库，汽车房",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "修理",
+      "reading": "しゅうり",
+      "pos": "名",
+      "meaning": "修理",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "居酒屋",
+      "reading": "いざかや",
+      "pos": "名",
+      "meaning": "酒馆",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "生ビール",
+      "reading": "なまビール",
+      "pos": "名",
+      "meaning": "生啤",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "焼き鳥",
+      "reading": "やきとり",
+      "pos": "名",
+      "meaning": "烤鸡肉串",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "唐揚げ",
+      "reading": "からあげ",
+      "pos": "名",
+      "meaning": "炸鸡，油炸食品",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "肉じゃが",
+      "reading": "にくじゃが",
+      "pos": "名",
+      "meaning": "土豆炖肉",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "ボーリング",
+      "reading": "ボーリング",
+      "pos": "名",
+      "meaning": "保龄球",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "髪",
+      "reading": "かみ",
+      "pos": "名",
+      "meaning": "头发",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "象",
+      "reading": "ぞう",
+      "pos": "名",
+      "meaning": "象，大象",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "昼",
+      "reading": "ひる",
+      "pos": "名",
+      "meaning": "白天，中午",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "ほか",
+      "reading": "ほか",
+      "pos": "名",
+      "meaning": "另外，其他",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "かかります",
+      "reading": "かかります",
+      "pos": "动1",
+      "meaning": "花费（时间，金钱）",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "咲きます",
+      "reading": "さきます",
+      "pos": "动1",
+      "meaning": "花开",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "泳ぎます",
+      "reading": "およぎます",
+      "pos": "动1",
+      "meaning": "游泳",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "遊びます",
+      "reading": "あそびます",
+      "pos": "动1",
+      "meaning": "玩，玩耍",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "吸います",
+      "reading": "すいます",
+      "pos": "动1",
+      "meaning": "吸（烟）",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "切ります",
+      "reading": "きります",
+      "pos": "动1",
+      "meaning": "剪，切，割",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "だいたい",
+      "reading": "だいたい",
+      "pos": "副",
+      "meaning": "大约，大概，大体",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "とりあえず",
+      "reading": "とりあえず",
+      "pos": "副",
+      "meaning": "暂时",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "どのぐらい／どれぐらい",
+      "reading": "どのぐらい／どれぐらい",
+      "pos": null,
+      "meaning": "多久，多少钱",
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～冊",
+      "reading": "さつ",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～枚",
+      "reading": "まい",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～杯",
+      "reading": "はい",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～個",
+      "reading": "こ",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～本",
+      "reading": "ほん",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～匹",
+      "reading": "ひき",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～着",
+      "reading": "ちゃく",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～足",
+      "reading": "そく",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～袋",
+      "reading": "ふくろ",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～皿",
+      "reading": "さら",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～頭",
+      "reading": "とう",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～羽",
+      "reading": "わ",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～番",
+      "reading": "ばん",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～つ",
+      "reading": "つ",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～回",
+      "reading": "かい",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～人",
+      "reading": "にん",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～台",
+      "reading": "だい",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～度",
+      "reading": "ど",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～キロメートル",
+      "reading": "キロメートル",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～里",
+      "reading": "り",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～時間",
+      "reading": "じかん",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～週間",
+      "reading": "しゅうかん",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～か月",
+      "reading": "かげつ",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    },
+    {
+      "word": "～たち",
+      "reading": "たち",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 186
+    }
+  ],
   "grammar_ids": [
     "quantity-counter",
     "duration-quantity",

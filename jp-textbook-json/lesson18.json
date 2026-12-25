@@ -750,21 +750,21 @@
     }
   ],
   "grammar_ids": [
-    "lesson18-grammar",
-    "lesson18-grammar-2",
-    "lesson18-grammar-3",
-    "lesson18-grammar-4",
-    "lesson18-grammar-5",
-    "lesson18-grammar-6"
+    "i-adj-narimasu",
+    "i-adj-shimasu",
+    "ni-narimasu",
+    "ni-shimasu",
+    "hou-ga-ii-adj",
+    "transitive-intransitive"
   ],
   "expression_ids": [
-    "lesson18-expression",
-    "lesson18-expression-2",
+    "koe-to-oto",
+    "matomete",
     "3",
-    "lesson18-expression-3",
-    "lesson18-expression-4",
-    "lesson18-expression-5",
-    "lesson18-expression-6"
+    "niaimasu",
+    "mamonaku-mou-sugu",
+    "sarani-motto",
+    "saa"
   ],
   "readings": [
     {

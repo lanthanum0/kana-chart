@@ -1328,18 +1328,18 @@
     }
   ],
   "grammar_ids": [
-    "lesson20-grammar",
-    "lesson20-grammar-2",
-    "lesson20-grammar-3",
-    "lesson20-grammar-4",
-    "lesson20-grammar-5",
-    "lesson20-grammar-6"
+    "dictionary-form",
+    "koto-ga-dekimasu",
+    "koto-desu",
+    "mae-ni",
+    "question-word-ka",
+    "yone"
   ],
   "expression_ids": [
-    "lesson20-expression",
-    "lesson20-expression-2",
-    "lesson20-expression-3",
-    "lesson20-expression-4"
+    "shashin-toru-koto-ga-dekimasu",
+    "minnade",
+    "shumi-to-kyoumi",
+    "gochisou-shimasu"
   ],
   "readings": [
     {

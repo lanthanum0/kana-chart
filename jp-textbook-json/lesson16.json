@@ -8,7 +8,8 @@
       209,
       210,
       211,
-      212
+      212,
+      216
     ],
     "generated_at": "2026-12-23"
   },
@@ -563,134 +564,614 @@
   ],
   "words": [
     {
-      "page": 207,
-      "word": "明るい",
-      "reading": "あかるい",
-      "pos": null,
-      "meaning": "明亮",
-      "category": null
+      "word": "操作",
+      "reading": "そうさ",
+      "pos": "名",
+      "meaning": "操作，操纵",
+      "category": null,
+      "page": 216
     },
     {
-      "page": 207,
-      "word": "持ちます",
-      "reading": "もちます",
-      "pos": null,
-      "meaning": "有，拥有",
-      "category": null
+      "word": "機械",
+      "reading": "きかい",
+      "pos": "名",
+      "meaning": "机械，机器",
+      "category": null,
+      "page": 216
     },
     {
-      "page": 207,
-      "word": "まだ",
-      "reading": "まだ",
-      "pos": null,
-      "meaning": "还，尚",
-      "category": null
-    },
-    {
-      "page": 207,
       "word": "旅行会社",
       "reading": "りょこうがいしゃ",
-      "pos": null,
+      "pos": "名",
       "meaning": "旅行社",
-      "category": null
+      "category": null,
+      "page": 216
     },
     {
-      "page": 207,
+      "word": "航空会社",
+      "reading": "こうくうがいしゃ",
+      "pos": "名",
+      "meaning": "航空公司",
+      "category": null,
+      "page": 216
+    },
+    {
       "word": "営業部",
       "reading": "えいぎょうぶ",
-      "pos": null,
+      "pos": "名",
       "meaning": "营业部",
-      "category": null
+      "category": null,
+      "page": 216
     },
     {
-      "page": 207,
-      "word": "住みます",
-      "reading": "すみます",
-      "pos": null,
-      "meaning": "住，居住",
-      "category": null
+      "word": "IT産業",
+      "reading": "アイティーさんぎょう",
+      "pos": "名",
+      "meaning": "IT产业，信息技术产业",
+      "category": null,
+      "page": 216
     },
     {
-      "page": 212,
+      "word": "製品",
+      "reading": "せいひん",
+      "pos": "名",
+      "meaning": "产品",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "建築家",
+      "reading": "けんちくか",
+      "pos": "名",
+      "meaning": "建筑师",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "設計",
+      "reading": "せっけい",
+      "pos": "名",
+      "meaning": "设计",
+      "category": null,
+      "page": 216
+    },
+    {
       "word": "デザイン",
       "reading": "デザイン",
-      "pos": null,
-      "meaning": "设计",
-      "category": null
+      "pos": "名",
+      "meaning": "设计（图），（制作）图案",
+      "category": null,
+      "page": 216
     },
     {
-      "page": 212,
-      "word": "ユニーク",
-      "reading": "ユニーク",
-      "pos": null,
-      "meaning": "独特",
-      "category": null
+      "word": "形",
+      "reading": "かたち",
+      "pos": "名",
+      "meaning": "造型，形状，形式",
+      "category": null,
+      "page": 216
     },
     {
-      "page": 212,
-      "word": "厳重",
-      "reading": "げんじゅう",
-      "pos": null,
-      "meaning": "森严",
-      "category": null
+      "word": "最新",
+      "reading": "さいしん",
+      "pos": "名",
+      "meaning": "最新",
+      "category": null,
+      "page": 216
     },
     {
-      "page": 212,
-      "word": "安心します",
-      "reading": "あんしんします",
-      "pos": null,
-      "meaning": "放心",
-      "category": null
+      "word": "ネクタイ",
+      "reading": "ネクタイ",
+      "pos": "名",
+      "meaning": "领带",
+      "category": null,
+      "page": 216
     },
     {
-      "page": 212,
-      "word": "天井",
-      "reading": "てんじょう",
-      "pos": null,
-      "meaning": "天棚",
-      "category": null
+      "word": "財布",
+      "reading": "さいふ",
+      "pos": "名",
+      "meaning": "钱包",
+      "category": null,
+      "page": 216
     },
     {
-      "page": 212,
-      "word": "クリスマスツリー",
-      "reading": "クリスマスツリー",
-      "pos": null,
-      "meaning": "圣诞树",
-      "category": null
+      "word": "革",
+      "reading": "かわ",
+      "pos": "名",
+      "meaning": "革，皮革",
+      "category": null,
+      "page": 216
     },
     {
-      "page": 212,
-      "word": "横",
-      "reading": "よこ",
-      "pos": null,
-      "meaning": "旁边",
-      "category": null
+      "word": "布",
+      "reading": "ぬの",
+      "pos": "名",
+      "meaning": "布，布匹",
+      "category": null,
+      "page": 216
     },
     {
-      "page": 212,
+      "word": "水筒",
+      "reading": "すいとう",
+      "pos": "名",
+      "meaning": "水壶，水筒",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "緑",
+      "reading": "みどり",
+      "pos": "名",
+      "meaning": "绿，绿色",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "足",
+      "reading": "あし",
+      "pos": "名",
+      "meaning": "脚",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "指",
+      "reading": "ゆび",
+      "pos": "名",
+      "meaning": "手指，指头",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "目",
+      "reading": "め",
+      "pos": "名",
+      "meaning": "眼，眼睛",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "鼻",
+      "reading": "はな",
+      "pos": "名",
+      "meaning": "鼻，鼻子",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "顔",
+      "reading": "かお",
+      "pos": "名",
+      "meaning": "脸，颜面",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "頭",
+      "reading": "あたま",
+      "pos": "名",
+      "meaning": "头，头脑",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "IDカード",
+      "reading": "アイディーカード",
+      "pos": "名",
+      "meaning": "身份证件",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "間違い",
+      "reading": "まちがい",
+      "pos": "名",
+      "meaning": "错误，失误",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "問題",
+      "reading": "もんだい",
+      "pos": "名",
+      "meaning": "问题",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "広告",
+      "reading": "こうこく",
+      "pos": "名",
+      "meaning": "广告",
+      "category": null,
+      "page": 216
+    },
+    {
       "word": "看板",
       "reading": "かんばん",
-      "pos": null,
+      "pos": "名",
       "meaning": "牌子",
-      "category": null
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "展示場",
+      "reading": "てんじじょう",
+      "pos": "名",
+      "meaning": "展览会场",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "入場料",
+      "reading": "にゅうじょうりょう",
+      "pos": "名",
+      "meaning": "门票，进场费",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "サービス",
+      "reading": "サービス",
+      "pos": "名",
+      "meaning": "服务",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "天井",
+      "reading": "てんじょう",
+      "pos": "名",
+      "meaning": "天棚",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "警備",
+      "reading": "けいび",
+      "pos": "名",
+      "meaning": "戒备，警备",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "クリスマスツリー",
+      "reading": "クリスマスツリー",
+      "pos": "名",
+      "meaning": "圣诞树",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "オーストラリア人",
+      "reading": "オーストラリアじん",
+      "pos": "名",
+      "meaning": "澳大利亚人",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "皆さん",
+      "reading": "みなさん",
+      "pos": "名",
+      "meaning": "大家，诸位",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "子",
+      "reading": "こ",
+      "pos": "名",
+      "meaning": "孩子",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "横",
+      "reading": "よこ",
+      "pos": "名",
+      "meaning": "旁边，侧面",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "持ちます",
+      "reading": "もちます",
+      "pos": "动1",
+      "meaning": "有，拥有，持有",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "住みます",
+      "reading": "すみます",
+      "pos": "动1",
+      "meaning": "住，居住",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "知ります",
+      "reading": "しります",
+      "pos": "动1",
+      "meaning": "认识，知道，了解",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "直します",
+      "reading": "なおします",
+      "pos": "动1",
+      "meaning": "改，修改，改正",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "片づけます",
+      "reading": "かたづけます",
+      "pos": "动2",
+      "meaning": "收拾，整理",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "練習します",
+      "reading": "れんしゅうします",
+      "pos": "动3",
+      "meaning": "练习",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "結婚します",
+      "reading": "けっこんします",
+      "pos": "动3",
+      "meaning": "结婚",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "安心します",
+      "reading": "あんしんします",
+      "pos": "动3",
+      "meaning": "安心，放心",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "明るい",
+      "reading": "あかるい",
+      "pos": "形1",
+      "meaning": "明亮，开朗",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "長い",
+      "reading": "ながい",
+      "pos": "形1",
+      "meaning": "长，长久，长远",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "短い",
+      "reading": "みじかい",
+      "pos": "形1",
+      "meaning": "短，短暂",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "軽い",
+      "reading": "かるい",
+      "pos": "形1",
+      "meaning": "轻巧，轻，轻松，轻微",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "優しい",
+      "reading": "やさしい",
+      "pos": "形1",
+      "meaning": "和蔼，温和，体贴",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "細い",
+      "reading": "ほそい",
+      "pos": "形1",
+      "meaning": "小，细长，纤细",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "太い",
+      "reading": "ふとい",
+      "pos": "形1",
+      "meaning": "粗，胖",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "黒い",
+      "reading": "くろい",
+      "pos": "形1",
+      "meaning": "黑，黑色",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "ユニーク",
+      "reading": "ユニーク",
+      "pos": "形2",
+      "meaning": "独特",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "安全",
+      "reading": "あんぜん",
+      "pos": "形2",
+      "meaning": "安全",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "派手",
+      "reading": "はで",
+      "pos": "形2",
+      "meaning": "耀眼，花哨",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "地味",
+      "reading": "じみ",
+      "pos": "形2",
+      "meaning": "朴素，质朴",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "厳重",
+      "reading": "げんじゅう",
+      "pos": "形2",
+      "meaning": "森严；严格",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "まじめ",
+      "reading": "まじめ",
+      "pos": "形2",
+      "meaning": "认真；严肃",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "大切",
+      "reading": "たいせつ",
+      "pos": "形2",
+      "meaning": "重要，珍贵",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "複雑",
+      "reading": "ふくざつ",
+      "pos": "形2",
+      "meaning": "复杂，繁杂",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "ちゃんと",
+      "reading": "ちゃんと",
+      "pos": "副",
+      "meaning": "好好地，的确，完全",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "まだ",
+      "reading": "まだ",
+      "pos": "副",
+      "meaning": "还，尚",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "すぐ",
+      "reading": "すぐ",
+      "pos": "副",
+      "meaning": "马上，立即",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "ずいぶん",
+      "reading": "ずいぶん",
+      "pos": "副",
+      "meaning": "相当，非常，很",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "ほら",
+      "reading": "ほら",
+      "pos": "感叹词",
+      "meaning": "你看，瞧，喂",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "日中電気",
+      "reading": "にっちゅうでんき",
+      "pos": "专",
+      "meaning": "日中电器",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "頭がいい",
+      "reading": "あたまがいい",
+      "pos": null,
+      "meaning": "脑子好，聪明",
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "～製",
+      "reading": "せい",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "～料",
+      "reading": "りょう",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "～費",
+      "reading": "ひ",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 216
+    },
+    {
+      "word": "～代",
+      "reading": "だい",
+      "pos": null,
+      "meaning": null,
+      "category": null,
+      "page": 216
     }
   ],
   "grammar_ids": [
-    "lesson16-grammar",
-    "lesson16-grammar-2",
-    "1-2",
-    "lesson16-grammar-3",
-    "lesson16-grammar-4",
-    "lesson16-grammar-5"
+    "i-adj-te",
+    "na-adj-de",
+    "noun-de",
+    "te-iru-resultative",
+    "ga-adversative",
+    "mada-negative"
   ],
   "expression_ids": [
-    "lesson16-expression",
-    "lesson16-expression-2",
+    "se-ga-takakute",
+    "nyujoryo",
     "id",
-    "lesson16-expression-3",
-    "lesson16-expression-4",
-    "lesson16-expression-5",
-    "lesson16-expression-6",
-    "lesson16-expression-7"
+    "chanto",
+    "hora",
+    "zuibun",
+    "hade",
+    "kirai-ja-arimasen"
   ]
 }

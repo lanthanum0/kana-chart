@@ -600,60 +600,428 @@
   ],
   "words": [
     {
-      "page": 187,
-      "word": "買い物します",
-      "reading": "かいものします",
-      "pos": "动3",
-      "meaning": "买东西",
-      "category": null
-    },
-    {
-      "page": 187,
-      "word": "出ます",
-      "reading": "でます",
-      "pos": "动2",
-      "meaning": "离开",
-      "category": null
-    },
-    {
-      "page": 187,
-      "word": "それから",
-      "reading": "それから",
-      "pos": "副",
-      "meaning": "然后",
-      "category": null
-    },
-    {
-      "page": 187,
-      "word": "出かけます",
-      "reading": "でかけます",
-      "pos": "动2",
-      "meaning": "外出",
-      "category": null
-    },
-    {
-      "page": 187,
       "word": "船便",
       "reading": "ふなびん",
       "pos": "名",
       "meaning": "海运",
-      "category": null
+      "category": null,
+      "page": 196
     },
     {
-      "page": 187,
+      "word": "書類",
+      "reading": "しょるい",
+      "pos": "名",
+      "meaning": "文件，文稿",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "原稿",
+      "reading": "げんこう",
+      "pos": "名",
+      "meaning": "稿子，原稿",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "記事",
+      "reading": "きじ",
+      "pos": "名",
+      "meaning": "报道",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "メモ",
+      "reading": "メモ",
+      "pos": "名",
+      "meaning": "记录",
+      "category": null,
+      "page": 196
+    },
+    {
       "word": "駅前",
       "reading": "えきまえ",
       "pos": "名",
       "meaning": "车站一带",
-      "category": null
+      "category": null,
+      "page": 196
     },
     {
-      "page": 187,
+      "word": "橋",
+      "reading": "はし",
+      "pos": "名",
+      "meaning": "桥，桥梁",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "角",
+      "reading": "かど",
+      "pos": "名",
+      "meaning": "拐角",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "横断歩道",
+      "reading": "おうだんほどう",
+      "pos": "名",
+      "meaning": "人行横道",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "右",
+      "reading": "みぎ",
+      "pos": "名",
+      "meaning": "右，右边",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "左",
+      "reading": "ひだり",
+      "pos": "名",
+      "meaning": "左，左边",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "交差点",
+      "reading": "こうさてん",
+      "pos": "名",
+      "meaning": "十字路口",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "道",
+      "reading": "みち",
+      "pos": "名",
+      "meaning": "路，道路",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "ドア",
+      "reading": "ドア",
+      "pos": "名",
+      "meaning": "门",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "電気",
+      "reading": "でんき",
+      "pos": "名",
+      "meaning": "电，电力",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "太極拳",
+      "reading": "たいきょくけん",
+      "pos": "名",
+      "meaning": "太极拳",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "朝ご飯",
+      "reading": "あさごはん",
+      "pos": "名",
+      "meaning": "早饭",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "晩ご飯",
+      "reading": "ばんごはん",
+      "pos": "名",
+      "meaning": "晚饭",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "バーベキュー",
+      "reading": "バーベキュー",
+      "pos": "名",
+      "meaning": "户外烧烤",
+      "category": null,
+      "page": 196
+    },
+    {
       "word": "通ります",
       "reading": "とおります",
       "pos": "动1",
       "meaning": "通过，经过",
-      "category": null
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "急ぎます",
+      "reading": "いそぎます",
+      "pos": "动1",
+      "meaning": "急，匆忙",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "飛びます",
+      "reading": "とびます",
+      "pos": "动1",
+      "meaning": "飞，飞行",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "死にます",
+      "reading": "しにます",
+      "pos": "动1",
+      "meaning": "死，死亡",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "待ちます",
+      "reading": "まちます",
+      "pos": "动1",
+      "meaning": "等待，等候",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "売ります",
+      "reading": "うります",
+      "pos": "动1",
+      "meaning": "卖，销售",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "話します",
+      "reading": "はなします",
+      "pos": "动1",
+      "meaning": "说话，说",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "渡ります",
+      "reading": "わたります",
+      "pos": "动1",
+      "meaning": "过（桥，河），穿过（马路）",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "下ろします",
+      "reading": "おろします",
+      "pos": "动1",
+      "meaning": "取，卸货",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "選びます",
+      "reading": "えらびます",
+      "pos": "动1",
+      "meaning": "挑选，选择",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "消します",
+      "reading": "けします",
+      "pos": "动1",
+      "meaning": "关（灯），消除，去除",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "歩きます",
+      "reading": "あるきます",
+      "pos": "动1",
+      "meaning": "步行，行走",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "曲がります",
+      "reading": "まがります",
+      "pos": "动1",
+      "meaning": "拐弯，曲折",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "洗います",
+      "reading": "あらいます",
+      "pos": "动1",
+      "meaning": "洗，洗涤",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "出ます",
+      "reading": "でます",
+      "pos": "动2",
+      "meaning": "离开",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "出かけます",
+      "reading": "でかけます",
+      "pos": "动2",
+      "meaning": "外出，出门",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "開けます",
+      "reading": "あけます",
+      "pos": "动2",
+      "meaning": "开，打开，开启",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "過ぎます",
+      "reading": "すぎます",
+      "pos": "动2",
+      "meaning": "过",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "見せます",
+      "reading": "みせます",
+      "pos": "动2",
+      "meaning": "给～看；出示",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "つけます",
+      "reading": "つけます",
+      "pos": "动2",
+      "meaning": "开（灯）",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "降ります",
+      "reading": "おります",
+      "pos": "动2",
+      "meaning": "下（车，山）",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "買い物します",
+      "reading": "かいものします",
+      "pos": "动3",
+      "meaning": "买东西",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "卒業します",
+      "reading": "そつぎょうします",
+      "pos": "动3",
+      "meaning": "毕业",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "食事します",
+      "reading": "しょくじします",
+      "pos": "动3",
+      "meaning": "吃饭，用餐",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "整理します",
+      "reading": "せいりします",
+      "pos": "动3",
+      "meaning": "整理",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "コピーします",
+      "reading": "コピーします",
+      "pos": "动3",
+      "meaning": "复印",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "暗い",
+      "reading": "くらい",
+      "pos": "形1",
+      "meaning": "黑暗，昏暗",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "大変",
+      "reading": "たいへん",
+      "pos": "形2",
+      "meaning": "够受的，不得了",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "なかなか",
+      "reading": "なかなか",
+      "pos": "副",
+      "meaning": "相当，很，非常",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "こう",
+      "reading": "こう",
+      "pos": "副",
+      "meaning": "这样，如此",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "そう／ああ",
+      "reading": "そう／ああ",
+      "pos": "副",
+      "meaning": "那样",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "後で",
+      "reading": "あとで",
+      "pos": "副",
+      "meaning": "过会儿",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "それから",
+      "reading": "それから",
+      "pos": "接",
+      "meaning": "然后；另外",
+      "category": null,
+      "page": 196
+    },
+    {
+      "word": "すみませんが",
+      "reading": "すみませんが",
+      "pos": null,
+      "meaning": "对不起……，劳驾……",
+      "category": null,
+      "page": 196
     }
   ],
   "grammar_ids": [
