@@ -1,0 +1,881 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第5单元末（小李在日本迎新春）",
+    "unit_no": 5,
+    "pdf_pages": [
+      263,
+      264,
+      265,
+      266,
+      267
+    ],
+    "generated_at": "2026-12-25"
+  },
+  "dialogues": [
+    {
+      "id": "unit5-d1",
+      "page": 263,
+      "title": "阅读文 小野さんと ペット",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "「わたしは ペットが 欲しいです。」",
+          "zh": "“我想要一个宠物。”",
+          "reading": "「わたしは ペットが ほしいです。」",
+          "ruby": [
+            {
+              "base": "欲",
+              "reading": "ほ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "小野さんの 夢は ペットと いっしょに 暮らす ことです。",
+          "zh": "小野的愿望是和宠物一起生活。",
+          "reading": "おのさんの ゆめは ペットと いっしょに くらす ことです。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "夢",
+              "reading": "ゆめ"
+            },
+            {
+              "base": "暮",
+              "reading": "く"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "最近， 小野さんは 引っ越ししました。 部屋が 少し 広く なりました。 それに， 新しい マンションでは，ペットを 飼う ことが できます。",
+          "zh": "最近小野搬家了，不仅房间面积变大了点儿，而且在新的高级公寓里可以饲养宠物。",
+          "reading": "さいきん， おのさんは ひっこししました。 へやが すこし ひろく なりました。 それに， あたらしい マンションでは，ペットを かう ことが できます。",
+          "ruby": [
+            {
+              "base": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "引",
+              "reading": "ひ"
+            },
+            {
+              "base": "越",
+              "reading": "こ"
+            },
+            {
+              "base": "部屋",
+              "reading": "へや"
+            },
+            {
+              "base": "少",
+              "reading": "すこ"
+            },
+            {
+              "base": "広",
+              "reading": "ひろ"
+            },
+            {
+              "base": "新",
+              "reading": "あたら"
+            },
+            {
+              "base": "飼",
+              "reading": "か"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "小野さんは ペットショップに 行きました。",
+          "zh": "小野去了宠物店。",
+          "reading": "おのさんは ペットショップに いきました。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "ペットショップには，いろいろな 動物が いました。",
+          "zh": "宠物店里有各种各样的动物。",
+          "reading": "ペットショップには，いろいろな どうぶつが いました。",
+          "ruby": [
+            {
+              "base": "動物",
+              "reading": "どうぶつ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "最近は，小さい 犬が 人気が あります。",
+          "zh": "最近，小狗很受欢迎。",
+          "reading": "さいきんは，ちいさい いぬが にんきが あります。",
+          "ruby": [
+            {
+              "base": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "base": "小",
+              "reading": "ちい"
+            },
+            {
+              "base": "犬",
+              "reading": "いぬ"
+            },
+            {
+              "base": "人気",
+              "reading": "にんき"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "小野さんは，チワワに しました。 生後 6か月の オスです。",
+          "zh": "小野选了个“吉娃娃（一种小型犬种，原产地墨西哥）”，是一只生下来才6个月的小公狗。",
+          "reading": "おのさんは，チワワに しました。 せいご ろっかげつの オスです。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "生後",
+              "reading": "せいご"
+            },
+            {
+              "base": "6",
+              "reading": "ろっ"
+            },
+            {
+              "base": "月",
+              "reading": "げつ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "チワワは あまり 大きく なりません。",
+          "zh": "“吉娃娃”的个儿是长不大的。",
+          "reading": "チワワは あまり おおきく なりません。",
+          "ruby": [
+            {
+              "base": "大",
+              "reading": "おお"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "店員が 小野さんに アドバイスしました。",
+          "zh": "店员建议小野：",
+          "reading": "てんいんが おのさんに アドバイスしました。",
+          "ruby": [
+            {
+              "base": "店員",
+              "reading": "てんいん"
+            },
+            {
+              "base": "小野",
+              "reading": "おの"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "「寝る 前に，エサを やらないで ください。」",
+          "zh": "“睡觉前不要喂食。”",
+          "reading": "「ねる まえに，エサを やらないで ください。」",
+          "ruby": [
+            {
+              "base": "寝",
+              "reading": "ね"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "「清潔に する ことが 大切ですが，毎日 シャンプーしなくても いいです。」",
+          "zh": "“保持清洁非常重要，但不用每天给它洗澡。”",
+          "reading": "「せいけつに する ことが たいせつですが，まいにち シャンプーしなくても いいです。」",
+          "ruby": [
+            {
+              "base": "清潔",
+              "reading": "せいけつ"
+            },
+            {
+              "base": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "base": "毎日",
+              "reading": "まいにち"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "犬の 名前は 「ケン」に しました。",
+          "zh": "小野给小狗取名“阿健”。",
+          "reading": "いぬの なまえは 「ケン」に しました。",
+          "ruby": [
+            {
+              "base": "犬",
+              "reading": "いぬ"
+            },
+            {
+              "base": "名前",
+              "reading": "なまえ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "ケンは 小野さんの 家族に なりました。",
+          "zh": "“阿健”成了小野家的一个成员。",
+          "reading": "ケンは おのさんの かぞくに なりました。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "家族",
+              "reading": "かぞく"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "ケンが 来てから，小野さんは，帰宅時間が 早く なりました。",
+          "zh": "有了阿健以后，小野回家的时间就早了，",
+          "reading": "ケンが きてから，おのさんは，きたくじかんが はやく なりました。",
+          "ruby": [
+            {
+              "base": "来",
+              "reading": "き"
+            },
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "帰宅時間",
+              "reading": "きたくじかん"
+            },
+            {
+              "base": "早",
+              "reading": "はや"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "ケンは まだ 「お座り」を する ことが できません。",
+          "zh": "阿健还不会“坐”。",
+          "reading": "ケンは まだ 「おすわり」を する ことが できません。",
+          "ruby": [
+            {
+              "base": "座",
+              "reading": "すわ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "帰宅してから，小野さんは 「お座り」を 教えます。",
+          "zh": "回家后小野训练“阿健”坐起来。",
+          "reading": "きたくしてから，おのさんは 「おすわり」を おしえます。",
+          "ruby": [
+            {
+              "base": "帰宅",
+              "reading": "きたく"
+            },
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "座",
+              "reading": "すわ"
+            },
+            {
+              "base": "教",
+              "reading": "おし"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "ケンは 小野さんと 遊ぶ ことが 好きです。",
+          "zh": "阿健喜欢和小野一起玩。",
+          "reading": "ケンは おのさんと あそぶ ことが すきです。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "遊",
+              "reading": "あそ"
+            },
+            {
+              "base": "好",
+              "reading": "す"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "小野さんも 毎日 早く 帰って 遊びたいですが，たまには 残業しなければ なりません。",
+          "zh": "虽然小野每天也想早点回家陪它玩，但偶而必须加班。",
+          "reading": "おのさんも まいにち はやく かえって あそびたいですが，たまには ざんぎょうしなければ なりません。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "base": "早",
+              "reading": "はや"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            },
+            {
+              "base": "遊",
+              "reading": "あそ"
+            },
+            {
+              "base": "残業",
+              "reading": "ざんぎょう"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "小野さんは，携帯電話の 待ち受け画面を ケンの 写真に しました。",
+          "zh": "小野将手机的等待画面设定为阿健的照片，",
+          "reading": "おのさんは，けいたいでんわの まちうけがめんを ケンの しゃしんに しました。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "携帯電話",
+              "reading": "けいたいでんわ"
+            },
+            {
+              "base": "待",
+              "reading": "ま"
+            },
+            {
+              "base": "受",
+              "reading": "う"
+            },
+            {
+              "base": "画面",
+              "reading": "がめん"
+            },
+            {
+              "base": "写真",
+              "reading": "しゃしん"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "ですから，いつでも ケンを 見る ことが できます。",
+          "zh": "因此她随时都能看到阿健。",
+          "reading": "ですから，いつでも ケンを みる ことが できます。",
+          "ruby": [
+            {
+              "base": "見",
+              "reading": "み"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit5-d2",
+      "page": 264,
+      "title": "实用场景对话 去吃饭",
+      "part": 1,
+      "scene": "被邀请去吃饭。",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "食事に 行きませんか。 ごちそうしますよ。",
+          "zh": "（一起）去吃饭好吗？ 我请客！",
+          "reading": "しょくじに いきませんか。 ごちそうしますよ。",
+          "ruby": [
+            {
+              "base": "食事",
+              "reading": "しょくじ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "わあ，ありがとう ございます。",
+          "zh": "哇，谢谢！",
+          "reading": "わあ，ありがとう ございます。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "unit5-d3",
+      "page": 264,
+      "title": "实用场景对话 去吃饭",
+      "part": 2,
+      "scene": "被问及想吃什么。",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "何が いいですか。",
+          "zh": "想吃点什么？",
+          "reading": "なにが いいですか。",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なに"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "そうですね…。 何でも いいです。",
+          "zh": "嗯…… 什么都可以。",
+          "reading": "そうですね…。 なんでも いいです。",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なん"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit5-d4",
+      "page": 264,
+      "title": "实用场景对话 去吃饭",
+      "part": 3,
+      "scene": "点菜。",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "わたしは ハンバーグに します。",
+          "zh": "我要汉堡牛肉饼。",
+          "reading": "わたしは ハンバーグに します。",
+          "ruby": []
+        },
+        {
+          "speaker": null,
+          "jp": "じゃあ，わたしは ステーキ。 それから ビールを 1本 ください。",
+          "zh": "那么，我点牛排。另外请给我一瓶啤酒。",
+          "reading": "じゃあ，わたしは ステーキ。 それから ビールを いっぽん ください。",
+          "ruby": [
+            {
+              "base": "1本",
+              "reading": "いっぽん"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit5-d5",
+      "page": 264,
+      "title": "实用场景对话 去吃饭",
+      "part": 4,
+      "scene": "追加点菜。",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "すみません！ ビールを もう 1本 ください。",
+          "zh": "对不起，请再给我一瓶啤酒。",
+          "reading": "すみません！ ビールを もう いっぽん ください。",
+          "ruby": [
+            {
+              "base": "1本",
+              "reading": "いっぽん"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "はい，かしこまりました。",
+          "zh": "好的，知道了。",
+          "reading": "はい，かしこまりました。",
+          "ruby": []
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 265,
+      "word": "サラリーマン",
+      "reading": "サラリーマン",
+      "pos": null,
+      "meaning": "工薪人员",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "公務員",
+      "reading": "こうむいん",
+      "pos": null,
+      "meaning": "公务员",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "警察官",
+      "reading": "けいさつかん",
+      "pos": null,
+      "meaning": "警察",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "消防士",
+      "reading": "しょうぼうし",
+      "pos": null,
+      "meaning": "消防员",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "弁護士",
+      "reading": "べんごし",
+      "pos": null,
+      "meaning": "律师",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "医者",
+      "reading": "いしゃ",
+      "pos": null,
+      "meaning": "医师",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "看護師",
+      "reading": "かんごし",
+      "pos": null,
+      "meaning": "护士",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "獣医",
+      "reading": "じゅうい",
+      "pos": null,
+      "meaning": "兽医",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "保育士",
+      "reading": "ほいくし",
+      "pos": null,
+      "meaning": "保育员",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "教師",
+      "reading": "きょうし",
+      "pos": null,
+      "meaning": "教师",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "教授",
+      "reading": "きょうじゅ",
+      "pos": null,
+      "meaning": "教授",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "政治家",
+      "reading": "せいじか",
+      "pos": null,
+      "meaning": "政治家",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "ジャーナリスト",
+      "reading": "ジャーナリスト",
+      "pos": null,
+      "meaning": "新闻工作者",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "通訳",
+      "reading": "つうやく",
+      "pos": null,
+      "meaning": "（口头）翻译",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "俳優",
+      "reading": "はいゆう",
+      "pos": null,
+      "meaning": "演员",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "モデル",
+      "reading": "モデル",
+      "pos": null,
+      "meaning": "模特儿",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "カメラマン",
+      "reading": "カメラマン",
+      "pos": null,
+      "meaning": "摄影师",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "映画監督",
+      "reading": "えいがかんとく",
+      "pos": null,
+      "meaning": "电影导演",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "デザイナー",
+      "reading": "デザイナー",
+      "pos": null,
+      "meaning": "设计师",
+      "category": "仕事"
+    },
+    {
+      "page": 265,
+      "word": "歌手",
+      "reading": "かしゅ",
+      "pos": null,
+      "meaning": "歌手",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "作家",
+      "reading": "さっか",
+      "pos": null,
+      "meaning": "作家",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "画家",
+      "reading": "がか",
+      "pos": null,
+      "meaning": "画家",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "野球選手",
+      "reading": "やきゅうせんしゅ",
+      "pos": null,
+      "meaning": "棒球选手",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "運転手",
+      "reading": "うんてんしゅ",
+      "pos": null,
+      "meaning": "司机",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "パイロット",
+      "reading": "パイロット",
+      "pos": null,
+      "meaning": "飞行员",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "キャビンアテンダント",
+      "reading": "キャビンアテンダント",
+      "pos": null,
+      "meaning": "客舱工作人员",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "シェフ",
+      "reading": "シェフ",
+      "pos": null,
+      "meaning": "厨师",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "ウェートレス",
+      "reading": "ウェートレス",
+      "pos": null,
+      "meaning": "女服务员",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "大工",
+      "reading": "だいく",
+      "pos": null,
+      "meaning": "木匠",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "左官屋",
+      "reading": "さかんや",
+      "pos": null,
+      "meaning": "泥瓦匠",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "美容師",
+      "reading": "びようし",
+      "pos": null,
+      "meaning": "理发师",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "床屋",
+      "reading": "とこや",
+      "pos": null,
+      "meaning": "理发店",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "肉屋",
+      "reading": "にくや",
+      "pos": null,
+      "meaning": "肉铺",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "魚屋",
+      "reading": "さかなや",
+      "pos": null,
+      "meaning": "鱼店",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "八百屋",
+      "reading": "やおや",
+      "pos": null,
+      "meaning": "菜店",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "パン屋",
+      "reading": "パンや",
+      "pos": null,
+      "meaning": "面包房",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "販売員",
+      "reading": "はんばいいん",
+      "pos": null,
+      "meaning": "售货员",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "警備員",
+      "reading": "けいびいん",
+      "pos": null,
+      "meaning": "保安，警卫",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "漁師",
+      "reading": "りょうし",
+      "pos": null,
+      "meaning": "渔夫",
+      "category": "仕事"
+    },
+    {
+      "page": 266,
+      "word": "農家",
+      "reading": "のうか",
+      "pos": null,
+      "meaning": "农民",
+      "category": "仕事"
+    }
+  ],
+  "grammar_ids": [],
+  "expression_ids": [],
+  "readings": [
+    {
+      "page": 267,
+      "title": "日本风情 时令景物与传统活动",
+      "description": "教材中文原文，单元末 schema 无 readings 字段。",
+      "raw": "在日本，每个季节都会举行各式各样的传统活动。从与当地生活密切相关的活动到各种商业活动，内容丰富多彩。下面主要介绍从春季到夏季的时令景物和传统活动。\n4月「お花見」（赏花）\n在日本，樱花盛开时节，到处都能够看到一边赏花一边举行宴会的情景。\n5月「鯉のぼり」（鲤鱼旗）\n来源于中国的故事“鲤鱼跳龙门”，含有祝福男孩出人头地的意思。\n7-8月「花火大会」（焰火晚会）\n夏季，各地举行“焰火晚会”。数万发焰火在夜空中绽放光彩，使人赏心悦目。\n7月「祇園祭り」（祇园庙会）\n京都地区最为热闹的庙会，有1 200多年的历史。从7月1日开始持续1个月。\n8月「ねぶた祭り」（纸偶灯笼会）\n青森县等地流传的传统活动。巨大而华丽的纸偶灯笼引人注目。\n8月「七夕祭り」（七夕节）\n仙台地方的“七夕节”每年8月6日开始举行3天。其巨大的装饰旗幡最为有名。"
+    }
+  ]
+}

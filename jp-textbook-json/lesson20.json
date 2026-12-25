@@ -1,0 +1,1352 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第20课 スミスさんは ピアノを 弾く ことが できます",
+    "pdf_pages": [
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      262
+    ],
+    "generated_at": "2026-12-25"
+  },
+  "dialogues": [
+    {
+      "id": "lesson20-d1",
+      "page": 253,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "スミスさんは ピアノを 弾く ことが できます。",
+          "zh": "史密斯先生会弹钢琴。",
+          "zh_source": "ai",
+          "reading": "スミスさんは ピアノを ひく ことが できます。",
+          "ruby": [
+            {
+              "base": "弾く",
+              "reading": "ひく"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "わたしの 趣味は 切手を 集める ことです。",
+          "zh": "我的爱好是集邮。",
+          "zh_source": "ai",
+          "reading": "わたしの しゅみは きってを あつめる ことです。",
+          "ruby": [
+            {
+              "base": "趣味",
+              "reading": "しゅみ"
+            },
+            {
+              "base": "切手",
+              "reading": "きって"
+            },
+            {
+              "base": "集める",
+              "reading": "あつめる"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "こちらへ 来る 前に、電話を かけて ください。",
+          "zh": "请在来这里之前打电话。",
+          "zh_source": "ai",
+          "reading": "こちらへ くる まえに、でんわを かけて ください。",
+          "ruby": [
+            {
+              "base": "来る",
+              "reading": "くる"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            },
+            {
+              "base": "電話",
+              "reading": "でんわ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "冬休み、どこかへ 行きたいです。",
+          "zh": "寒假想去什么地方。",
+          "zh_source": "ai",
+          "reading": "ふゆやすみ、どこかへ いきたいです。",
+          "ruby": [
+            {
+              "base": "冬休み",
+              "reading": "ふゆやすみ"
+            },
+            {
+              "base": "行きたい",
+              "reading": "いきたい"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson20-d2",
+      "page": 253,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "李さんは 車を 運転する ことが できますか。",
+          "zh": "小李会开车吗？",
+          "zh_source": "ai",
+          "reading": "りさんは くるまを うんてんする ことが できますか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "車",
+              "reading": "くるま"
+            },
+            {
+              "base": "運転する",
+              "reading": "うんてんする"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "はい、できます。",
+          "zh": "是的，会。",
+          "zh_source": "ai",
+          "reading": "はい、できます。",
+          "ruby": []
+        },
+        {
+          "speaker": "甲",
+          "jp": "ここで 写真を 撮っても いいですか。",
+          "zh": "可以在这里拍照吗？",
+          "zh_source": "ai",
+          "reading": "ここで しゃしんを とっても いいですか。",
+          "ruby": [
+            {
+              "base": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "base": "撮って",
+              "reading": "とって"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ、ここでは 撮る ことが できません。",
+          "zh": "不行，这里不能拍照。",
+          "zh_source": "ai",
+          "reading": "いいえ、ここでは とる ことが できません。",
+          "ruby": [
+            {
+              "base": "撮る",
+              "reading": "とる"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "何か 趣味が ありますか。",
+          "zh": "你有什么爱好吗？",
+          "zh_source": "ai",
+          "reading": "なにか しゅみが ありますか。",
+          "ruby": [
+            {
+              "base": "何か",
+              "reading": "なにか"
+            },
+            {
+              "base": "趣味",
+              "reading": "しゅみ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ。音楽を 聞く ことです。",
+          "zh": "有。听音乐。",
+          "zh_source": "ai",
+          "reading": "ええ。おんがくを きく ことです。",
+          "ruby": [
+            {
+              "base": "音楽",
+              "reading": "おんがく"
+            },
+            {
+              "base": "聞く",
+              "reading": "きく"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "森さんは いつ ギターを 練習しますか。",
+          "zh": "森先生什么时候练习吉他？",
+          "zh_source": "ai",
+          "reading": "もりさんは いつ ギターを れんしゅうしますか。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "練習",
+              "reading": "れんしゅう"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "毎晩、寝る 前に 練習します。",
+          "zh": "每天晚上睡觉前练习。",
+          "zh_source": "ai",
+          "reading": "まいばん、ねる まえに れんしゅうします。",
+          "ruby": [
+            {
+              "base": "毎晩",
+              "reading": "まいばん"
+            },
+            {
+              "base": "寝る",
+              "reading": "ねる"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            },
+            {
+              "base": "練習",
+              "reading": "れんしゅう"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson20-d6",
+      "page": 258,
+      "title": "应用课文 春節",
+      "part": 1,
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "李さん，春節は 中国へ 帰りますか。",
+          "zh": "小李，春节你回中国吗？",
+          "zh_source": "ai",
+          "reading": "りさん，しゅんせつは ちゅうごくへ かえりますか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "春節",
+              "reading": "しゅんせつ"
+            },
+            {
+              "base": "中国",
+              "reading": "ちゅうごく"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "いいえ，今 日本の 仕事が 忙しいですから，帰りません。",
+          "zh": "不，现在日本这边的工作很忙，所以不回去。",
+          "zh_source": "ai",
+          "reading": "いいえ，いま にほんの しごとが いそがしいですから，かえりません。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "日本",
+              "reading": "にほん"
+            },
+            {
+              "base": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "base": "忙",
+              "reading": "いそが"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "じゃあ，いっしょに どこかへ 行きませんか。",
+          "zh": "那咱们一起去哪儿逛逛吧？",
+          "zh_source": "ai",
+          "reading": "じゃあ，いっしょに どこかへ いきませんか。",
+          "ruby": [
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "横浜の 中華街へ 行きましょうよ。中国の 獅子舞を 見ることが できますよ。",
+          "zh": "咱们去横滨的中华街吧。可以看到中国的舞狮哦。",
+          "zh_source": "ai",
+          "reading": "よこはまの ちゅうかがいへ いきましょうよ。ちゅうごくの ししまいを みることが できますよ。",
+          "ruby": [
+            {
+              "base": "横浜",
+              "reading": "よこはま"
+            },
+            {
+              "base": "中華街",
+              "reading": "ちゅうかがい"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "中国",
+              "reading": "ちゅうごく"
+            },
+            {
+              "base": "獅子舞",
+              "reading": "ししまい"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson20-d7",
+      "page": 258,
+      "title": "应用课文 春節",
+      "part": 2,
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "料理は どうでしたか。",
+          "zh": "饭菜怎么样？",
+          "zh_source": "ai",
+          "reading": "りょうりは どうでしたか。",
+          "ruby": [
+            {
+              "base": "料理",
+              "reading": "りょうり"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "とても おいしかったですよ。特に 餃子は。",
+          "zh": "非常好吃，特别是饺子。",
+          "zh_source": "ai",
+          "reading": "とても おいしかったですよ。とくに ギョーザは。",
+          "ruby": [
+            {
+              "base": "特",
+              "reading": "とく"
+            },
+            {
+              "base": "餃子",
+              "reading": "ギョーザ"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "李さんは 餃子を 作る ことが できますか。",
+          "zh": "小李，你会包饺子吗？",
+          "zh_source": "ai",
+          "reading": "りさんは ギョーザを つくる ことが できますか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "餃子",
+              "reading": "ギョーザ"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ええ。北京では 春節の 前に，家族 みんなで 餃子を 作ります。",
+          "zh": "会。在北京，春节前全家人一起包饺子。",
+          "zh_source": "ai",
+          "reading": "ええ。ペキンでは しゅんせつの まえに，かぞく みんなで ギョーザを つくります。",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "春節",
+              "reading": "しゅんせつ"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            },
+            {
+              "base": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "base": "餃子",
+              "reading": "ギョーザ"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "手作りの 餃子は 皮が おいしいですよね。",
+          "zh": "手工包的饺子，皮很好吃，对吧？",
+          "zh_source": "ai",
+          "reading": "てづくりの ギョーザは かわが おいしいですよね。",
+          "ruby": [
+            {
+              "base": "手作",
+              "reading": "てづく"
+            },
+            {
+              "base": "餃子",
+              "reading": "ギョーザ"
+            },
+            {
+              "base": "皮",
+              "reading": "かわ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "小野さんも 作る ことが できますか。",
+          "zh": "小野，你也会包吗？",
+          "zh_source": "ai",
+          "reading": "おのさんも つくる ことが できますか。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ，もちろん。わたしの 趣味は おいしい 物を 作る ことですから。",
+          "zh": "嗯，当然会。因为我的爱好就是做好吃的。",
+          "zh_source": "ai",
+          "reading": "ええ，もちろん。わたしの しゅみは おいしい ものを つくる ことですから。",
+          "ruby": [
+            {
+              "base": "趣味",
+              "reading": "しゅみ"
+            },
+            {
+              "base": "物",
+              "reading": "もの"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "本当ですか？ じゃあ，いつか ごちそうして ください。",
+          "zh": "真的吗？那改天请我们吃吧。",
+          "zh_source": "ai",
+          "reading": "ほんとうですか？ じゃあ，いつか ごちそうして ください。",
+          "ruby": [
+            {
+              "base": "本当",
+              "reading": "ほんとう"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "いいですよ。李さんが 帰国する 前に，ぜひ いっしょに うちに 来て ください。",
+          "zh": "好啊。小李回国之前，你们一定要一起来我家。",
+          "zh_source": "ai",
+          "reading": "いいですよ。りさんが きこくする まえに，ぜひ いっしょに うちに きて ください。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "帰国",
+              "reading": "きこく"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 257,
+      "word": "自動車/車",
+      "reading": "じどうしゃ/くるま",
+      "pos": null,
+      "meaning": "汽车",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "バイク",
+      "reading": "バイク",
+      "pos": null,
+      "meaning": "摩托车",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "スクーター",
+      "reading": "スクーター",
+      "pos": null,
+      "meaning": "小型摩托车",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "自転車",
+      "reading": "じてんしゃ",
+      "pos": null,
+      "meaning": "自行车",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "徒歩",
+      "reading": "とほ",
+      "pos": null,
+      "meaning": "步行",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "電車",
+      "reading": "でんしゃ",
+      "pos": null,
+      "meaning": "轻轨，电车",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "地下鉄",
+      "reading": "ちかてつ",
+      "pos": null,
+      "meaning": "地铁",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "モノレール",
+      "reading": "モノレール",
+      "pos": null,
+      "meaning": "单轨电车",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "バス",
+      "reading": "バス",
+      "pos": null,
+      "meaning": "公共汽车",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "タクシー",
+      "reading": "タクシー",
+      "pos": null,
+      "meaning": "出租车",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "飛行機",
+      "reading": "ひこうき",
+      "pos": null,
+      "meaning": "飞机",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "新幹線",
+      "reading": "しんかんせん",
+      "pos": null,
+      "meaning": "新干线",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "船",
+      "reading": "ふね",
+      "pos": null,
+      "meaning": "船",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "フェリー",
+      "reading": "フェリー",
+      "pos": null,
+      "meaning": "渡轮，渡船",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "夜行列車",
+      "reading": "やこうれっしゃ",
+      "pos": null,
+      "meaning": "夜行列车",
+      "category": "交通工具"
+    },
+    {
+      "page": 257,
+      "word": "映画鑑賞",
+      "reading": "えいがかんしょう",
+      "pos": null,
+      "meaning": "电影观赏",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "ショッピング",
+      "reading": "ショッピング",
+      "pos": null,
+      "meaning": "购物",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "食べ歩き",
+      "reading": "たべあるき",
+      "pos": null,
+      "meaning": "美食寻求",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "旅行",
+      "reading": "りょこう",
+      "pos": null,
+      "meaning": "旅行",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "カラオケ",
+      "reading": "カラオケ",
+      "pos": null,
+      "meaning": "卡拉 OK",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "パチンコ",
+      "reading": "パチンコ",
+      "pos": null,
+      "meaning": "弹钢球",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "マージャン",
+      "reading": "マージャン",
+      "pos": null,
+      "meaning": "麻将",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "読書",
+      "reading": "どくしょ",
+      "pos": null,
+      "meaning": "读书",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "カメラ",
+      "reading": "カメラ",
+      "pos": null,
+      "meaning": "照相机",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "ドライブ",
+      "reading": "ドライブ",
+      "pos": null,
+      "meaning": "开汽车远游，兜风",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "ダンス",
+      "reading": "ダンス",
+      "pos": null,
+      "meaning": "跳舞",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "美術鑑賞",
+      "reading": "びじゅつかんしょう",
+      "pos": null,
+      "meaning": "美术欣赏",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "絵画",
+      "reading": "かいが",
+      "pos": null,
+      "meaning": "绘画",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "音楽鑑賞",
+      "reading": "おんがくかんしょう",
+      "pos": null,
+      "meaning": "音乐欣赏",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "ピアノ",
+      "reading": "ピアノ",
+      "pos": null,
+      "meaning": "钢琴",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "バイオリン",
+      "reading": "バイオリン",
+      "pos": null,
+      "meaning": "小提琴",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "ギター",
+      "reading": "ギター",
+      "pos": null,
+      "meaning": "吉他",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "バンド",
+      "reading": "バンド",
+      "pos": null,
+      "meaning": "乐队",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "将棋",
+      "reading": "しょうぎ",
+      "pos": null,
+      "meaning": "日本象棋",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "碁",
+      "reading": "ご",
+      "pos": null,
+      "meaning": "围棋",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "ガーデニング",
+      "reading": "ガーデニング",
+      "pos": null,
+      "meaning": "园艺",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "フラワーアレンジメント",
+      "reading": "フラワーアレンジメント",
+      "pos": null,
+      "meaning": "用鲜花装饰",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "登山",
+      "reading": "とざん",
+      "pos": null,
+      "meaning": "登山",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "釣り",
+      "reading": "つり",
+      "pos": null,
+      "meaning": "钓鱼",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "サイクリング",
+      "reading": "サイクリング",
+      "pos": null,
+      "meaning": "自行车旅行",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "ゴルフ",
+      "reading": "ゴルフ",
+      "pos": null,
+      "meaning": "高尔夫球",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "テニス",
+      "reading": "テニス",
+      "pos": null,
+      "meaning": "网球",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "スカッシュ",
+      "reading": "スカッシュ",
+      "pos": null,
+      "meaning": "壁球",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "ボーリング",
+      "reading": "ボーリング",
+      "pos": null,
+      "meaning": "保龄球",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "ビリヤード",
+      "reading": "ビリヤード",
+      "pos": null,
+      "meaning": "台球",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "サーフィン",
+      "reading": "サーフィン",
+      "pos": null,
+      "meaning": "冲浪运动",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "ダイビング",
+      "reading": "ダイビング",
+      "pos": null,
+      "meaning": "潜水",
+      "category": "爱好"
+    },
+    {
+      "page": 257,
+      "word": "正月",
+      "reading": "しょうがつ",
+      "pos": null,
+      "meaning": "新年",
+      "category": "日本的一年",
+      "season": "冬",
+      "month": 1
+    },
+    {
+      "page": 257,
+      "word": "節分",
+      "reading": "せつぶん",
+      "pos": null,
+      "meaning": "立春的前一天",
+      "category": "日本的一年",
+      "season": "冬",
+      "month": 2
+    },
+    {
+      "page": 257,
+      "word": "ひな祭り",
+      "reading": "ひなまつり",
+      "pos": null,
+      "meaning": "桃花节，女儿节",
+      "category": "日本的一年",
+      "season": "春",
+      "month": 3
+    },
+    {
+      "page": 257,
+      "word": "お花見",
+      "reading": "おはなみ",
+      "pos": null,
+      "meaning": "观樱，赏花",
+      "category": "日本的一年",
+      "season": "春",
+      "month": 4
+    },
+    {
+      "page": 257,
+      "word": "ゴールデンウィーク",
+      "reading": "ゴールデンウィーク",
+      "pos": null,
+      "meaning": "黄金周",
+      "category": "日本的一年",
+      "season": "春",
+      "month": 5
+    },
+    {
+      "page": 257,
+      "word": "梅雨入り",
+      "reading": "つゆいり",
+      "pos": null,
+      "meaning": "进入梅雨期",
+      "category": "日本的一年",
+      "season": "夏",
+      "month": 6
+    },
+    {
+      "page": 257,
+      "word": "梅雨明け",
+      "reading": "つゆあけ",
+      "pos": null,
+      "meaning": "梅雨期结束",
+      "category": "日本的一年",
+      "season": "夏",
+      "month": 7
+    },
+    {
+      "page": 257,
+      "word": "お盆休み",
+      "reading": "おぼんやすみ",
+      "pos": null,
+      "meaning": "盂兰盆会休假",
+      "category": "日本的一年",
+      "season": "夏",
+      "month": 8
+    },
+    {
+      "page": 257,
+      "word": "月見",
+      "reading": "つきみ",
+      "pos": null,
+      "meaning": "赏月",
+      "category": "日本的一年",
+      "season": "秋",
+      "month": 9
+    },
+    {
+      "page": 257,
+      "word": "紅葉",
+      "reading": "もみじ",
+      "pos": null,
+      "meaning": "红叶",
+      "category": "日本的一年",
+      "season": "秋",
+      "month": 10
+    },
+    {
+      "page": 257,
+      "word": "七五三",
+      "reading": "しちごさん",
+      "pos": null,
+      "meaning": "七五三",
+      "category": "日本的一年",
+      "season": "秋",
+      "month": 11
+    },
+    {
+      "page": 257,
+      "word": "クリスマス",
+      "reading": "クリスマス",
+      "pos": null,
+      "meaning": "圣诞节",
+      "category": "日本的一年",
+      "season": "冬",
+      "month": 12
+    },
+    {
+      "page": 262,
+      "word": "趣味",
+      "reading": "しゅみ",
+      "pos": "名",
+      "meaning": "爱好",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "特技",
+      "reading": "とくぎ",
+      "pos": "名",
+      "meaning": "特长，拿手的技术",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "興味",
+      "reading": "きょうみ",
+      "pos": "名",
+      "meaning": "兴趣",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "夢",
+      "reading": "ゆめ",
+      "pos": "名",
+      "meaning": "梦；理想",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "胡弓",
+      "reading": "こきゅう",
+      "pos": "名",
+      "meaning": "胡琴",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "書道",
+      "reading": "しょどう",
+      "pos": "名",
+      "meaning": "书法",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "編み物",
+      "reading": "あみもの",
+      "pos": "名",
+      "meaning": "编织；编织品",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "手作り",
+      "reading": "てづくり",
+      "pos": "名",
+      "meaning": "手工做，自己做，手制",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "中華街",
+      "reading": "ちゅうかがい",
+      "pos": "名",
+      "meaning": "中华街",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "中華料理",
+      "reading": "ちゅうかりょうり",
+      "pos": "名",
+      "meaning": "中国菜",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "餃子",
+      "reading": "ギョーザ",
+      "pos": "名",
+      "meaning": "饺子",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "皮",
+      "reading": "かわ",
+      "pos": "名",
+      "meaning": "皮",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "春節",
+      "reading": "しゅんせつ",
+      "pos": "名",
+      "meaning": "春节",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "獅子舞",
+      "reading": "ししまい",
+      "pos": "名",
+      "meaning": "狮子舞",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "寮",
+      "reading": "りょう",
+      "pos": "名",
+      "meaning": "宿舍",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "洗濯機",
+      "reading": "せんたくき",
+      "pos": "名",
+      "meaning": "洗衣机",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "シャワー",
+      "reading": "シャワー",
+      "pos": "名",
+      "meaning": "淋浴",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "おなか",
+      "reading": "おなか",
+      "pos": "名",
+      "meaning": "肚子",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "授業",
+      "reading": "じゅぎょう",
+      "pos": "名",
+      "meaning": "授课，上课",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "資料",
+      "reading": "しりょう",
+      "pos": "名",
+      "meaning": "资料",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "フランス語",
+      "reading": "フランスご",
+      "pos": "名",
+      "meaning": "法语",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "小説",
+      "reading": "しょうせつ",
+      "pos": "名",
+      "meaning": "小说",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "海岸",
+      "reading": "かいがん",
+      "pos": "名",
+      "meaning": "海岸",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "冬休み",
+      "reading": "ふゆやすみ",
+      "pos": "名",
+      "meaning": "寒假",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "キャンプ",
+      "reading": "キャンプ",
+      "pos": "名",
+      "meaning": "野营",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "みんな",
+      "reading": "みんな",
+      "pos": "名",
+      "meaning": "大家",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "自分",
+      "reading": "じぶん",
+      "pos": "名",
+      "meaning": "自己",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "全員",
+      "reading": "ぜんいん",
+      "pos": "名",
+      "meaning": "全员",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "弾きます",
+      "reading": "ひきます",
+      "pos": "动1",
+      "meaning": "弹",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "すきます",
+      "reading": "すきます",
+      "pos": "动1",
+      "meaning": "（肚子）饿，空",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "登ります",
+      "reading": "のぼります",
+      "pos": "动1",
+      "meaning": "登，上",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "集めます",
+      "reading": "あつめます",
+      "pos": "动2",
+      "meaning": "收集",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "浴びます",
+      "reading": "あびます",
+      "pos": "动2",
+      "meaning": "淋；浇",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "ごちそうします",
+      "reading": "ごちそうします",
+      "pos": "动3",
+      "meaning": "请客，摆盛宴",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "帰国します",
+      "reading": "きこくします",
+      "pos": "动3",
+      "meaning": "回国",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "特に",
+      "reading": "とくに",
+      "pos": "副",
+      "meaning": "特别",
+      "category": null
+    },
+    {
+      "page": 262,
+      "word": "おなかがすきます",
+      "reading": "おなかがすきます",
+      "pos": null,
+      "meaning": "肚子饿",
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "lesson20-grammar",
+    "lesson20-grammar-2",
+    "lesson20-grammar-3",
+    "lesson20-grammar-4",
+    "lesson20-grammar-5",
+    "lesson20-grammar-6"
+  ],
+  "expression_ids": [
+    "lesson20-expression",
+    "lesson20-expression-2",
+    "lesson20-expression-3",
+    "lesson20-expression-4"
+  ],
+  "readings": [
+    {
+      "page": 262,
+      "title": "专栏 中华街",
+      "description": "文化专栏，不属于对话、语法、表达及词语讲解或单词表。",
+      "raw": "在日本，有很多被称为“中華街”的街道。其中，横滨市、神户市和长崎市的中华街最为有名，被称为“3大中華街”。\n规模最大的当数横滨市的中华街，仅菜馆就有近200家，其中一半是广东菜馆。加上食品材料店、杂货店等，店铺总数约有500家以上。每年超过1 800万的人来此造访，据说是世界上最大的中华街。\n神户市的中华街称为“南京町”，菜馆、杂货店等有100家以上。菜馆也多为广东菜馆。\n长崎市有“新地中華街”，约40家菜馆、杂货店鳞次栉比。这里的石板路是长崎市的友好城市福州市协作修成的。\n另外，日本和中国之间有许多像长崎市与福州市这样结成合作关系的友好城市。横滨市和上海市、神户市和天津市就是有合作关系的友好城市。"
+    }
+  ]
+}

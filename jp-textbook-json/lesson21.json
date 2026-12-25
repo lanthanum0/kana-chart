@@ -1,0 +1,866 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第21課 わたしは すき焼きを 食べた ことが あります",
+    "pdf_pages": [
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      278
+    ],
+    "generated_at": "2026-12-25"
+  },
+  "dialogues": [
+    {
+      "id": "lesson21-d1",
+      "page": 269,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "わたしは すき焼きを 食べた ことが あります。",
+          "zh": "我吃过日式牛肉火锅。",
+          "zh_source": "ai",
+          "reading": "わたしは すきやきを たべた ことが あります。",
+          "ruby": [
+            {
+              "base": "焼き",
+              "reading": "やき"
+            },
+            {
+              "base": "食べた",
+              "reading": "たべた"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "李さんは 会社が 終わった 後で、飲みに 行きます。",
+          "zh": "小李下班后去喝酒。",
+          "zh_source": "ai",
+          "reading": "りさんは かいしゃが おわった あとで、のみ に いきます。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "base": "終わった",
+              "reading": "おわった"
+            },
+            {
+              "base": "後",
+              "reading": "あと"
+            },
+            {
+              "base": "飲み",
+              "reading": "のみ"
+            },
+            {
+              "base": "行きます",
+              "reading": "いきます"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "もっと 野菜を 食べた ほうが いいですよ。",
+          "zh": "你还是多吃点蔬菜好。",
+          "zh_source": "ai",
+          "reading": "もっと やさいを たべた ほうが いいですよ。",
+          "ruby": [
+            {
+              "base": "野菜",
+              "reading": "やさい"
+            },
+            {
+              "base": "食べた",
+              "reading": "たべた"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "窓を 閉めましょうか。",
+          "zh": "把窗户关上吧。",
+          "zh_source": "ai",
+          "reading": "まどを しめましょうか。",
+          "ruby": [
+            {
+              "base": "窓",
+              "reading": "まど"
+            },
+            {
+              "base": "閉めましょう",
+              "reading": "しめましょう"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "お寿司を 食べた ことが ありますか。",
+          "zh": "你吃过寿司吗？",
+          "zh_source": "ai",
+          "reading": "おすしを たべた ことが ありますか。",
+          "ruby": [
+            {
+              "base": "寿司",
+              "reading": "すし"
+            },
+            {
+              "base": "食べた",
+              "reading": "たべた"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ、一度も ありません。",
+          "zh": "没有，一次也没有。",
+          "zh_source": "ai",
+          "reading": "いいえ、いちども ありません。",
+          "ruby": [
+            {
+              "base": "一度",
+              "reading": "いちど"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "天ぷらは 食べた ことが あります。",
+          "zh": "天妇罗吃过。",
+          "zh_source": "ai",
+          "reading": "てんぷらは たべた ことが あります。",
+          "ruby": [
+            {
+              "base": "天",
+              "reading": "てん"
+            },
+            {
+              "base": "食べた",
+              "reading": "たべた"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "この 資料を 見ても いいですか。",
+          "zh": "可以看这份资料吗？",
+          "zh_source": "ai",
+          "reading": "この しりょうを みても いいですか。",
+          "ruby": [
+            {
+              "base": "資料",
+              "reading": "しりょう"
+            },
+            {
+              "base": "見て",
+              "reading": "みて"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "はい。読んだ 後で、森さんに 渡して ください。",
+          "zh": "好的。读完以后，请交给森先生。",
+          "zh_source": "ai",
+          "reading": "はい。よんだ あとで、もりさんに わたして ください。",
+          "ruby": [
+            {
+              "base": "読んだ",
+              "reading": "よんだ"
+            },
+            {
+              "base": "後",
+              "reading": "あと"
+            },
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "渡して",
+              "reading": "わたして"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "ホテルを 予約した ほうが いいですか。",
+          "zh": "还是预订酒店比较好吗？",
+          "zh_source": "ai",
+          "reading": "ホテルを よやくした ほうが いいですか。",
+          "ruby": [
+            {
+              "base": "予約した",
+              "reading": "よやくした"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "そうですね。連休ですから、その ほうが いいですね。",
+          "zh": "是啊。因为是连休，还是预订比较好。",
+          "zh_source": "ai",
+          "reading": "そうですね。れんきゅうですから、その ほうが いいですね。",
+          "ruby": [
+            {
+              "base": "連休",
+              "reading": "れんきゅう"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "何か 食べましょうか。",
+          "zh": "吃点什么吧？",
+          "zh_source": "ai",
+          "reading": "なにか たべましょうか。",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "食べましょう",
+              "reading": "たべましょう"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ。寝る 前に 食べない ほうが いいですよ。",
+          "zh": "不。睡觉前还是不要吃东西好。",
+          "zh_source": "ai",
+          "reading": "いいえ。ねる まえに たべない ほうが いいですよ。",
+          "ruby": [
+            {
+              "base": "寝る",
+              "reading": "ねる"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            },
+            {
+              "base": "食べない",
+              "reading": "たべない"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson21-d6",
+      "page": 274,
+      "title": "应用课文 歌舞伎",
+      "part": 1,
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "少し 急ぎましょうか。遅れない ほうが いいですから。",
+          "zh": "咱们走快一点儿吧。最好别迟到。",
+          "zh_source": "ai",
+          "reading": "すこし いそぎましょうか。おくれない ほうが いいですから。",
+          "ruby": [
+            {
+              "base": "少",
+              "reading": "すこ"
+            },
+            {
+              "base": "急",
+              "reading": "いそ"
+            },
+            {
+              "base": "遅",
+              "reading": "おく"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "そうしましょう。ところで，小野さんは よく 歌舞伎を 見ますか。",
+          "zh": "好啊。对了，小野，你常看歌舞伎吗？",
+          "zh_source": "ai",
+          "reading": "そうしましょう。ところで，おのさんは よく かぶきを みますか。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "歌舞伎",
+              "reading": "かぶき"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "仕事の 後で，何度か 見に 行った ことが あります。",
+          "zh": "下班后去看过几次。",
+          "zh_source": "ai",
+          "reading": "しごとの あとで，なんどか みに いった ことが あります。",
+          "ruby": [
+            {
+              "base": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "base": "後",
+              "reading": "あと"
+            },
+            {
+              "base": "何度",
+              "reading": "なんど"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "終わりは 9時過ぎですね。食事は どうしますか。",
+          "zh": "结束时就九点多了。吃饭怎么办呢？",
+          "zh_source": "ai",
+          "reading": "おわりは くじすぎですね。しょくじは どうしますか。",
+          "ruby": [
+            {
+              "base": "終",
+              "reading": "お"
+            },
+            {
+              "base": "9時",
+              "reading": "くじ"
+            },
+            {
+              "base": "過",
+              "reading": "す"
+            },
+            {
+              "base": "食事",
+              "reading": "しょくじ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "歌舞伎を 見た 後で，食べますか。それとも，見る 前に 何か 食べますか。",
+          "zh": "看完歌舞伎再吃吗？还是看之前吃点儿什么？",
+          "zh_source": "ai",
+          "reading": "かぶきを みた あとで，たべますか。それとも，みる まえに なにか たべますか。",
+          "ruby": [
+            {
+              "base": "歌舞伎",
+              "reading": "かぶき"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "後",
+              "reading": "あと"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "そうですね…，休憩時間に 食事を しましょうか。",
+          "zh": "嗯……咱们中场休息时吃吧？",
+          "zh_source": "ai",
+          "reading": "そうですね…，きゅうけいじかんに しょくじを しましょうか。",
+          "ruby": [
+            {
+              "base": "休憩時間",
+              "reading": "きゅうけいじかん"
+            },
+            {
+              "base": "食事",
+              "reading": "しょくじ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ええ，いいですよ。",
+          "zh": "嗯，好啊。",
+          "zh_source": "ai",
+          "reading": "ええ，いいですよ。",
+          "ruby": []
+        },
+        {
+          "speaker": "小野",
+          "jp": "じゃあ，早く 行って お弁当を 買った ほうが いいですね。",
+          "zh": "那咱们最好早点儿去买盒饭。",
+          "zh_source": "ai",
+          "reading": "じゃあ，はやく いって おべんとうを かった ほうが いいですね。",
+          "ruby": [
+            {
+              "base": "早",
+              "reading": "はや"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "弁当",
+              "reading": "べんとう"
+            },
+            {
+              "base": "買",
+              "reading": "か"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson21-d7",
+      "page": 274,
+      "title": "应用课文 歌舞伎",
+      "part": 2,
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "言葉は 分かりませんでしたが，とても よかったです。",
+          "zh": "虽然听不懂台词，但演得真好。",
+          "zh_source": "ai",
+          "reading": "ことばは わかりませんでしたが，とても よかったです。",
+          "ruby": [
+            {
+              "base": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "base": "分",
+              "reading": "わ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "そうですね。課長に 感謝しましょう。",
+          "zh": "是啊，咱们得谢谢科长。",
+          "zh_source": "ai",
+          "reading": "そうですね。かちょうに かんしゃしましょう。",
+          "ruby": [
+            {
+              "base": "課長",
+              "reading": "かちょう"
+            },
+            {
+              "base": "感謝",
+              "reading": "かんしゃ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ええ。京劇も いいですが，歌舞伎も すばらしいですね。小野さんは 京劇を 見た ことが ありますか。",
+          "zh": "是啊。京剧很好，歌舞伎也很精彩。小野，你看过京剧吗？",
+          "zh_source": "ai",
+          "reading": "ええ。きょうげきも いいですが，かぶきも すばらしいですね。おのさんは きょうげきを みた ことが ありますか。",
+          "ruby": [
+            {
+              "base": "京劇",
+              "reading": "きょうげき"
+            },
+            {
+              "base": "歌舞伎",
+              "reading": "かぶき"
+            },
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "京劇",
+              "reading": "きょうげき"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "いいえ，一度も ありません。いつか 見たいですね。",
+          "zh": "没有，一次也没看过。真想找个机会看看。",
+          "zh_source": "ai",
+          "reading": "いいえ，いちども ありません。いつか みたいですね。",
+          "ruby": [
+            {
+              "base": "一度",
+              "reading": "いちど"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "じゃあ，ぜひ 北京へ 京劇を 見に 来て ください。",
+          "zh": "那请你一定来北京看京剧。",
+          "zh_source": "ai",
+          "reading": "じゃあ，ぜひ ペキンへ きょうげきを みに きて ください。",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "京劇",
+              "reading": "きょうげき"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 273,
+      "word": "歌舞伎",
+      "reading": "かぶき",
+      "pos": null,
+      "meaning": "歌舞伎",
+      "category": "传统表演艺术、文化"
+    },
+    {
+      "page": 273,
+      "word": "能",
+      "reading": "のう",
+      "pos": null,
+      "meaning": "能",
+      "category": "传统表演艺术、文化"
+    },
+    {
+      "page": 273,
+      "word": "狂言",
+      "reading": "きょうげん",
+      "pos": null,
+      "meaning": "狂言",
+      "category": "传统表演艺术、文化"
+    },
+    {
+      "page": 273,
+      "word": "文楽",
+      "reading": "ぶんらく",
+      "pos": null,
+      "meaning": "木偶净琉璃戏",
+      "category": "传统表演艺术、文化"
+    },
+    {
+      "page": 273,
+      "word": "華道",
+      "reading": "かどう",
+      "pos": null,
+      "meaning": "花道",
+      "category": "传统表演艺术、文化"
+    },
+    {
+      "page": 273,
+      "word": "茶道",
+      "reading": "さどう",
+      "pos": null,
+      "meaning": "茶道",
+      "category": "传统表演艺术、文化"
+    },
+    {
+      "page": 273,
+      "word": "書道",
+      "reading": "しょどう",
+      "pos": null,
+      "meaning": "书法",
+      "category": "传统表演艺术、文化"
+    },
+    {
+      "page": 278,
+      "word": "言葉",
+      "reading": "ことば",
+      "pos": "名",
+      "meaning": "语言",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "メールアドレス",
+      "reading": "メールアドレス",
+      "pos": "名",
+      "meaning": "邮件地址",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "連休",
+      "reading": "れんきゅう",
+      "pos": "名",
+      "meaning": "连休",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "ゴールデンウィーク",
+      "reading": "ゴールデンウィーク",
+      "pos": "名",
+      "meaning": "黄金周",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "終わり",
+      "reading": "おわり",
+      "pos": "名",
+      "meaning": "结束",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "休憩時間",
+      "reading": "きゅうけいじかん",
+      "pos": "名",
+      "meaning": "休息时间",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "京劇",
+      "reading": "きょうげき",
+      "pos": "名",
+      "meaning": "京剧",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "切符",
+      "reading": "きっぷ",
+      "pos": "名",
+      "meaning": "票（券）",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "体",
+      "reading": "からだ",
+      "pos": "名",
+      "meaning": "身体",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "地震",
+      "reading": "じしん",
+      "pos": "名",
+      "meaning": "地震",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "泥棒",
+      "reading": "どろぼう",
+      "pos": "名",
+      "meaning": "小偷，盗贼",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "駐車場",
+      "reading": "ちゅうしゃじょう",
+      "pos": "名",
+      "meaning": "停车场",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "渡します",
+      "reading": "わたします",
+      "pos": "动1",
+      "meaning": "交给",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "遅れます",
+      "reading": "おくれます",
+      "pos": "动2",
+      "meaning": "迟到",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "考えます",
+      "reading": "かんがえます",
+      "pos": "动2",
+      "meaning": "考虑",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "調べます",
+      "reading": "しらべます",
+      "pos": "动2",
+      "meaning": "调查",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "着ます",
+      "reading": "きます",
+      "pos": "动2",
+      "meaning": "穿",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "予約します",
+      "reading": "よやくします",
+      "pos": "动3",
+      "meaning": "预约，预定",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "感謝します",
+      "reading": "かんしゃします",
+      "pos": "动3",
+      "meaning": "感谢",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "運動します",
+      "reading": "うんどうします",
+      "pos": "动3",
+      "meaning": "运动",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "洗濯します",
+      "reading": "せんたくします",
+      "pos": "动3",
+      "meaning": "洗涤，洗",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "報告します",
+      "reading": "ほうこくします",
+      "pos": "动3",
+      "meaning": "报告",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "危ない",
+      "reading": "あぶない",
+      "pos": "形1",
+      "meaning": "危险",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "それとも",
+      "reading": "それとも",
+      "pos": "连",
+      "meaning": "还是，或者",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "東京タワー",
+      "reading": "とうきょうタワー",
+      "pos": "专",
+      "meaning": "东京塔",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "そんなに",
+      "reading": "そんなに",
+      "pos": null,
+      "meaning": "那么",
+      "category": null
+    },
+    {
+      "page": 278,
+      "word": "～過ぎ",
+      "reading": "～すぎ",
+      "pos": null,
+      "meaning": null,
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "lesson21-grammar",
+    "lesson21-grammar-2",
+    "lesson21-grammar-3",
+    "lesson21-grammar-4",
+    "lesson21-grammar-5"
+  ],
+  "expression_ids": [
+    "lesson21-expression",
+    "lesson21-expression-2",
+    "lesson21-expression-3",
+    "lesson21-expression-4",
+    "lesson21-expression-5"
+  ],
+  "readings": [
+    {
+      "page": 278,
+      "title": "专栏 三味線",
+      "description": "生词表下方独立的文化专栏，不属于对话、语法、表达及词语讲解或生词表。",
+      "raw": "歌舞伎是日本的传统表演艺术，歌舞伎中使用的日本乐器有“三味線（日本三弦）”“拍子木（梆子）”“太鼓（鼓）”“笛（笛子）”（☞ p. 296）。特别是“三味線”，它是歌舞伎中不可缺少的、十分重要的乐器。\n据说“三味線”来自中国的三弦。“三味線”如何传入日本有诸多说法，比较有力的说法是，16世纪传入琉球（现在的冲绳县），之后流入日本。传入日本后经过多次改良而成为现在这样的形状。\n在江户时代（17世纪）之后，随着歌舞伎的繁荣兴盛，“三味線”作为伴奏乐器而使用，不久形成了以“三味線”为基调的歌舞伎独特的韵味。"
+    }
+  ]
+}

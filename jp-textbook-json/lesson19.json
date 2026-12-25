@@ -1,0 +1,846 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级 上册",
+    "lesson": "第19课 部屋の かぎを 忘れないで ください",
+    "pdf_pages": [
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      252
+    ],
+    "generated_at": "2026-12-25"
+  },
+  "dialogues": [
+    {
+      "id": "lesson19-d1",
+      "page": 243,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "部屋の かぎを 忘れないで ください。",
+          "zh": "请别忘了房间钥匙。",
+          "zh_source": "ai",
+          "reading": "へやの かぎを わすれないで ください。",
+          "ruby": [
+            {
+              "base": "部屋",
+              "reading": "へや"
+            },
+            {
+              "base": "忘",
+              "reading": "わす"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "李さんは 今日 早く 帰らなければ なりません。",
+          "zh": "小李今天必须早点回家。",
+          "zh_source": "ai",
+          "reading": "りさんは きょう はやく かえらなければ なりません。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "早",
+              "reading": "はや"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "明日は 残業しなくても いいですよ。",
+          "zh": "明天不加班也可以。",
+          "zh_source": "ai",
+          "reading": "あしたは ざんぎょうしなくても いいですよ。",
+          "ruby": [
+            {
+              "base": "明日",
+              "reading": "あした"
+            },
+            {
+              "base": "残業",
+              "reading": "ざんぎょう"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "あの 人が 吉田課長ですよ。",
+          "zh": "那位就是吉田科长。",
+          "zh_source": "ai",
+          "reading": "あの ひとが よしだかちょうですよ。",
+          "ruby": [
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "吉田",
+              "reading": "よしだ"
+            },
+            {
+              "base": "課長",
+              "reading": "かちょう"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson19-d2",
+      "page": 243,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "その 品物に 触らないで ください。",
+          "zh": "请不要碰那件物品。",
+          "zh_source": "ai",
+          "reading": "その しなものに さわらないで ください。",
+          "ruby": [
+            {
+              "base": "品物",
+              "reading": "しなもの"
+            },
+            {
+              "base": "触",
+              "reading": "さわ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "あっ，すみません。",
+          "zh": "啊，对不起。",
+          "zh_source": "ai",
+          "reading": "あっ，すみません。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson19-d3",
+      "page": 243,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "李さん，いっしょに 食事に 行きませんか。",
+          "zh": "小李，一起去吃饭好吗？",
+          "zh_source": "ai",
+          "reading": "りさん，いっしょに しょくじに いきませんか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "食事",
+              "reading": "しょくじ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "すみません。今日は 早く 帰って，レポートを 書かなければ なりません。",
+          "zh": "不好意思。我今天必须早点回去写报告。",
+          "zh_source": "ai",
+          "reading": "すみません。きょうは はやく かえって，レポートを かかなければ なりません。",
+          "ruby": [
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "早",
+              "reading": "はや"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            },
+            {
+              "base": "書",
+              "reading": "か"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson19-d4",
+      "page": 243,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "先生，もう 薬を 飲まなくても いいですか。",
+          "zh": "医生，我可以不用再吃药了吗？",
+          "zh_source": "ai",
+          "reading": "せんせい，もう くすりを のまなくても いいですか。",
+          "ruby": [
+            {
+              "base": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "base": "薬",
+              "reading": "くすり"
+            },
+            {
+              "base": "飲",
+              "reading": "の"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "はい，いいですよ。",
+          "zh": "嗯，可以了。",
+          "zh_source": "ai",
+          "reading": "はい，いいですよ。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson19-d5",
+      "page": 243,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "吉田課長は いますか。",
+          "zh": "吉田科长在吗？",
+          "zh_source": "ai",
+          "reading": "よしだかちょうは いますか。",
+          "ruby": [
+            {
+              "base": "吉田",
+              "reading": "よしだ"
+            },
+            {
+              "base": "課長",
+              "reading": "かちょう"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "わたしが 吉田ですが…。",
+          "zh": "我就是吉田……",
+          "zh_source": "ai",
+          "reading": "わたしが よしだですが…。",
+          "ruby": [
+            {
+              "base": "吉田",
+              "reading": "よしだ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson19-d6",
+      "page": 248,
+      "title": "应用课文 スキー",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "小野さん、初めてですから、ちょっと怖いです。",
+          "zh": "小野女士，因为是第一次，所以有点害怕。",
+          "zh_source": "ai",
+          "reading": "おのさん、はじめてですから、ちょっとこわいです。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "初めて",
+              "reading": "はじめて"
+            },
+            {
+              "base": "怖い",
+              "reading": "こわい"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "心配しなくても いいですよ。ここは 初心者コースですから。",
+          "zh": "不用担心。因为这里是初学者滑道。",
+          "zh_source": "ai",
+          "reading": "しんぱいしなくても いいですよ。ここは しょしんしゃコースですから。",
+          "ruby": [
+            {
+              "base": "心配",
+              "reading": "しんぱい"
+            },
+            {
+              "base": "初心者",
+              "reading": "しょしんしゃ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "森さん、小野さん、待ってください。先に 行かないで ください。",
+          "zh": "森先生、小野女士，请等一下。请不要先走。",
+          "zh_source": "ai",
+          "reading": "もりさん、おのさん、まってください。さきに いかないで ください。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "待って",
+              "reading": "まって"
+            },
+            {
+              "base": "先に",
+              "reading": "さきに"
+            },
+            {
+              "base": "行かないで",
+              "reading": "いかないで"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "急がなくても いいですよ。わたしたちも ゆっくり 滑りますから。",
+          "zh": "不用着急。我们也会慢慢滑。",
+          "zh_source": "ai",
+          "reading": "いそがなくても いいですよ。わたしたちも ゆっくり すべりますから。",
+          "ruby": [
+            {
+              "base": "急がなくても",
+              "reading": "いそがなくても"
+            },
+            {
+              "base": "滑ります",
+              "reading": "すべります"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "李さん、スキーは どうですか。",
+          "zh": "小李，滑雪怎么样？",
+          "zh_source": "ai",
+          "reading": "りさん、スキーは どうですか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "何度も 転びましたが、とても おもしろいです。",
+          "zh": "虽然摔了好几次，但是非常有意思。",
+          "zh_source": "ai",
+          "reading": "なんども ころびましたが、とても おもしろいです。",
+          "ruby": [
+            {
+              "base": "何度も",
+              "reading": "なんども"
+            },
+            {
+              "base": "転びました",
+              "reading": "ころびました"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "そうですか。だいぶ 上手に なりましたよ。",
+          "zh": "是吗。已经变得相当擅长了。",
+          "zh_source": "ai",
+          "reading": "そうですか。だいぶ じょうずに なりましたよ。",
+          "ruby": [
+            {
+              "base": "上手に",
+              "reading": "じょうずに"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "本当ですか。でも、もっと 上手に なりたいです。",
+          "zh": "真的吗？不过，我想变得更擅长。",
+          "zh_source": "ai",
+          "reading": "ほんとうですか。でも、もっと じょうずに なりたいです。",
+          "ruby": [
+            {
+              "base": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "base": "上手に",
+              "reading": "じょうずに"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "じゃあ、もっと 練習しなければ なりませんね。もう 一度 滑りますか。",
+          "zh": "那么，必须更加练习才行呢。再滑一次吗？",
+          "zh_source": "ai",
+          "reading": "じゃあ、もっと れんしゅうしなければ なりませんね。もう いちど すべりますか。",
+          "ruby": [
+            {
+              "base": "練習しなければ",
+              "reading": "れんしゅうしなければ"
+            },
+            {
+              "base": "一度",
+              "reading": "いちど"
+            },
+            {
+              "base": "滑りますか",
+              "reading": "すべりますか"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "はい。今度は 先に 滑っても いいですか。",
+          "zh": "好的。这次我可以先滑吗？",
+          "zh_source": "ai",
+          "reading": "はい。こんどは さきに すべっても いいですか。",
+          "ruby": [
+            {
+              "base": "今度",
+              "reading": "こんど"
+            },
+            {
+              "base": "先に",
+              "reading": "さきに"
+            },
+            {
+              "base": "滑っても",
+              "reading": "すべっても"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "いいですよ。でも、上級者の コースには 入らないで ください。",
+          "zh": "可以。不过，请不要进入高级者的滑道。",
+          "zh_source": "ai",
+          "reading": "いいですよ。でも、じょうきゅうしゃの コースには はいらないで ください。",
+          "ruby": [
+            {
+              "base": "上級者",
+              "reading": "じょうきゅうしゃ"
+            },
+            {
+              "base": "入らないで",
+              "reading": "はいらないで"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "大丈夫です。心配しないで ください。",
+          "zh": "没关系。请不要担心。",
+          "zh_source": "ai",
+          "reading": "だいじょうぶです。しんぱいしないで ください。",
+          "ruby": [
+            {
+              "base": "大丈夫",
+              "reading": "だいじょうぶ"
+            },
+            {
+              "base": "心配しないで",
+              "reading": "しんぱいしないで"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 252,
+      "word": "しなもの",
+      "reading": "しなもの",
+      "pos": "名",
+      "meaning": "物品，商品",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "おさら",
+      "reading": "おさら",
+      "pos": "名",
+      "meaning": "盘子",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "ごみ",
+      "reading": "ごみ",
+      "pos": "名",
+      "meaning": "垃圾",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "しょしんしゃ",
+      "reading": "しょしんしゃ",
+      "pos": "名",
+      "meaning": "初学者",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "じょうきゅうしゃ",
+      "reading": "じょうきゅうしゃ",
+      "pos": "名",
+      "meaning": "熟练者",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "こうきゅう",
+      "reading": "こうきゅう",
+      "pos": "名",
+      "meaning": "高级",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "じょうきゅうクラス",
+      "reading": "じょうきゅうクラス",
+      "pos": "名",
+      "meaning": "高级班",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "えいかいわ",
+      "reading": "えいかいわ",
+      "pos": "名",
+      "meaning": "英语会话",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "コース",
+      "reading": "コース",
+      "pos": "名",
+      "meaning": "路线，滑道",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "スキー",
+      "reading": "スキー",
+      "pos": "名",
+      "meaning": "滑雪",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "レポート",
+      "reading": "レポート",
+      "pos": "名",
+      "meaning": "报告",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "パスポート",
+      "reading": "パスポート",
+      "pos": "名",
+      "meaning": "护照",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "のど",
+      "reading": "のど",
+      "pos": "名",
+      "meaning": "喉咙",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "さわります",
+      "reading": "さわります",
+      "pos": "动1",
+      "meaning": "碰，触",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "ぬぎます",
+      "reading": "ぬぎます",
+      "pos": "动1",
+      "meaning": "脱",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "ころびます",
+      "reading": "ころびます",
+      "pos": "动1",
+      "meaning": "摔，摔倒，跌倒",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "かわきます",
+      "reading": "かわきます",
+      "pos": "动1",
+      "meaning": "渴",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "なおります",
+      "reading": "なおります",
+      "pos": "动1",
+      "meaning": "痊愈，医好",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "すべります",
+      "reading": "すべります",
+      "pos": "动1",
+      "meaning": "滑，滑行",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "よびます",
+      "reading": "よびます",
+      "pos": "动1",
+      "meaning": "呼喊",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "かえします",
+      "reading": "かえします",
+      "pos": "动1",
+      "meaning": "归还",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "てつだいます",
+      "reading": "てつだいます",
+      "pos": "动1",
+      "meaning": "帮忙",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "はこびます",
+      "reading": "はこびます",
+      "pos": "动1",
+      "meaning": "搬运",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "なくします",
+      "reading": "なくします",
+      "pos": "动1",
+      "meaning": "丢，丢失",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "おとします",
+      "reading": "おとします",
+      "pos": "动1",
+      "meaning": "掉，使落下",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "おきます",
+      "reading": "おきます",
+      "pos": "动1",
+      "meaning": "放置",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "はらいます",
+      "reading": "はらいます",
+      "pos": "动1",
+      "meaning": "支付",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "たちます",
+      "reading": "たちます",
+      "pos": "动1",
+      "meaning": "站，立",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "わすれます",
+      "reading": "わすれます",
+      "pos": "动2",
+      "meaning": "忘记",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "あわてます",
+      "reading": "あわてます",
+      "pos": "动2",
+      "meaning": "慌张，惊慌，着急",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "すてます",
+      "reading": "すてます",
+      "pos": "动2",
+      "meaning": "扔，扔掉",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "ざんぎょうします",
+      "reading": "ざんぎょうします",
+      "pos": "动2",
+      "meaning": "加班",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "しんぱいします",
+      "reading": "しんぱいします",
+      "pos": "动3",
+      "meaning": "担心",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "ほんとう",
+      "reading": "ほんとう",
+      "pos": "形2",
+      "meaning": "真的，真正",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "はやく",
+      "reading": "はやく",
+      "pos": "副",
+      "meaning": "早点儿",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "やっと",
+      "reading": "やっと",
+      "pos": "副",
+      "meaning": "好不容易，终于",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "だいぶ",
+      "reading": "だいぶ",
+      "pos": "副",
+      "meaning": "很，相当地",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "はじめて",
+      "reading": "はじめて",
+      "pos": "副",
+      "meaning": "第一次",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "さきに",
+      "reading": "さきに",
+      "pos": "副",
+      "meaning": "先",
+      "category": null
+    },
+    {
+      "page": 252,
+      "word": "やまだ",
+      "reading": "やまだ",
+      "pos": "专",
+      "meaning": "山田",
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "lesson19-grammar",
+    "lesson19-grammar-2",
+    "lesson19-grammar-3",
+    "lesson19-grammar-4",
+    "lesson19-grammar-5"
+  ],
+  "expression_ids": [
+    "lesson19-expression",
+    "lesson19-expression-2",
+    "lesson19-expression-3",
+    "lesson19-expression-4",
+    "lesson19-expression-5"
+  ],
+  "readings": [
+    {
+      "page": 247,
+      "title": "第5单元 小李在日本迎新春：残業",
+      "description": "单元末说明性栏目，非第19课的语法、表达及词语讲解或单词表。",
+      "raw": "6. 残業\n公司职员在工作时间以外工作，称为“残業（加班）”。以前一般以为日本的工薪人员无一例外地都要加班，但近年来一部分年轻人为了提高自己的生活质量，不仅不主动、积极地加班，甚至即使上司要求加班也予以拒绝。不过，与此同时，由于工作量大，上班时间内无法完成，所以不拿报酬在超出规定的加班时间后仍继续加班的人也为数不少。"
+    },
+    {
+      "page": 247,
+      "title": "第5单元 小李在日本迎新春：スキー",
+      "description": "单元末说明性栏目，非第19课的语法、表达及词语讲解或单词表。",
+      "raw": "7. *スキー\n日本地形南北狭长，全国多山，因此许多地方冬天积雪，具备享受滑雪、单板滑雪等冬季体育运动的条件。这样，城市里的人们也开车或乘坐滑雪旅游专车、火车等通向滑雪场。应用课文中的“新潟县苗场滑雪场”从东京开车两个小时左右即可到达。\n\n滑雪场配备不同的滑道，滑雪技术水平不一的人可以尽情享受。山坡平缓的部分是面向初学者的滑道，山坡陡峭的部分是面向熟练者的滑道。有时，会发生初学者在不知情的情况下滑进熟练者的滑道，因而受伤的事故，因此应用课文中小野提醒小李注意。\n\n体育运动\n卓球 乒乓球；野球 棒球；サッカー 足球；バスケットボール 篮球；バレーボール 排球；ソフトボール 垒球；ラグビー 橄榄球；ハンドボール 手球；アメリカンフットボール 美国式足球；バドミントン 羽毛球；ラクローズ 兜网球；ホッケー 曲棍球；柔道 柔道；剣道 剑术；相撲 相扑；スキー 滑雪；スケート 滑冰；スノーボード 单板滑雪；スケートボード 滑板车；水泳 游泳；ヨット 帆船；マラソン 马拉松；スカイダイビング 跳伞"
+    },
+    {
+      "page": 252,
+      "title": "专栏 冬季的体育运动",
+      "description": "单元/课后文化说明栏目，不属于第19课的语法、表达及词语讲解或单词表。",
+      "raw": "提起冬季的体育运动，有名的是滑雪和溜冰。在日本，“スノーボード Snowboard（单板滑雪）”在年轻人中间正掀起一股热潮。\n\n“单板滑雪”是侧身站在滑雪板上滑雪的比赛项目，据说20世纪60年代起源于美国，70年代传入日本，当时参加比赛的人很少，因此鲜为人知。进入80年代之后，举办大型的比赛活动，参加这项比赛活动的人才渐渐多了起来。\n\n1998年长野举办的冬季奥运会将其规定为正式项目后，国际上都认可了这项运动。\n\n“单板滑雪”刚进入日本的时候，常常可以看到极少数人在滑雪场的角落里默默地滑着，但最近，滑雪场为“单板滑雪”设立了专用滑道，“スノボー”这一略称也固定了下来。冬季滑雪场因有很多以滑雪、“单板滑雪”为乐趣的人们，显得热闹异常。"
+    }
+  ]
+}

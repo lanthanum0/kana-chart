@@ -117,6 +117,17 @@
               "title": "第16课 ホテルの 部屋は 広くて 明るいです"
             },
             {
+              "id": "unit4-end",
+              "file": "unit04.json",
+              "title": "第4单元末"
+            }
+          ]
+        },
+        {
+          "id": "unit5",
+          "title": "第5单元",
+          "lessons": [
+            {
               "id": "lesson17",
               "file": "lesson17.json",
               "title": "第17课 わたしは 新しい 洋服が 欲しいです"
@@ -127,9 +138,30 @@
               "title": "第18课 携帯電話は とても 小さく なりました"
             },
             {
-              "id": "unit4-end",
-              "file": "unit04.json",
-              "title": "第4单元末"
+              "id": "lesson19",
+              "file": "lesson19.json",
+              "title": "第19课 部屋の かぎを 忘れないで ください"
+            },
+            {
+              "id": "lesson20",
+              "file": "lesson20.json",
+              "title": "第20课 スミスさんは ピアノを 弾く ことが できます"
+            },
+            {
+              "id": "unit5-end",
+              "file": "unit05.json",
+              "title": "第5单元末"
+            }
+          ]
+        },
+        {
+          "id": "unit6",
+          "title": "第6单元",
+          "lessons": [
+            {
+              "id": "lesson21",
+              "file": "lesson21.json",
+              "title": "第21课 わたしは すき焼きを 食べた ことが あります"
             }
           ]
         }
