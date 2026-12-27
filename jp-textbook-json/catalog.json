@@ -162,6 +162,26 @@
               "id": "lesson21",
               "file": "lesson21.json",
               "title": "第21课 わたしは すき焼きを 食べた ことが あります"
+            },
+            {
+              "id": "lesson22",
+              "file": "lesson22.json",
+              "title": "第22课 森さんは 毎晩 テレビを 見る"
+            },
+            {
+              "id": "lesson23",
+              "file": "lesson23.json",
+              "title": "第23课 休みの日、散歩したり 買い物に 行ったり します"
+            },
+            {
+              "id": "lesson24",
+              "file": "lesson24.json",
+              "title": "第24课 李さんは もうすぐ 来ると 思います"
+            },
+            {
+              "id": "unit6-end",
+              "file": "unit06.json",
+              "title": "第6单元末"
             }
           ]
         }

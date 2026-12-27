@@ -1,0 +1,854 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级上册（第二版）",
+    "lesson": "第22課 森さんは 毎晩 テレビを 見る",
+    "pdf_pages": [
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      288
+    ],
+    "generated_at": "2026-12-27"
+  },
+  "dialogues": [
+    {
+      "id": "lesson22-d1",
+      "page": 279,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "森さんは 毎晩 テレビを 見る。",
+          "zh": "森先生每天晚上都看电视。",
+          "zh_source": "ai",
+          "reading": "もりさんは まいばん テレビを みる。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "毎晩",
+              "reading": "まいばん"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "昨日は とても 忙しかった。",
+          "zh": "昨天非常忙。",
+          "zh_source": "ai",
+          "reading": "きのうは とても いそがしかった。",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "忙",
+              "reading": "いそが"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "コンピュータは 簡単では ない。",
+          "zh": "电脑并不简单。",
+          "zh_source": "ai",
+          "reading": "コンピュータは かんたんでは ない。",
+          "ruby": [
+            {
+              "base": "簡単",
+              "reading": "かんたん"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "今日は 曇りだ。",
+          "zh": "今天是阴天。",
+          "zh_source": "ai",
+          "reading": "きょうは くもりだ。",
+          "ruby": [
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "曇",
+              "reading": "くも"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson22-d2",
+      "page": 279,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "明日 ボーリングに 行かない？",
+          "zh": "明天去打保龄球吗？",
+          "zh_source": "ai",
+          "reading": "あした ボーリングに いかない？",
+          "ruby": [
+            {
+              "base": "明日",
+              "reading": "あした"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ごめん。明日は 仕事が あるから…。",
+          "zh": "抱歉，明天我有工作……",
+          "zh_source": "ai",
+          "reading": "ごめん。あしたは しごとが あるから…。",
+          "ruby": [
+            {
+              "base": "明日",
+              "reading": "あした"
+            },
+            {
+              "base": "仕事",
+              "reading": "しごと"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson22-d3",
+      "page": 279,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "昨日の 試験，どうだった？",
+          "zh": "昨天的考试怎么样？",
+          "zh_source": "ai",
+          "reading": "きのうの しけん，どうだった？",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "試験",
+              "reading": "しけん"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ちょっと 難しかったけど，まあまあ できたよ。",
+          "zh": "有点难，不过考得还可以。",
+          "zh_source": "ai",
+          "reading": "ちょっと むずかしかったけど，まあまあ できたよ。",
+          "ruby": [
+            {
+              "base": "難",
+              "reading": "むずか"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson22-d4",
+      "page": 279,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "この ネクタイ，派手？",
+          "zh": "这条领带花哨吗？",
+          "zh_source": "ai",
+          "reading": "この ネクタイ，はで？",
+          "ruby": [
+            {
+              "base": "派手",
+              "reading": "はで"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ううん，全然 派手じゃないわ。",
+          "zh": "不，一点儿也不花哨。",
+          "zh_source": "ai",
+          "reading": "ううん，ぜんぜん はでじゃないわ。",
+          "ruby": [
+            {
+              "base": "全然",
+              "reading": "ぜんぜん"
+            },
+            {
+              "base": "派手",
+              "reading": "はで"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson22-d5",
+      "page": 279,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "森さんの 電話番号，知ってる？",
+          "zh": "你知道森先生的电话号码吗？",
+          "zh_source": "ai",
+          "reading": "もりさんの でんわばんごう，しってる？",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "電話番号",
+              "reading": "でんわばんごう"
+            },
+            {
+              "base": "知",
+              "reading": "し"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "うん，知ってる。3493－3945 だよ。",
+          "zh": "嗯，知道。是3493-3945。",
+          "zh_source": "ai",
+          "reading": "うん，しってる。さんよんきゅうさんのさんきゅうよんご だよ。",
+          "ruby": [
+            {
+              "base": "知",
+              "reading": "し"
+            },
+            {
+              "base": "3493",
+              "reading": "さんよんきゅうさん"
+            },
+            {
+              "base": "－",
+              "reading": "の"
+            },
+            {
+              "base": "3945",
+              "reading": "さんきゅうよんご"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson22-d6",
+      "page": 284,
+      "title": "应用课文 友達",
+      "part": 1,
+      "context": "一天下午，小野的朋友清水给小野打来电话。（手机响了）",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "もしもし，小野です。",
+          "zh": "喂，我是小野。",
+          "zh_source": "ai",
+          "reading": "もしもし，おのです。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            }
+          ]
+        },
+        {
+          "speaker": "清水",
+          "jp": "小野さん？ 清水だけど。",
+          "zh": "是小野吗？我是清水。",
+          "zh_source": "ai",
+          "reading": "おのさん？ しみずだけど。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "清水",
+              "reading": "しみず"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ああ，清水君，どうしたの？",
+          "zh": "啊，清水，有什么事吗？",
+          "zh_source": "ai",
+          "reading": "ああ，しみずくん，どうしたの？",
+          "ruby": [
+            {
+              "base": "清水",
+              "reading": "しみず"
+            },
+            {
+              "base": "君",
+              "reading": "くん"
+            }
+          ]
+        },
+        {
+          "speaker": "清水",
+          "jp": "最近 太田から 連絡 あった？",
+          "zh": "最近太田跟你联系过吗？",
+          "zh_source": "ai",
+          "reading": "さいきん おおたから れんらく あった？",
+          "ruby": [
+            {
+              "base": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "base": "太田",
+              "reading": "おおた"
+            },
+            {
+              "base": "連絡",
+              "reading": "れんらく"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "太田君から？ ううん，ないわよ。どうして？",
+          "zh": "太田？没有啊。怎么了？",
+          "zh_source": "ai",
+          "reading": "おおたくんから？ ううん，ないわよ。どうして？",
+          "ruby": [
+            {
+              "base": "太田",
+              "reading": "おおた"
+            },
+            {
+              "base": "君",
+              "reading": "くん"
+            }
+          ]
+        },
+        {
+          "speaker": "清水",
+          "jp": "太田，今度 中国へ 転勤だって。",
+          "zh": "听说太田这次要调到中国工作。",
+          "zh_source": "ai",
+          "reading": "おおた，こんど ちゅうごくへ てんきんだって。",
+          "ruby": [
+            {
+              "base": "太田",
+              "reading": "おおた"
+            },
+            {
+              "base": "今度",
+              "reading": "こんど"
+            },
+            {
+              "base": "中国",
+              "reading": "ちゅうごく"
+            },
+            {
+              "base": "転勤",
+              "reading": "てんきん"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "本当に？ いつ 行くの？",
+          "zh": "真的吗？什么时候去？",
+          "zh_source": "ai",
+          "reading": "ほんとうに？ いつ いくの？",
+          "ruby": [
+            {
+              "base": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "清水",
+          "jp": "たしか 来月だよ。",
+          "zh": "我记得是下个月。",
+          "zh_source": "ai",
+          "reading": "たしか らいげつだよ。",
+          "ruby": [
+            {
+              "base": "来月",
+              "reading": "らいげつ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "急ね。中国の どこ？ 期間は どのぐらい？",
+          "zh": "真突然啊。去中国哪里？去多久？",
+          "zh_source": "ai",
+          "reading": "きゅうね。ちゅうごくの どこ？ きかんは どのぐらい？",
+          "ruby": [
+            {
+              "base": "急",
+              "reading": "きゅう"
+            },
+            {
+              "base": "中国",
+              "reading": "ちゅうごく"
+            },
+            {
+              "base": "期間",
+              "reading": "きかん"
+            }
+          ]
+        },
+        {
+          "speaker": "清水",
+          "jp": "北京だって。期間は 4年か 5年かな。",
+          "zh": "听说是北京。大概四五年吧。",
+          "zh_source": "ai",
+          "reading": "ペキンだって。きかんは よねんか ごねんかな。",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "期間",
+              "reading": "きかん"
+            },
+            {
+              "base": "4年",
+              "reading": "よねん"
+            },
+            {
+              "base": "5年",
+              "reading": "ごねん"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ずいぶん 長いわね。太田君 1人で 行くの？",
+          "zh": "时间可真长啊。太田一个人去吗？",
+          "zh_source": "ai",
+          "reading": "ずいぶん ながいわね。おおたくん ひとりで いくの？",
+          "ruby": [
+            {
+              "base": "長",
+              "reading": "なが"
+            },
+            {
+              "base": "太田",
+              "reading": "おおた"
+            },
+            {
+              "base": "君",
+              "reading": "くん"
+            },
+            {
+              "base": "1人",
+              "reading": "ひとり"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "清水",
+          "jp": "いや，奥さんも いっしょだよ。来週 送別会を するけど，都合は どうかな？",
+          "zh": "不，他太太也一起去。下周要开欢送会，你有空吗？",
+          "zh_source": "ai",
+          "reading": "いや，おくさんも いっしょだよ。らいしゅう そうべつかいを するけど，つごうは どうかな？",
+          "ruby": [
+            {
+              "base": "奥",
+              "reading": "おく"
+            },
+            {
+              "base": "来週",
+              "reading": "らいしゅう"
+            },
+            {
+              "base": "送別会",
+              "reading": "そうべつかい"
+            },
+            {
+              "base": "都合",
+              "reading": "つごう"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええと，火曜日は 予定が あるけど，それ以外は 大丈夫よ。",
+          "zh": "嗯，星期二有安排，其他时间都可以。",
+          "zh_source": "ai",
+          "reading": "ええと，かようびは よていが あるけど，それいがいは だいじょうぶよ。",
+          "ruby": [
+            {
+              "base": "火曜日",
+              "reading": "かようび"
+            },
+            {
+              "base": "予定",
+              "reading": "よてい"
+            },
+            {
+              "base": "以外",
+              "reading": "いがい"
+            },
+            {
+              "base": "大丈夫",
+              "reading": "だいじょうぶ"
+            }
+          ]
+        },
+        {
+          "speaker": "清水",
+          "jp": "分かった。じゃあ，また 連絡するよ。",
+          "zh": "知道了。那回头再联系你。",
+          "zh_source": "ai",
+          "reading": "わかった。じゃあ，また れんらくするよ。",
+          "ruby": [
+            {
+              "base": "分",
+              "reading": "わ"
+            },
+            {
+              "base": "連絡",
+              "reading": "れんらく"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson22-d7",
+      "page": 284,
+      "title": "应用课文 友達",
+      "part": 2,
+      "context": "（通话结束）",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "お友達からですか，小野さん？",
+          "zh": "小野，是朋友打来的吗？",
+          "zh_source": "ai",
+          "reading": "おともだちからですか，おのさん？",
+          "ruby": [
+            {
+              "base": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "base": "小野",
+              "reading": "おの"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "あっ，分かりました？",
+          "zh": "啊，听出来了？",
+          "zh_source": "ai",
+          "reading": "あっ，わかりました？",
+          "ruby": [
+            {
+              "base": "分",
+              "reading": "わ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ええ。いつもの 話し方じゃ ありませんでしたから。",
+          "zh": "嗯，因为您说话的方式和平时不一样。",
+          "zh_source": "ai",
+          "reading": "ええ。いつもの はなしかたじゃ ありませんでしたから。",
+          "ruby": [
+            {
+              "base": "話",
+              "reading": "はな"
+            },
+            {
+              "base": "方",
+              "reading": "かた"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 288,
+      "word": "スキー場",
+      "reading": "スキーじょう",
+      "pos": "名",
+      "meaning": "滑雪场",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "送別会",
+      "reading": "そうべつかい",
+      "pos": "名",
+      "meaning": "欢送会",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "都合",
+      "reading": "つごう",
+      "pos": "名",
+      "meaning": "方便；情况",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "予定",
+      "reading": "よてい",
+      "pos": "名",
+      "meaning": "预计，预定",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "おもちゃ",
+      "reading": "おもちゃ",
+      "pos": "名",
+      "meaning": "玩具",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "火事",
+      "reading": "かじ",
+      "pos": "名",
+      "meaning": "火灾",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "時間",
+      "reading": "じかん",
+      "pos": "名",
+      "meaning": "时间，期间",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "転勤",
+      "reading": "てんきん",
+      "pos": "名",
+      "meaning": "调动工作",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "携帯",
+      "reading": "けいたい",
+      "pos": "名",
+      "meaning": "手机",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "バドミントン",
+      "reading": "バドミントン",
+      "pos": "名",
+      "meaning": "羽毛球",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "ラケット",
+      "reading": "ラケット",
+      "pos": "名",
+      "meaning": "球拍",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "奥さん",
+      "reading": "おくさん",
+      "pos": "名",
+      "meaning": "夫人，（别人的）爱人",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "歌手",
+      "reading": "かしゅ",
+      "pos": "名",
+      "meaning": "歌手",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "大統領",
+      "reading": "だいとうりょう",
+      "pos": "名",
+      "meaning": "总统",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "やります",
+      "reading": "やります",
+      "pos": "动1",
+      "meaning": "做",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "うれしい",
+      "reading": "うれしい",
+      "pos": "形1",
+      "meaning": "高兴",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "眠い",
+      "reading": "ねむい",
+      "pos": "形1",
+      "meaning": "困倦",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "重い",
+      "reading": "おもい",
+      "pos": "形1",
+      "meaning": "重，沉重",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "急",
+      "reading": "きゅう",
+      "pos": "形2",
+      "meaning": "突然；紧急",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "まあまあ",
+      "reading": "まあまあ",
+      "pos": "副",
+      "meaning": "大致，还算",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "あんまり",
+      "reading": "あんまり",
+      "pos": "副",
+      "meaning": "太，非常，过于",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "ごめん",
+      "reading": "ごめん",
+      "pos": "叹",
+      "meaning": "抱歉，请原谅",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "ううん／いや",
+      "reading": "ううん／いや",
+      "pos": "叹",
+      "meaning": "不",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "うん",
+      "reading": "うん",
+      "pos": "叹",
+      "meaning": "嗯",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "清水",
+      "reading": "しみず",
+      "pos": "专",
+      "meaning": "清水",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "太田",
+      "reading": "おおた",
+      "pos": "专",
+      "meaning": "太田",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "モーツァルト",
+      "reading": "モーツァルト",
+      "pos": "专",
+      "meaning": "莫扎特",
+      "category": null
+    },
+    {
+      "page": 288,
+      "word": "ディズニーランド",
+      "reading": "ディズニーランド",
+      "pos": "专",
+      "meaning": "迪斯尼乐园",
+      "category": null
+    }
+  ],
+  "grammar_ids": [
+    "plain-style",
+    "plain-verb-forms",
+    "plain-i-adjective-forms",
+    "plain-na-adjective-forms",
+    "plain-noun-predicate-forms",
+    "kedo-contrast"
+  ],
+  "expression_ids": [
+    "plain-conversation",
+    "plain-question",
+    "un-uun",
+    "kana-particle",
+    "no-particle",
+    "tte-hearsay",
+    "plain-omission",
+    "wa-yo-sentence-final",
+    "telephone-number-reading",
+    "kata-method"
+  ]
+}

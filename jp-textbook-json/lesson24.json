@@ -1,0 +1,791 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级上册（第二版）",
+    "lesson": "第24课 李さんは もう すぐ 来ると 思います",
+    "pdf_pages": [
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      308
+    ],
+    "generated_at": "2026-12-27"
+  },
+  "dialogues": [
+    {
+      "id": "lesson24-d1",
+      "page": 299,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "李さんは もう すぐ 来ると 思います。",
+          "zh": "我想小李马上就来。",
+          "zh_source": "ai",
+          "reading": "りさんは もう すぐ くると おもいます。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "来",
+              "reading": "く"
+            },
+            {
+              "base": "思",
+              "reading": "おも"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "陳さんは パーティーに 行くと 言いました。",
+          "zh": "小陈说要去参加聚会。",
+          "zh_source": "ai",
+          "reading": "ちんさんは パーティーに いくと いいました。",
+          "ruby": [
+            {
+              "base": "陳",
+              "reading": "ちん"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "すみません、頭が 痛いんです。",
+          "zh": "对不起，我头疼。",
+          "zh_source": "ai",
+          "reading": "すみません、あたまが いたいんです。",
+          "ruby": [
+            {
+              "base": "頭",
+              "reading": "あたま"
+            },
+            {
+              "base": "痛",
+              "reading": "いた"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "東京タワーへ 行きたいんですが、どうやって 行きますか。",
+          "zh": "我想去东京塔，请问怎么走？",
+          "zh_source": "ai",
+          "reading": "とうきょうタワーへ いきたいんですが、どうやって いきますか。",
+          "ruby": [
+            {
+              "base": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson24-d2",
+      "page": 299,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "日本の 音楽に ついて どう 思いますか。",
+          "zh": "你觉得日本音乐怎么样？",
+          "zh_source": "ai",
+          "reading": "にほんの おんがくに ついて どう おもいますか。",
+          "ruby": [
+            {
+              "base": "日本",
+              "reading": "にほん"
+            },
+            {
+              "base": "音楽",
+              "reading": "おんがく"
+            },
+            {
+              "base": "思",
+              "reading": "おも"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "すばらしいと 思います。",
+          "zh": "我觉得很棒。",
+          "zh_source": "ai",
+          "reading": "すばらしいと おもいます。",
+          "ruby": [
+            {
+              "base": "思",
+              "reading": "おも"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson24-d3",
+      "page": 299,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "課長は 何と 言いましたか。",
+          "zh": "科长说了什么？",
+          "zh_source": "ai",
+          "reading": "かちょうは なんと いいましたか。",
+          "ruby": [
+            {
+              "base": "課長",
+              "reading": "かちょう"
+            },
+            {
+              "base": "何",
+              "reading": "なん"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "午後から 出かけると 言いました。",
+          "zh": "他说下午要出去。",
+          "zh_source": "ai",
+          "reading": "ごごから でかけると いいました。",
+          "ruby": [
+            {
+              "base": "午後",
+              "reading": "ごご"
+            },
+            {
+              "base": "出",
+              "reading": "で"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson24-d4",
+      "page": 299,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "どうして 食べないんですか。",
+          "zh": "为什么不吃呢？",
+          "zh_source": "ai",
+          "reading": "どうして たべないんですか。",
+          "ruby": [
+            {
+              "base": "食",
+              "reading": "た"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "もう おなかが いっぱいなんです。",
+          "zh": "已经吃饱了。",
+          "zh_source": "ai",
+          "reading": "もう おなかが いっぱいなんです。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson24-d5",
+      "page": 299,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "李さんを 探して いるんですが、どこに いますか。",
+          "zh": "我正在找小李，她在哪里？",
+          "zh_source": "ai",
+          "reading": "りさんを さがして いるんですが、どこに いますか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "探",
+              "reading": "さが"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "会議室に いると 思います。",
+          "zh": "我想她在会议室。",
+          "zh_source": "ai",
+          "reading": "かいぎしつに いると おもいます。",
+          "ruby": [
+            {
+              "base": "会議室",
+              "reading": "かいぎしつ"
+            },
+            {
+              "base": "思",
+              "reading": "おも"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson24-d6",
+      "page": 304,
+      "title": "应用课文 见送",
+      "part": 1,
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "とうとう お別れですね。",
+          "zh": "终于要分别了。",
+          "zh_source": "ai",
+          "reading": "とうとう おわかれですね。",
+          "ruby": [
+            {
+              "base": "別",
+              "reading": "わか"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ありがとう ございました。本当に お世話に なりました。",
+          "zh": "谢谢。承蒙你们一直以来的关照。",
+          "zh_source": "ai",
+          "reading": "ありがとう ございました。ほんとうに おせわに なりました。",
+          "ruby": [
+            {
+              "base": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "base": "世話",
+              "reading": "せわ"
+            },
+            {
+              "base": "成",
+              "reading": "な"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "こちらこそ。短い 間でしたが、とても 楽しかったですよ。",
+          "zh": "我才要谢谢你。虽然时间很短，但非常愉快。",
+          "zh_source": "ai",
+          "reading": "こちらこそ。みじかい あいだでしたが、とても たのしかったですよ。",
+          "ruby": [
+            {
+              "base": "短",
+              "reading": "みじか"
+            },
+            {
+              "base": "間",
+              "reading": "あいだ"
+            },
+            {
+              "base": "楽",
+              "reading": "たの"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "課長は 出張中ですが、李さんに よろしくと 言って いましたよ。",
+          "zh": "科长正在出差，不过他说请向小李问好。",
+          "zh_source": "ai",
+          "reading": "かちょうは しゅっちょうちゅうですが、りさんに よろしくと いって いましたよ。",
+          "ruby": [
+            {
+              "base": "課長",
+              "reading": "かちょう"
+            },
+            {
+              "base": "出張中",
+              "reading": "しゅっちょうちゅう"
+            },
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "そうですか。どうぞ 吉田課長に よろしく お伝え ください。",
+          "zh": "是吗？请代我向吉田科长问好。",
+          "zh_source": "ai",
+          "reading": "そうですか。どうぞ よしだかちょうに よろしく おつたえ ください。",
+          "ruby": [
+            {
+              "base": "吉田課長",
+              "reading": "よしだかちょう"
+            },
+            {
+              "base": "伝",
+              "reading": "つた"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ええ、必ず 伝えます。",
+          "zh": "好的，我一定转告。",
+          "zh_source": "ai",
+          "reading": "ええ、かならず つたえます。",
+          "ruby": [
+            {
+              "base": "必",
+              "reading": "かなら"
+            },
+            {
+              "base": "伝",
+              "reading": "つた"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson24-d7",
+      "page": 304,
+      "title": "应用课文 见送",
+      "part": 2,
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "これ、浴衣です。わたしが 作ったんですが、どうぞ。",
+          "zh": "这是浴衣，是我做的，请收下。",
+          "zh_source": "ai",
+          "reading": "これ、ゆかたです。わたしが つくったんですが、どうぞ。",
+          "ruby": [
+            {
+              "base": "浴衣",
+              "reading": "ゆかた"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "小野さんが 作ったんですか。すごいですね。ありがとう ございます。",
+          "zh": "是小野女士做的吗？真了不起。谢谢。",
+          "zh_source": "ai",
+          "reading": "おのさんが つくったんですか。すごいですね。ありがとう ございます。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "小野さん、森さん、いつか 北京へ 来て ください。",
+          "zh": "小野女士、森先生，请你们什么时候来北京。",
+          "zh_source": "ai",
+          "reading": "おのさん、もりさん、いつか ぺきんへ きて ください。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "北京",
+              "reading": "ぺきん"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ、必ず 行きます。今度は 京劇を 見ましょう。李さん、お元気で。",
+          "zh": "好的，一定去。下次我们看京剧吧。小李，请多保重。",
+          "zh_source": "ai",
+          "reading": "ええ、かならず いきます。こんどは きょうげきを みましょう。りさん、おげんきで。",
+          "ruby": [
+            {
+              "base": "必",
+              "reading": "かなら"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "今度",
+              "reading": "こんど"
+            },
+            {
+              "base": "京劇",
+              "reading": "きょうげき"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "元気",
+              "reading": "げんき"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ぼくも いつか 北京へ 行きたいと 思います。",
+          "zh": "我也想什么时候去北京。",
+          "zh_source": "ai",
+          "reading": "ぼくも いつか ぺきんへ いきたいと おもいます。",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ぺきん"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "思",
+              "reading": "おも"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "李さん、どうぞ お気を つけて。“再见！”",
+          "zh": "小李，请路上小心。再见！",
+          "zh_source": "ai",
+          "reading": "りさん、どうぞ おきを つけて。さいなら。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "気",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "さようなら。今度は 北京で 会いましょう。",
+          "zh": "再见。下次我们在北京见。",
+          "zh_source": "ai",
+          "reading": "さようなら。こんどは ぺきんで あいましょう。",
+          "ruby": [
+            {
+              "base": "今度",
+              "reading": "こんど"
+            },
+            {
+              "base": "北京",
+              "reading": "ぺきん"
+            },
+            {
+              "base": "会",
+              "reading": "あ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "ハイキング",
+      "reading": "ハイキング",
+      "pos": "名",
+      "meaning": "郊游，远足",
+      "category": "单词"
+    },
+    {
+      "word": "お別れ",
+      "reading": "おわかれ",
+      "pos": "名",
+      "meaning": "分别，分手",
+      "category": "单词"
+    },
+    {
+      "word": "話",
+      "reading": "はなし",
+      "pos": "名",
+      "meaning": "说话",
+      "category": "单词"
+    },
+    {
+      "word": "見送り",
+      "reading": "みおくり",
+      "pos": "名",
+      "meaning": "送行，送别",
+      "category": "单词"
+    },
+    {
+      "word": "間",
+      "reading": "あいだ",
+      "pos": "名",
+      "meaning": "时间，期间",
+      "category": "单词"
+    },
+    {
+      "word": "法律",
+      "reading": "ほうりつ",
+      "pos": "名",
+      "meaning": "法律",
+      "category": "单词"
+    },
+    {
+      "word": "思います",
+      "reading": "おもいます",
+      "pos": "动1",
+      "meaning": "想，思考",
+      "category": "单词"
+    },
+    {
+      "word": "言います",
+      "reading": "いいます",
+      "pos": "动1",
+      "meaning": "说，讲",
+      "category": "单词"
+    },
+    {
+      "word": "探します",
+      "reading": "さがします",
+      "pos": "动1",
+      "meaning": "找，寻找，寻求",
+      "category": "单词"
+    },
+    {
+      "word": "笑います",
+      "reading": "わらいます",
+      "pos": "动1",
+      "meaning": "笑",
+      "category": "单词"
+    },
+    {
+      "word": "やめます",
+      "reading": "やめます",
+      "pos": "动2",
+      "meaning": "戒，停止，放弃",
+      "category": "单词"
+    },
+    {
+      "word": "決めます",
+      "reading": "きめます",
+      "pos": "动2",
+      "meaning": "决定",
+      "category": "单词"
+    },
+    {
+      "word": "寝坊します",
+      "reading": "ねぼうします",
+      "pos": "动3",
+      "meaning": "睡懒觉",
+      "category": "单词"
+    },
+    {
+      "word": "外出します",
+      "reading": "がいしゅつします",
+      "pos": "动3",
+      "meaning": "外出，出去",
+      "category": "单词"
+    },
+    {
+      "word": "研究します",
+      "reading": "けんきゅうします",
+      "pos": "动3",
+      "meaning": "研究",
+      "category": "单词"
+    },
+    {
+      "word": "おかしい",
+      "reading": "おかしい",
+      "pos": "形1",
+      "meaning": "可笑，滑稽",
+      "category": "单词"
+    },
+    {
+      "word": "いっぱい",
+      "reading": "いっぱい",
+      "pos": "副",
+      "meaning": "满",
+      "category": "单词"
+    },
+    {
+      "word": "すごい",
+      "reading": "すごい",
+      "pos": "形1",
+      "meaning": "惊人的，了不起",
+      "category": "单词"
+    },
+    {
+      "word": "とうとう",
+      "reading": "とうとう",
+      "pos": "副",
+      "meaning": "终于，终究，到底",
+      "category": "单词"
+    },
+    {
+      "word": "必ず",
+      "reading": "かならず",
+      "pos": "副",
+      "meaning": "一定，必定",
+      "category": "单词"
+    },
+    {
+      "word": "絶対に",
+      "reading": "ぜったいに",
+      "pos": "副",
+      "meaning": "绝对",
+      "category": "单词"
+    },
+    {
+      "word": "馬",
+      "reading": "ば",
+      "pos": "专",
+      "meaning": "马",
+      "category": "单词"
+    },
+    {
+      "word": "お世話になりました",
+      "reading": "おせわになりました",
+      "pos": "",
+      "meaning": "承蒙照顾",
+      "category": "短语"
+    },
+    {
+      "word": "よろしくお伝えください",
+      "reading": "よろしくおつたえください",
+      "pos": "",
+      "meaning": "请代问好",
+      "category": "短语"
+    },
+    {
+      "word": "お元気で",
+      "reading": "おげんきで",
+      "pos": "",
+      "meaning": "请多保重",
+      "category": "短语"
+    },
+    {
+      "word": "お気をつけて",
+      "reading": "おきをつけて",
+      "pos": "",
+      "meaning": "小心点儿",
+      "category": "短语"
+    },
+    {
+      "word": "さようなら",
+      "reading": "さようなら",
+      "pos": "",
+      "meaning": "再见",
+      "category": "短语"
+    },
+    {
+      "word": "どうやって",
+      "reading": "どうやって",
+      "pos": "",
+      "meaning": "怎样，如何",
+      "category": "短语"
+    },
+    {
+      "word": "役に立ちます",
+      "reading": "やくにたちます",
+      "pos": "",
+      "meaning": "有用",
+      "category": "短语"
+    },
+    {
+      "word": "おなかがいっぱいです",
+      "reading": "おなかがいっぱいです",
+      "pos": "",
+      "meaning": "吃饱，饱",
+      "category": "短语"
+    },
+    {
+      "word": "～中",
+      "reading": "～ちゅう",
+      "pos": "",
+      "meaning": "",
+      "category": "句型"
+    },
+    {
+      "word": "～について",
+      "reading": "～について",
+      "pos": "",
+      "meaning": "",
+      "category": "句型"
+    }
+  ],
+  "grammar_ids": [
+    "to-omoimasu",
+    "to-iimashita",
+    "n-desu",
+    "ga-preface"
+  ],
+  "expression_ids": [
+    "to-omoimasu-expression",
+    "dou-yatte",
+    "ni-tsuite",
+    "toutou",
+    "osewa-ni-narimashita",
+    "yoroshiku-otsutae-kudasai",
+    "ogenki-de-okiotsukete",
+    "chu"
+  ]
+}

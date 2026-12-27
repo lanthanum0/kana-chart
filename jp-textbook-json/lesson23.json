@@ -1,0 +1,468 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级上册（第二版）",
+    "lesson": "第23課　休みの　日，散歩したり　買い物に　行ったり　します",
+    "pdf_pages": [
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      298
+    ],
+    "generated_at": "2026-12-27"
+  },
+  "dialogues": [
+    {
+      "id": "lesson23-d1",
+      "page": 289,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "小野さんは　休みの　日，散歩したり　買い物に　行ったり　します。",
+          "zh": "休息日，小野女士有时去散步，有时去买东西。",
+          "zh_source": "ai",
+          "reading": "おのさんは　やすみの　ひ，さんぽしたり　かいものに　いったり　します。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "休",
+              "reading": "やす"
+            },
+            {
+              "base": "日",
+              "reading": "ひ"
+            },
+            {
+              "base": "散歩",
+              "reading": "さんぽ"
+            },
+            {
+              "base": "買",
+              "reading": "か"
+            },
+            {
+              "base": "物",
+              "reading": "もの"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "日本語の　先生は　中国人だったり　日本人だったりです。",
+          "zh": "日语老师既有中国人，也有日本人。",
+          "zh_source": "ai",
+          "reading": "にほんごの　せんせいは　ちゅうごくじんだったり　にほんじんだったりです。",
+          "ruby": [
+            {
+              "base": "日本語",
+              "reading": "にほんご"
+            },
+            {
+              "base": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "base": "中国人",
+              "reading": "ちゅうごくじん"
+            },
+            {
+              "base": "日本人",
+              "reading": "にほんじん"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "わたしは　今年の　夏，北京へ　行くか　どうか　分かりません。",
+          "zh": "我还不知道今年夏天去不去北京。",
+          "zh_source": "ai",
+          "reading": "わたしは　ことしの　なつ，ペキンへ　いくか　どうか　わかりません。",
+          "ruby": [
+            {
+              "base": "今年",
+              "reading": "ことし"
+            },
+            {
+              "base": "夏",
+              "reading": "なつ"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "分",
+              "reading": "わ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "かぎが　どこに　あるか　教えて　ください。",
+          "zh": "请告诉我钥匙在哪儿。",
+          "zh_source": "ai",
+          "reading": "かぎが　どこに　あるか　おしえて　ください。",
+          "ruby": [
+            {
+              "base": "教",
+              "reading": "おし"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson23-d2",
+      "page": 289,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "週末に　何を　しましたか。",
+          "zh": "周末做了什么？",
+          "zh_source": "ai",
+          "reading": "しゅうまつに　なにを　しましたか。",
+          "ruby": [
+            {
+              "base": "週末",
+              "reading": "しゅうまつ"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "スケートを　したり，ボーリングを　したり　しました。",
+          "zh": "滑了冰，还打了保龄球。",
+          "zh_source": "ai",
+          "reading": "スケートを　したり，ボーリングを　したり　しました。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson23-d3",
+      "page": 289,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "北京まで，飛行機の　チケットは　いくらぐらいですか。",
+          "zh": "到北京的飞机票大约多少钱？",
+          "zh_source": "ai",
+          "reading": "ペキンまで，ひこうきの　チケットは　いくらぐらいですか。",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "飛行機",
+              "reading": "ひこうき"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "季節に　よって　高かったり　安かったりです。",
+          "zh": "要看季节，有时贵，有时便宜。",
+          "zh_source": "ai",
+          "reading": "きせつに　よって　たかかったり　やすかったりです。",
+          "ruby": [
+            {
+              "base": "季節",
+              "reading": "きせつ"
+            },
+            {
+              "base": "高",
+              "reading": "たか"
+            },
+            {
+              "base": "安",
+              "reading": "やす"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson23-d4",
+      "page": 289,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "李さん，仕事は　忙しいですか。",
+          "zh": "小李，工作忙吗？",
+          "zh_source": "ai",
+          "reading": "りさん，しごとは　いそがしいですか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "base": "忙",
+              "reading": "いそが"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ，日に　よって　暇だったり　忙しかったりです。",
+          "zh": "嗯，每天不一样，有时闲，有时忙。",
+          "zh_source": "ai",
+          "reading": "ええ，ひに　よって　ひまだったり　いそがしかったりです。",
+          "ruby": [
+            {
+              "base": "日",
+              "reading": "ひ"
+            },
+            {
+              "base": "暇",
+              "reading": "ひま"
+            },
+            {
+              "base": "忙",
+              "reading": "いそが"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson23-d5",
+      "page": 289,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "森さんが　何時ごろ　来るか　知って　いますか。",
+          "zh": "你知道森先生大约几点来吗？",
+          "zh_source": "ai",
+          "reading": "もりさんが　なんじごろ　くるか　しって　いますか。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            },
+            {
+              "base": "来",
+              "reading": "く"
+            },
+            {
+              "base": "知",
+              "reading": "し"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ。今日は　来るか　どうか　分かりません。",
+          "zh": "不知道。他今天来不来还不清楚。",
+          "zh_source": "ai",
+          "reading": "いいえ。きょうは　くるか　どうか　わかりません。",
+          "ruby": [
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "来",
+              "reading": "く"
+            },
+            {
+              "base": "分",
+              "reading": "わ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "週末",
+      "reading": "しゅうまつ",
+      "pos": "名詞",
+      "meaning": "周末",
+      "category": "时间"
+    },
+    {
+      "word": "スケート",
+      "reading": "スケート",
+      "pos": "名詞",
+      "meaning": "滑冰，溜冰",
+      "category": "休闲运动"
+    },
+    {
+      "word": "味",
+      "reading": "あじ",
+      "pos": "名詞",
+      "meaning": "口味，（食物的）味道",
+      "category": "饮食"
+    },
+    {
+      "word": "毎回",
+      "reading": "まいかい",
+      "pos": "名詞",
+      "meaning": "每次，每回",
+      "category": "频率"
+    },
+    {
+      "word": "通勤",
+      "reading": "つうきん",
+      "pos": "名詞",
+      "meaning": "上下班，通勤",
+      "category": "工作生活"
+    },
+    {
+      "word": "船",
+      "reading": "ふね",
+      "pos": "名詞",
+      "meaning": "船",
+      "category": "交通"
+    },
+    {
+      "word": "生地",
+      "reading": "きじ",
+      "pos": "名詞",
+      "meaning": "布料，衣料",
+      "category": "服装"
+    },
+    {
+      "word": "閉店時刻",
+      "reading": "へいてんじこく",
+      "pos": "名詞",
+      "meaning": "关门时间",
+      "category": "时间"
+    },
+    {
+      "word": "卒業式",
+      "reading": "そつぎょうしき",
+      "pos": "名詞",
+      "meaning": "毕业典礼",
+      "category": "学校活动"
+    },
+    {
+      "word": "違います",
+      "reading": "ちがいます",
+      "pos": "动1",
+      "meaning": "不相同，不一样",
+      "category": "状态变化"
+    },
+    {
+      "word": "込みます",
+      "reading": "こみます",
+      "pos": "动1",
+      "meaning": "拥挤，混杂",
+      "category": "状态变化"
+    },
+    {
+      "word": "決まります",
+      "reading": "きまります",
+      "pos": "动1",
+      "meaning": "定，决定",
+      "category": "决定"
+    },
+    {
+      "word": "知らせます",
+      "reading": "しらせます",
+      "pos": "动2",
+      "meaning": "告诉",
+      "category": "交流"
+    },
+    {
+      "word": "確かめます",
+      "reading": "たしかめます",
+      "pos": "动2",
+      "meaning": "查（看），弄清",
+      "category": "确认"
+    },
+    {
+      "word": "濃い",
+      "reading": "こい",
+      "pos": "形1",
+      "meaning": "（口味）重；浓",
+      "category": "性质状态"
+    },
+    {
+      "word": "薄い",
+      "reading": "うすい",
+      "pos": "形1",
+      "meaning": "（口味）轻；薄",
+      "category": "性质状态"
+    },
+    {
+      "word": "早い",
+      "reading": "はやい",
+      "pos": "形1",
+      "meaning": "早",
+      "category": "时间"
+    },
+    {
+      "word": "遅い",
+      "reading": "おそい",
+      "pos": "形1",
+      "meaning": "晚；慢",
+      "category": "时间速度"
+    },
+    {
+      "word": "たぶん",
+      "reading": "たぶん",
+      "pos": "副詞",
+      "meaning": "可能，大概",
+      "category": "推测"
+    },
+    {
+      "word": "東京駅",
+      "reading": "とうきょうえき",
+      "pos": "専有名詞",
+      "meaning": "东京站",
+      "category": "地点"
+    },
+    {
+      "word": "～によって／～により",
+      "reading": "～によって／～により",
+      "pos": "助詞",
+      "meaning": "根据；由于；通过",
+      "category": "语法表达"
+    }
+  ],
+  "grammar_ids": [
+    "verb-tari",
+    "adjective-noun-tari",
+    "clause-ka-douka"
+  ],
+  "expression_ids": [
+    "ni-yotte",
+    "takakattari-yasukattari",
+    "at-souda",
+    "yukata"
+  ]
+}
