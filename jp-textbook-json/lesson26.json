@@ -1,0 +1,975 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级下册（第二版）",
+    "lesson": "第26课 自転車に2人で乗るのは危ないです",
+    "pdf_pages": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      39
+    ],
+    "generated_at": "2026-12-28"
+  },
+  "dialogues": [
+    {
+      "id": "lesson26-d1",
+      "page": 30,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "自転車に2人で乗るのは危ないです。",
+          "zh": "骑自行车带人很危险。",
+          "zh_source": "ai",
+          "reading": "じてんしゃにふたりでのるのはあぶないです。",
+          "ruby": [
+            {
+              "base": "自転車",
+              "reading": "じてんしゃ"
+            },
+            {
+              "base": "2人",
+              "reading": "ふたり"
+            },
+            {
+              "base": "乗る",
+              "reading": "のる"
+            },
+            {
+              "base": "危ない",
+              "reading": "あぶない"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "手紙を出すのを忘れました。",
+          "zh": "我忘了寄信。",
+          "zh_source": "ai",
+          "reading": "てがみをだすのをわすれました。",
+          "ruby": [
+            {
+              "base": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "base": "出す",
+              "reading": "だす"
+            },
+            {
+              "base": "忘れました",
+              "reading": "わすれました"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "明日の朝は大雨になるでしょう。",
+          "zh": "明天早上会下大雨吧。",
+          "zh_source": "ai",
+          "reading": "あしたのあさはおおあめになるでしょう。",
+          "ruby": [
+            {
+              "base": "明日",
+              "reading": "あした"
+            },
+            {
+              "base": "朝",
+              "reading": "あさ"
+            },
+            {
+              "base": "大雨",
+              "reading": "おおあめ"
+            },
+            {
+              "base": "なる",
+              "reading": "なる"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "森さんは今日会社を休むかもしれません。",
+          "zh": "森先生今天可能不上班。",
+          "zh_source": "ai",
+          "reading": "もりさんはきょうかいしゃをやすむかもしれません。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "base": "休む",
+              "reading": "やすむ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson26-d2",
+      "page": 30,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "李さんは絵をかくのが好きですね。",
+          "zh": "李先生喜欢画画吧。",
+          "zh_source": "ai",
+          "reading": "りさんはえをかくのがすきですね。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "絵",
+              "reading": "え"
+            },
+            {
+              "base": "好き",
+              "reading": "すき"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ、大好きです。でも、あまり上手ではありませんよ。",
+          "zh": "嗯，非常喜欢。不过不太擅长。",
+          "zh_source": "ai",
+          "reading": "ええ、だいすきです。でも、あまりじょうずではありませんよ。",
+          "ruby": [
+            {
+              "base": "大好き",
+              "reading": "だいすき"
+            },
+            {
+              "base": "上手",
+              "reading": "じょうず"
+            }
+          ]
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson26-d3",
+      "page": 30,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "吉田さんが転勤したのを知っていますか。",
+          "zh": "吉田先生调动工作了，你知道吗？",
+          "zh_source": "ai",
+          "reading": "よしださんがてんきんしたのをしっていますか。",
+          "ruby": [
+            {
+              "base": "吉田",
+              "reading": "よしだ"
+            },
+            {
+              "base": "転勤",
+              "reading": "てんきん"
+            },
+            {
+              "base": "知",
+              "reading": "し"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "えっ、本当ですか。知りませんでした。",
+          "zh": "啊，真的吗？我不知道。",
+          "zh_source": "ai",
+          "reading": "えっ、ほんとうですか。しりませんでした。",
+          "ruby": [
+            {
+              "base": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "base": "知",
+              "reading": "し"
+            }
+          ]
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": "lesson26-d4",
+      "page": 30,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "会議は何時に終わりますか。",
+          "zh": "会议几点结束？",
+          "zh_source": "ai",
+          "reading": "かいぎはなんじにおわりますか。",
+          "ruby": [
+            {
+              "base": "会議",
+              "reading": "かいぎ"
+            },
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            },
+            {
+              "base": "終",
+              "reading": "おわります"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "2時には終わるでしょう。",
+          "zh": "两点结束吧。",
+          "zh_source": "ai",
+          "reading": "にじにはおわるでしょう。",
+          "ruby": [
+            {
+              "base": "2時",
+              "reading": "にじ"
+            },
+            {
+              "base": "終",
+              "reading": "おわる"
+            }
+          ]
+        }
+      ],
+      "part": 3
+    },
+    {
+      "id": "lesson26-d5",
+      "page": 30,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "馬さんはまだ来ませんね。",
+          "zh": "小马还没来呢。",
+          "zh_source": "ai",
+          "reading": "ばさんはまだきませんね。",
+          "ruby": [
+            {
+              "base": "馬",
+              "reading": "ば"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "もしかしたら、今日は来ないかもしれませんよ。",
+          "zh": "说不定今天不来了。",
+          "zh_source": "ai",
+          "reading": "もしかしたら、きょうはこないかもしれませんよ。",
+          "ruby": [
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "来",
+              "reading": "こ"
+            }
+          ]
+        }
+      ],
+      "part": 4
+    },
+    {
+      "id": "lesson26-d6",
+      "page": 35,
+      "title": "应用课文 握手とお辞儀",
+      "part": 1,
+      "lines": [
+        {
+          "speaker": "楊",
+          "jp": "はじめまして、楊です。",
+          "zh": "初次见面，我姓杨。",
+          "zh_source": "ai",
+          "reading": "はじめまして、ようです。",
+          "ruby": [
+            {
+              "base": "楊",
+              "reading": "よう"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "はじめまして。森です。よろしくお願いします。",
+          "zh": "初次见面。我是森，请多关照。",
+          "zh_source": "ai",
+          "reading": "はじめまして。もりです。よろしくおねがいします。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "お願いします",
+              "reading": "おねがいします"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson26-d7",
+      "page": 35,
+      "title": "应用课文 握手とお辞儀",
+      "part": 2,
+      "lines": [
+        {
+          "speaker": "陳",
+          "jp": "日本には握手の習慣がないんですね。",
+          "zh": "日本没有握手的习惯啊。",
+          "zh_source": "ai",
+          "reading": "にほんにはあくしゅのしゅうかんがないんですね。",
+          "ruby": [
+            {
+              "base": "日本",
+              "reading": "にほん"
+            },
+            {
+              "base": "握手",
+              "reading": "あくしゅ"
+            },
+            {
+              "base": "習慣",
+              "reading": "しゅうかん"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ええ、そうなんです。それで、つい握手するのを忘れます。",
+          "zh": "是的，是这样。因此一不小心就忘了握手。",
+          "zh_source": "ai",
+          "reading": "ええ、そうなんです。それで、ついあくしゅするのをわすれます。",
+          "ruby": [
+            {
+              "base": "握手",
+              "reading": "あくしゅ"
+            },
+            {
+              "base": "忘れます",
+              "reading": "わすれます"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson26-d8",
+      "page": 35,
+      "title": "应用课文 握手とお辞儀",
+      "part": 3,
+      "lines": [
+        {
+          "speaker": "森",
+          "jp": "中国では握手するのが普通なんですか。",
+          "zh": "在中国握手是很普通的吗？",
+          "zh_source": "ai",
+          "reading": "ちゅうごくではあくしゅするのがふつうなんですか。",
+          "ruby": [
+            {
+              "base": "中国",
+              "reading": "ちゅうごく"
+            },
+            {
+              "base": "握手",
+              "reading": "あくしゅ"
+            },
+            {
+              "base": "普通",
+              "reading": "ふつう"
+            }
+          ]
+        },
+        {
+          "speaker": "陳",
+          "jp": "ええ、そうですよ。日本にはお辞儀のほかのあいさつはないんですか。",
+          "zh": "是的。在日本除了鞠躬以外没有其他寒暄方式吗？",
+          "zh_source": "ai",
+          "reading": "ええ、そうですよ。にほんにはおじぎのほかのあいさつはないんですか。",
+          "ruby": [
+            {
+              "base": "日本",
+              "reading": "にほん"
+            },
+            {
+              "base": "お辞儀",
+              "reading": "おじぎ"
+            },
+            {
+              "base": "あいさつ",
+              "reading": "あいさつ"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "そうですね…。手を挙げたり、握手したりする人もいますが、ほとんどお辞儀ですね。",
+          "zh": "这个嘛……也有人举手或握手，不过大多数还是鞠躬。",
+          "zh_source": "ai",
+          "reading": "そうですね…。てをあげたり、あくしゅしたりするひともいますが、ほとんどおじぎですね。",
+          "ruby": [
+            {
+              "base": "手",
+              "reading": "て"
+            },
+            {
+              "base": "挙げたり",
+              "reading": "あげたり"
+            },
+            {
+              "base": "握手",
+              "reading": "あくしゅ"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "ほとんど",
+              "reading": "ほとんど"
+            },
+            {
+              "base": "お辞儀",
+              "reading": "おじぎ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson26-d9",
+      "page": 35,
+      "title": "应用课文 握手とお辞儀",
+      "part": 4,
+      "lines": [
+        {
+          "speaker": "戴",
+          "jp": "陳さん、森さんの午後の予定はあいさつ回りですね。",
+          "zh": "陈先生，森先生下午的安排是去拜访客户吧。",
+          "zh_source": "ai",
+          "reading": "ちんさん、もりさんのごごのよていはあいさつまわりですね。",
+          "ruby": [
+            {
+              "base": "陳",
+              "reading": "ちん"
+            },
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "午後",
+              "reading": "ごご"
+            },
+            {
+              "base": "予定",
+              "reading": "よてい"
+            },
+            {
+              "base": "あいさつ回り",
+              "reading": "あいさつまわり"
+            }
+          ]
+        },
+        {
+          "speaker": "陳",
+          "jp": "ええ。今1時半ですから、これから4社ぐらい回ることができるでしょう。",
+          "zh": "是的。现在是一点半，所以从现在开始大概能拜访四家公司吧。",
+          "zh_source": "ai",
+          "reading": "ええ。いまいちじはんですから、これからよんしゃぐらいまわることができるでしょう。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "1時半",
+              "reading": "いちじはん"
+            },
+            {
+              "base": "4社",
+              "reading": "よんしゃ"
+            },
+            {
+              "base": "回る",
+              "reading": "まわる"
+            }
+          ]
+        },
+        {
+          "speaker": "戴",
+          "jp": "そうですね。5社行くことができるかもしれませんよ。",
+          "zh": "是啊。也许能去五家公司。",
+          "zh_source": "ai",
+          "reading": "そうですね。ごしゃいくことができるかもしれませんよ。",
+          "ruby": [
+            {
+              "base": "5社",
+              "reading": "ごしゃ"
+            },
+            {
+              "base": "行く",
+              "reading": "いく"
+            }
+          ]
+        },
+        {
+          "speaker": "戴",
+          "jp": "森さん、次は握手するのを忘れないでくださいね。",
+          "zh": "森先生，下一次可别忘了握手啊。",
+          "zh_source": "ai",
+          "reading": "もりさん、つぎはあくしゅするのをわすれないでくださいね。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "次",
+              "reading": "つぎ"
+            },
+            {
+              "base": "握手",
+              "reading": "あくしゅ"
+            },
+            {
+              "base": "忘れない",
+              "reading": "わすれない"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "page": 39,
+      "word": "大雨",
+      "reading": "おおあめ",
+      "pos": "名",
+      "meaning": "大雨",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "桜",
+      "reading": "さくら",
+      "pos": "名",
+      "meaning": "樱花",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "風",
+      "reading": "かぜ",
+      "pos": "名",
+      "meaning": "风",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "月",
+      "reading": "つき",
+      "pos": "名",
+      "meaning": "月亮",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "表",
+      "reading": "ひょう",
+      "pos": "名",
+      "meaning": "表",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "握手",
+      "reading": "あくしゅ",
+      "pos": "名",
+      "meaning": "握手",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "習慣",
+      "reading": "しゅうかん",
+      "pos": "名",
+      "meaning": "习惯",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "お辞儀",
+      "reading": "おじぎ",
+      "pos": "名",
+      "meaning": "鞠躬",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "あいさつ",
+      "reading": "あいさつ",
+      "pos": "名",
+      "meaning": "寒暄",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "手",
+      "reading": "て",
+      "pos": "名",
+      "meaning": "手",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "お客さん",
+      "reading": "おきゃくさん",
+      "pos": "名",
+      "meaning": "顾客，客人",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "普通",
+      "reading": "ふつう",
+      "pos": "名",
+      "meaning": "一般，普通",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "次",
+      "reading": "つぎ",
+      "pos": "名",
+      "meaning": "这回，下面，下回",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "スーパー",
+      "reading": "スーパー",
+      "pos": "名",
+      "meaning": "超市",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "料金",
+      "reading": "りょうきん",
+      "pos": "名",
+      "meaning": "费用",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "会費",
+      "reading": "かいひ",
+      "pos": "名",
+      "meaning": "会费",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "バーゲン",
+      "reading": "バーゲン",
+      "pos": "名",
+      "meaning": "降价出售",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "クレジットカード",
+      "reading": "クレジットカード",
+      "pos": "名",
+      "meaning": "信用卡",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "色鉛筆",
+      "reading": "いろえんぴつ",
+      "pos": "名",
+      "meaning": "彩色铅笔",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "豊作",
+      "reading": "ほうさく",
+      "pos": "名",
+      "meaning": "丰收",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "仲",
+      "reading": "なか",
+      "pos": "名",
+      "meaning": "关系，友情，友谊",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "忘れ物",
+      "reading": "わすれもの",
+      "pos": "名",
+      "meaning": "忘记的东西，遗忘的物品",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "防ぎます",
+      "reading": "ふせぎます",
+      "pos": "动1",
+      "meaning": "防御，防备，防守",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "回ります",
+      "reading": "まわります",
+      "pos": "动1",
+      "meaning": "走访；转；绕弯",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "走ります",
+      "reading": "はしります",
+      "pos": "动1",
+      "meaning": "跑，奔跑",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "吹きます",
+      "reading": "ふきます",
+      "pos": "动1",
+      "meaning": "吹",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "挙げます",
+      "reading": "あげます",
+      "pos": "动2",
+      "meaning": "举，举起",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "足ります",
+      "reading": "たります",
+      "pos": "动2",
+      "meaning": "足，够",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "スケッチします",
+      "reading": "スケッチします",
+      "pos": "动3",
+      "meaning": "素描，写生",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "発言します",
+      "reading": "はつげんします",
+      "pos": "动3",
+      "meaning": "发言",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "優勝します",
+      "reading": "ゆうしょうします",
+      "pos": "动3",
+      "meaning": "得冠军",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "合格します",
+      "reading": "ごうかくします",
+      "pos": "动3",
+      "meaning": "及格，合格",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "約束します",
+      "reading": "やくそくします",
+      "pos": "动3",
+      "meaning": "约定",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "もしかしたら",
+      "reading": "もしかしたら",
+      "pos": "副",
+      "meaning": "也许",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "つい",
+      "reading": "つい",
+      "pos": "副",
+      "meaning": "不知不觉地，无意中",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "すぐに",
+      "reading": "すぐに",
+      "pos": "副",
+      "meaning": "就要，立刻，马上",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "ほとんど",
+      "reading": "ほとんど",
+      "pos": "副",
+      "meaning": "大部分，几乎",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "それで",
+      "reading": "それで",
+      "pos": "连",
+      "meaning": "因此",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "鈴木",
+      "reading": "すずき",
+      "pos": "专",
+      "meaning": "铃木",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "楊",
+      "reading": "よう",
+      "pos": "专",
+      "meaning": "杨",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "加藤",
+      "reading": "かとう",
+      "pos": "专",
+      "meaning": "加藤",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "葉子",
+      "reading": "ようこ",
+      "pos": "专",
+      "meaning": "叶子",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "光デパート",
+      "reading": "ひかりデパート",
+      "pos": "专",
+      "meaning": "阳光百货商店",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "北京タイガース",
+      "reading": "ペキンタイガース",
+      "pos": "专",
+      "meaning": "北京猛虎队〈棒球队名称〉",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "あいさつまわり",
+      "reading": "あいさつまわり",
+      "pos": "",
+      "meaning": "寒暄拜访",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "いけない",
+      "reading": "いけない",
+      "pos": "",
+      "meaning": "不行，不好，不可以",
+      "category": "生词表"
+    },
+    {
+      "page": 39,
+      "word": "～社",
+      "reading": "～しゃ",
+      "pos": "",
+      "meaning": "～社",
+      "category": "生词表"
+    }
+  ],
+  "readings": [
+    {
+      "page": 34,
+      "title": "公司经常使用的寒暄用语",
+      "text": "申し訳ありません。——对不起，抱歉。\nどうも。——谢谢／对不起。\nごめんください。——对不起，有人吗？\nお邪魔します。——打搅了。\nお邪魔しました。——打搅了。\n失礼します。——打扰了／告辞了。\n失礼しました。——告辞了／失礼了。\nお先に失礼します。——先告辞了。\nお疲れ様でした。——辛苦了。\nご苦労様でした。——辛苦了。\nこれからお世話になります。——今后请多多照顾。\nいつもお世話になっております。——承蒙多方关照。\nいろいろお世話になりました。——受到各方面的照顾。\nお久しぶりです。——好久不见。\nご無沙汰しています。——久疏问候。\nお大事に。——请保重。\nおかげさまで。——托您的福。"
+    },
+    {
+      "title": "寒暄拜访",
+      "page": 39,
+      "text": "在日本，作为一个重要的营业活动，企业盛行开展“あいさつ回り（寒暄拜访）”活动。顾名思义，“寒暄拜访”就是“巡回拜访顾客、寒暄”的意思，这一活动对任何一个企业都有非常重要的意义。\n\n和欧美不同，日本是一个讲究“世故人情”的社会，所以因人事变动、负责业务的人员变更时，“寒暄拜访”的活动就十分频繁。在日本，常常能看到新老业务人员前往客户处，前任介绍后任交接业务的情景。年末年初也是盛行“寒暄拜访”的时期。本来，“寒暄拜访”是日常的营业活动，即使没有具体的订货、接受订货等交易，为维持和顾客的信赖关系也要定期地举行“寒暄拜访”。\n\n另外，“寒暄拜访”之际，常常要交换名片。交换名片一般要站着进行。交换名片有些礼节，如递名片的高度要在腰部至胸部间，为便于对方看到名字，名片要朝向对方便于看清楚的方向递出。"
+    }
+  ],
+  "grammar_ids": [
+    "clause-no-wa-adjective",
+    "clause-no-o-verb",
+    "clause-deshou",
+    "clause-kamoshiremasen"
+  ],
+  "expression_ids": [
+    "moshikashitara",
+    "sorede",
+    "tsui",
+    "aisatsu-mawari",
+    "greeting-actions"
+  ]
+}

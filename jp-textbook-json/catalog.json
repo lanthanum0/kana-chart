@@ -186,6 +186,33 @@
           ]
         }
       ]
+    },
+    {
+      "id": "shin-nihongo-2",
+      "title": "新版中日交流标准日本语 初级 下册",
+      "units": [
+        {
+          "id": "unit7",
+          "title": "第7单元",
+          "lessons": [
+            {
+              "id": "lesson25",
+              "file": "lesson25.json",
+              "title": "第25课 これは明日会議で使う資料です"
+            },
+            {
+              "id": "lesson26",
+              "file": "lesson26.json",
+              "title": "第26课 自転車に2人で乗るのは危ないです"
+            },
+            {
+              "id": "lesson27",
+              "file": "lesson27.json",
+              "title": "第27课 子供の時、大きな地震がありました"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
