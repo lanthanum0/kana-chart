@@ -76,9 +76,6 @@
   .nav-item:hover { background: #f3efe8; }
   .nav-item:active { transform: translateY(1px); }
   .nav-item.active { background: rgba(181,67,63,.10); color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
-  .nav-item.sub { color: #5e5b5a; }
-  .nav-item.sub::before { content: "↳"; margin-right: 7px; color: var(--muted); }
-  .nav-item.sub.active::before { color: rgba(255,255,255,.8); }
   .backdrop {
     position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.35);
     opacity: 0; pointer-events: none; transition: opacity .25s ease;
@@ -91,7 +88,6 @@
   .nav-section { font-size: 10px; font-weight: 700; letter-spacing: 1.4px; color: var(--muted); padding: 14px 12px 6px; text-transform: uppercase; }
   .nav-catalog { display: none; padding: 5px 0 4px 7px; margin: 7px 0 2px 12px; border-left: 1px solid var(--line); }
   .nav-catalog.show { display: block; }
-  .nav-item.sub { font-size: 13px; padding: 9px 12px; }
   .cat-head {
     width: 100%; text-align: left; font: inherit; font-size: 13px; color: var(--ink);
     background: transparent; border: none; border-radius: 8px; cursor: pointer;
@@ -120,6 +116,20 @@
   .cat-group .cat-group > .cat-body > .cat-leaf { padding-left: 36px; }
   .cat-group .cat-group .cat-group > .cat-head { padding-left: 36px; }
   .cat-group .cat-group .cat-group > .cat-body > .cat-leaf { padding-left: 52px; }
+
+  /* --- 歌曲列表缩略图 --- */
+  #songList .cat-leaf { display: flex; align-items: center; gap: 8px; }
+  #songList .cat-leaf .song-leaf-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #songList .cat-leaf.active::after { float: none; margin: 0; }
+  .song-thumb {
+    width: 22px; height: 22px; border-radius: 50%; flex: none;
+    background-color: #e9e2d6; background-size: cover; background-position: center;
+  }
+  .song-thumb.ph {
+    display: inline-flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 11px; font-weight: 700;
+    background: linear-gradient(135deg, #c2403a, #8a3a4a);
+  }
 
   /* --- 对话学习视图 --- */
   .dlg-wrap { max-width: 680px; margin: 0 auto; }
@@ -468,9 +478,7 @@
   <nav class="nav">
     <div class="nav-section">视图</div>
     <button class="nav-item active" data-view="kana">五十音図</button>
-    <div class="nav-catalog show" id="kanaCatalog">
-      <button class="nav-item sub" data-view="alphabet">英文字母</button>
-    </div>
+    <button class="nav-item" data-view="alphabet">英文字母</button>
     <button class="nav-item" data-view="dialogue" id="dialogueNav">标准日本语</button>
     <div class="nav-catalog" id="navCatalog">
       <div id="catalog"></div>
@@ -824,7 +832,6 @@ function showView(name) {
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + name));
   navItems.forEach((n) => n.classList.toggle("active", n.dataset.view === navName));
   document.getElementById("navCatalog").classList.toggle("show", name === "dialogue" || name === "words");
-  document.getElementById("kanaCatalog").classList.toggle("show", name === "kana" || name === "alphabet");
   document.getElementById("songCatalog").classList.toggle("show", name === "song");
   closeSidebar();
 }
@@ -1108,9 +1115,31 @@ function renderSongList() {
   songList.forEach((s) => {
     const leaf = document.createElement("button");
     leaf.className = "cat-leaf";
-    leaf.textContent = s.title;
     leaf.dataset.song = s.id;
     leaf.addEventListener("click", () => navigate("song", s.id));
+
+    const thumb = document.createElement("span");
+    thumb.className = "song-thumb";
+    if (s.cover) {
+      thumb.style.backgroundImage = `url("${s.cover}")`;
+      const probe = new Image();
+      probe.onerror = () => {
+        thumb.classList.add("ph");
+        thumb.style.backgroundImage = "";
+        thumb.textContent = (s.title || "♪").charAt(0);
+      };
+      probe.src = s.cover;
+    } else {
+      thumb.classList.add("ph");
+      thumb.textContent = (s.title || "♪").charAt(0);
+    }
+
+    const title = document.createElement("span");
+    title.className = "song-leaf-title";
+    title.textContent = s.title;
+
+    leaf.appendChild(thumb);
+    leaf.appendChild(title);
     listEl.appendChild(leaf);
   });
 }
