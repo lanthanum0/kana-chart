@@ -391,6 +391,61 @@
   }
   .hint { text-align: center; color: #a39c92; font-size: 12px; margin-top: 26px; line-height: 1.7; }
 
+  /* --- 歌曲视图 --- */
+  .song-wrap { max-width: 640px; margin: 0 auto; }
+  .song-head { text-align: center; margin-bottom: 16px; }
+  .song-cover {
+    width: 148px; height: 148px; border-radius: 50%; object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0,0,0,.18); background: #e9e2d6;
+    animation: spin 24s linear infinite; animation-play-state: paused;
+  }
+  .song-cover.playing { animation-play-state: running; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .song-cover.ph {
+    display: inline-flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 46px; font-weight: 700; background: linear-gradient(135deg, #c2403a, #8a3a4a);
+  }
+  .song-title { font-size: 22px; font-weight: 700; margin-top: 16px; letter-spacing: .5px; }
+  .song-artist { font-size: 14px; color: var(--muted); margin-top: 4px; }
+  .song-controls { display: flex; align-items: center; gap: 14px; margin-top: 18px; }
+  .play-btn {
+    width: 50px; height: 50px; border-radius: 50%; border: none; cursor: pointer;
+    background: var(--accent); color: #fff; font-size: 18px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 16px rgba(181,67,63,.35); transition: transform .12s;
+  }
+  .play-btn:hover { transform: scale(1.05); }
+  .play-btn:disabled { opacity: .4; cursor: default; box-shadow: none; transform: none; }
+  .song-time { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .seek {
+    flex: 1; height: 4px; -webkit-appearance: none; appearance: none;
+    background: var(--line); border-radius: 3px; outline: none; cursor: pointer;
+  }
+  .seek::-webkit-slider-thumb {
+    -webkit-appearance: none; width: 14px; height: 14px; border-radius: 50%;
+    background: var(--accent); border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.25);
+  }
+  .seek::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--accent); border: 3px solid #fff; }
+  .song-toolbar { text-align: center; margin: 4px 0 2px; }
+  .song-unavailable {
+    margin: 14px auto 0; max-width: 420px; font-size: 13px; color: #8a6d3b;
+    background: #fdf3df; border: 1px solid #f0dfb8; border-radius: 10px; padding: 10px 14px; line-height: 1.6;
+  }
+  .lyrics { padding: 10px 0 40px; }
+  .lyric-line {
+    padding: 9px 14px; border-radius: 12px; cursor: pointer;
+    transition: background .18s;
+  }
+  .lyric-line:hover { background: rgba(0,0,0,.03); }
+  .lyric-line .ljp { font-size: 15.5px; line-height: 1.7; color: #6f6b67; word-break: break-word; }
+  .lyric-line .lzh { font-size: 12.5px; line-height: 1.55; color: #b0aaa1; margin-top: 2px; word-break: break-word; }
+  .lyric-line.current { background: rgba(181,67,63,.06); }
+  .lyric-line.current .ljp { color: var(--ink); font-weight: 700; font-size: 16.5px; }
+  .lyric-line.current .lzh { color: var(--muted); }
+  .lyric-line ruby { ruby-align: center; }
+  .lyric-line rt { font-size: .6em; color: #8a8a94; }
+  .lyric-line .parse-panel { margin-top: 10px; }
+
   @media (max-width: 560px) {
     body { padding: 22px 10px 48px; }
     .grid { grid-template-columns: 36px repeat(5, minmax(0, 1fr)); gap: 5px; }
@@ -419,6 +474,11 @@
     <button class="nav-item" data-view="dialogue" id="dialogueNav">标准日本语</button>
     <div class="nav-catalog" id="navCatalog">
       <div id="catalog"></div>
+    </div>
+    <div class="nav-section">歌曲</div>
+    <button class="nav-item" data-view="song">歌曲</button>
+    <div class="nav-catalog" id="songCatalog">
+      <div id="songList"></div>
     </div>
   </nav>
 </aside>
@@ -498,6 +558,12 @@
   </header>
   <div id="wordBody"><div class="dlg-empty">加载教材数据中…</div></div>
   <p class="hint">单击卡片：单词 ↔ 读音 · 释义　·　右键/长按：查看例句</p>
+</div>
+</div>
+
+<div class="view" id="view-song">
+<div class="song-wrap">
+  <div id="songBody"><div class="dlg-empty">加载歌曲数据中…</div></div>
 </div>
 </div>
 </main>
@@ -756,6 +822,7 @@ function showView(name) {
   navItems.forEach((n) => n.classList.toggle("active", n.dataset.view === navName));
   document.getElementById("navCatalog").classList.toggle("show", name === "dialogue" || name === "words");
   document.getElementById("kanaCatalog").classList.toggle("show", name === "kana" || name === "alphabet");
+  document.getElementById("songCatalog").classList.toggle("show", name === "song");
   closeSidebar();
 }
 navItems.forEach((n) => n.addEventListener("click", () => navigate(n.dataset.view)));
@@ -873,29 +940,49 @@ let expressionList = [];
 let currentLessonId = null;
 let currentWordsId = null;
 let analysisTarget = null; // 长按/右键「解析」所作用的气泡
+let songList = [];
+let allWords = [];
+let currentSongId = null;
 
 function escapeHtml(s) {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
 async function loadTextbookData() {
-  const [catRes, gramRes, exprRes] = await Promise.all([
+  const [catRes, gramRes, exprRes, songRes] = await Promise.all([
     fetch("jp-textbook-json/catalog.json"),
     fetch("jp-textbook-json/grammar.json"),
-    fetch("jp-textbook-json/expressions.json")
+    fetch("jp-textbook-json/expressions.json"),
+    fetch("jp-textbook-json/songs.json")
   ]);
   catalogData = await catRes.json();
   const gram = await gramRes.json();
   gram.grammar.forEach((g) => { grammarMap[g.id] = g; });
   const expr = await exprRes.json();
   expressionList = expr.expressions || [];
+  songList = (await songRes.json()).songs || [];
 
   const lessons = catalogData.textbooks.flatMap((t) => t.units.flatMap((u) => u.lessons));
   await Promise.all(lessons.map(async (l) => {
     const r = await fetch("jp-textbook-json/" + l.file);
     lessonMap[l.id] = await r.json();
   }));
+
+  // 汇总全部单词，供歌曲歌词跨课匹配
+  const seen = new Set();
+  allWords = [];
+  lessons.forEach((l) => {
+    (lessonMap[l.id].words || []).forEach((w) => {
+      if (!w.meaning) return;
+      const key = (w.word || "") + "|" + (w.reading || "");
+      if (seen.has(key)) return;
+      seen.add(key);
+      allWords.push(w);
+    });
+  });
+
   renderCatalog();
+  renderSongList();
   applyRoute();
 }
 
@@ -996,6 +1083,7 @@ function markActiveLeaf(lessonId, mode) {
 
 function loadLesson(lessonId) {
   currentLessonId = lessonId;
+  currentSongId = null;
   closeAnalysisMenu();
   resetAllButtons();
   renderLesson();
@@ -1004,9 +1092,246 @@ function loadLesson(lessonId) {
 
 function loadWords(lessonId) {
   currentWordsId = lessonId;
+  currentSongId = null;
   closeAnalysisMenu();
   renderWords(lessonId);
   showView("words");
+}
+
+// --- 歌曲视图 ---
+function renderSongList() {
+  const listEl = document.getElementById("songList");
+  listEl.innerHTML = "";
+  songList.forEach((s) => {
+    const leaf = document.createElement("button");
+    leaf.className = "cat-leaf";
+    leaf.textContent = s.title;
+    leaf.dataset.song = s.id;
+    leaf.addEventListener("click", () => navigate("song", s.id));
+    listEl.appendChild(leaf);
+  });
+}
+
+function markActiveSong(songId) {
+  document.querySelectorAll("#songList .cat-leaf").forEach((l) =>
+    l.classList.toggle("active", l.dataset.song === String(songId)));
+}
+
+function loadSong(songId) {
+  currentSongId = songId;
+  closeAnalysisMenu();
+  markActiveSong(songId);
+  renderSong(songId);
+  showView("song");
+}
+
+function fmtTime(s) {
+  if (!isFinite(s) || s < 0) s = 0;
+  const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+  return m + ":" + String(sec).padStart(2, "0");
+}
+
+function makeLyricLine(line) {
+  const el = document.createElement("div");
+  el.className = "lyric-line";
+  el.dataset.t = line.t;
+  el._line = line;
+  el._st = { grammar: false, word: false };
+
+  const jp = document.createElement("div");
+  jp.className = "ljp";
+  el.appendChild(jp);
+
+  const zh = document.createElement("div");
+  zh.className = "lzh";
+  zh.textContent = line.zh || "";
+  el.appendChild(zh);
+
+  const panel = document.createElement("div");
+  panel.className = "parse-panel";
+  panel.hidden = true;
+  el.appendChild(panel);
+
+  renderLyricLine(el);
+
+  el.addEventListener("click", (e) => {
+    if (e.target.closest(".gram-hl, .word-hl, .parse-panel")) return;
+    const audio = document.getElementById("songAudio");
+    if (!audio || !audio.src) return;
+    audio.currentTime = line.t || 0;
+    audio.play();
+  });
+
+  return el;
+}
+
+function renderLyricLine(el) {
+  const line = el._line;
+  const st = el._st;
+  const jp = el.querySelector(".ljp");
+  const selEl = jp.querySelector(".gram-hl.selected");
+  const selGid = selEl ? selEl.dataset.gid : null;
+  const selWordEl = jp.querySelector(".word-hl.selected");
+  const selWi = selWordEl ? selWordEl.dataset.wi : null;
+
+  jp.innerHTML = renderLineText(line.jp, line.ruby || [], false, st.grammar, st.word);
+  let reselected = false;
+  jp.querySelectorAll(".gram-hl, .word-hl").forEach((hl) => {
+    const hlGid = hl.dataset.gid || null;
+    const hlWi = hl.dataset.wi || null;
+    if (hlGid === selGid && hlWi === selWi) { hl.classList.add("selected"); reselected = true; }
+    hl.addEventListener("click", (e) => {
+      e.stopPropagation();
+      togglePanel(el, hl);
+    });
+  });
+  if ((selGid || selWi) && !reselected) closePanel(el);
+}
+
+function renderSong(songId) {
+  const song = songList.find((s) => s.id === songId);
+  const body = document.getElementById("songBody");
+  body.innerHTML = "";
+  if (!song) {
+    const e = document.createElement("div");
+    e.className = "dlg-empty";
+    e.textContent = "未找到该歌曲";
+    body.appendChild(e);
+    return;
+  }
+
+  const head = document.createElement("div");
+  head.className = "song-head";
+
+  const cover = document.createElement("img");
+  cover.className = "song-cover";
+  cover.alt = song.title;
+  cover.src = song.cover || "";
+  cover.addEventListener("error", () => {
+    if (cover.classList.contains("ph")) return;
+    cover.classList.add("ph");
+    cover.removeAttribute("src");
+    cover.textContent = (song.title || "♪").charAt(0);
+  });
+  head.appendChild(cover);
+
+  const title = document.createElement("div");
+  title.className = "song-title";
+  title.textContent = song.title;
+  head.appendChild(title);
+
+  const artist = document.createElement("div");
+  artist.className = "song-artist";
+  artist.textContent = song.artist || "";
+  head.appendChild(artist);
+
+  const audio = document.createElement("audio");
+  audio.id = "songAudio";
+  audio.preload = "none";
+  if (song.audioUrl) audio.src = song.audioUrl;
+  head.appendChild(audio);
+
+  const controls = document.createElement("div");
+  controls.className = "song-controls";
+  const playBtn = document.createElement("button");
+  playBtn.className = "play-btn";
+  playBtn.textContent = "▶";
+  playBtn.disabled = !song.audioUrl;
+  const time = document.createElement("span");
+  time.className = "song-time";
+  time.textContent = "0:00 / 0:00";
+  const seek = document.createElement("input");
+  seek.type = "range";
+  seek.className = "seek";
+  seek.min = "0";
+  seek.max = "0";
+  seek.step = "0.1";
+  seek.value = "0";
+  controls.append(playBtn, time, seek);
+  head.appendChild(controls);
+
+  if (!song.audioUrl) {
+    const note = document.createElement("div");
+    note.className = "song-unavailable";
+    note.textContent = "音频源待补充：播放链接暂不可用，可先查看歌词与解析。";
+    head.appendChild(note);
+  }
+
+  body.appendChild(head);
+
+  const toolbar = document.createElement("div");
+  toolbar.className = "song-toolbar";
+  toolbar.innerHTML = `<div class="seg">
+    <button class="seg-btn" data-songmode="grammar">语法</button>
+    <button class="seg-btn" data-songmode="word">单词</button>
+    <button class="seg-btn" data-songmode="clear">清除</button>
+  </div>`;
+  body.appendChild(toolbar);
+
+  const lyrics = document.createElement("div");
+  lyrics.className = "lyrics";
+  song.lines.forEach((line) => lyrics.appendChild(makeLyricLine(line)));
+  body.appendChild(lyrics);
+
+  const modeBtns = toolbar.querySelectorAll(".seg-btn");
+  modeBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const mode = btn.dataset.songmode;
+      if (mode === "clear") {
+        body.querySelectorAll(".lyric-line").forEach((ln) => {
+          ln._st.grammar = ln._st.word = false;
+          renderLyricLine(ln);
+        });
+        body.querySelectorAll(".lyric-line .parse-panel").forEach((p) => { p.hidden = true; p.innerHTML = ""; });
+        modeBtns.forEach((b) => b.classList.remove("selected"));
+        return;
+      }
+      const on = !btn.classList.contains("selected");
+      body.querySelectorAll(".lyric-line").forEach((ln) => {
+        ln._st[mode] = on;
+        renderLyricLine(ln);
+      });
+      btn.classList.toggle("selected", on);
+    });
+  });
+
+  let curIdx = -1;
+  function syncLyric() {
+    const t = audio.currentTime;
+    let idx = -1;
+    for (let i = 0; i < song.lines.length; i++) {
+      if (song.lines[i].t <= t) idx = i; else break;
+    }
+    if (idx === curIdx) return;
+    curIdx = idx;
+    const els = lyrics.querySelectorAll(".lyric-line");
+    els.forEach((el, i) => {
+      const on = i === idx;
+      el.classList.toggle("current", on);
+      if (on) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  }
+
+  playBtn.addEventListener("click", () => {
+    if (audio.paused) audio.play();
+    else audio.pause();
+  });
+  audio.addEventListener("play", () => { playBtn.textContent = "⏸"; cover.classList.add("playing"); });
+  audio.addEventListener("pause", () => { playBtn.textContent = "▶"; cover.classList.remove("playing"); });
+  audio.addEventListener("ended", () => { playBtn.textContent = "▶"; cover.classList.remove("playing"); });
+  audio.addEventListener("loadedmetadata", () => {
+    seek.max = String(audio.duration || 0);
+    time.textContent = "0:00 / " + fmtTime(audio.duration || 0);
+  });
+  audio.addEventListener("timeupdate", () => {
+    seek.value = String(audio.currentTime);
+    time.textContent = fmtTime(audio.currentTime) + " / " + fmtTime(audio.duration || 0);
+    syncLyric();
+  });
+  seek.addEventListener("input", () => {
+    audio.currentTime = parseFloat(seek.value);
+    time.textContent = fmtTime(audio.currentTime) + " / " + fmtTime(audio.duration || 0);
+  });
 }
 
 function renderWords(lessonId) {
@@ -1358,9 +1683,20 @@ document.getElementById("grammarAllBtn").addEventListener("click", grammarAll);
 document.getElementById("wordAllBtn").addEventListener("click", wordAll);
 document.getElementById("clearAllBtn").addEventListener("click", clearAll);
 
-function findMatches(jp) {
+function activeGrammarIds() {
+  if (currentSongId != null) return Object.keys(grammarMap);
   const lesson = lessonMap[currentLessonId];
-  const gids = (lesson && lesson.grammar_ids) || Object.keys(grammarMap);
+  return (lesson && lesson.grammar_ids) || Object.keys(grammarMap);
+}
+
+function activeWords() {
+  if (currentSongId != null) return allWords;
+  const lesson = lessonMap[currentLessonId];
+  return (lesson && lesson.words) || [];
+}
+
+function findMatches(jp) {
+  const gids = activeGrammarIds();
   const all = [];
   gids.forEach((gid) => {
     const g = grammarMap[gid];
@@ -1392,8 +1728,7 @@ function wordMatchStrings(word) {
 }
 
 function findWordMatches(jp) {
-  const lesson = lessonMap[currentLessonId];
-  const words = (lesson && lesson.words) || [];
+  const words = activeWords();
   const all = [];
   words.forEach((w, wi) => {
     if (!w.meaning) return;
@@ -1532,8 +1867,7 @@ function openPanel(sec, gid, wi) {
     panel.dataset.gid = gid;
   }
   if (hasW) {
-    const lesson = lessonMap[currentLessonId];
-    const w = lesson && lesson.words && lesson.words[Number(wi)];
+    const w = activeWords()[Number(wi)];
     if (w) panel.appendChild(renderWordCard(w));
     panel.dataset.wi = String(wi);
   }
@@ -1678,6 +2012,7 @@ function parseRoute() {
   const parts = location.hash.replace(/^#/, "").split("/").filter(Boolean);
   if (parts[0] === "dialogue") return { view: "dialogue", lessonId: parts[1] || null };
   if (parts[0] === "words") return { view: "words", lessonId: parts[1] || null };
+  if (parts[0] === "song") return { view: "song", lessonId: parts[1] || null };
   if (parts[0] === "alphabet") return { view: "alphabet", lessonId: null };
   return { view: "kana", lessonId: null };
 }
@@ -1686,6 +2021,10 @@ function firstLessonId() {
   const tb = catalogData && catalogData.textbooks[0];
   if (!tb || !tb.units[0] || !tb.units[0].lessons[0]) return null;
   return tb.units[0].lessons[0].id;
+}
+
+function firstSongId() {
+  return songList.length ? songList[0].id : null;
 }
 
 function navigate(view, lessonId) {
@@ -1715,6 +2054,16 @@ function applyRoute() {
       else showView("words");
     } else {
       showView("words");
+    }
+  } else if (r.view === "song") {
+    let id = r.lessonId != null ? Number(r.lessonId) : null;
+    if (id == null || !songList.some((s) => s.id === id)) id = firstSongId();
+    if (id) {
+      markActiveSong(id);
+      if (currentSongId !== id) loadSong(id);
+      else showView("song");
+    } else {
+      showView("song");
     }
   } else if (r.view === "alphabet") {
     showView("alphabet");
