@@ -28,8 +28,8 @@
           "zh": "与往里一样",
           "ruby": [
             {
-              "base": "同じ",
-              "reading": "おなじ"
+              "base": "同",
+              "reading": "おな"
             },
             {
               "base": "気分",
@@ -47,8 +47,8 @@
               "reading": "こい"
             },
             {
-              "base": "迷っ",
-              "reading": "まよっ"
+              "base": "迷",
+              "reading": "まよ"
             }
           ]
         },
@@ -89,12 +89,12 @@
               "reading": "しろ"
             },
             {
-              "base": "汚れ",
-              "reading": "よごれ"
+              "base": "汚",
+              "reading": "よご"
             },
             {
-              "base": "暮らし",
-              "reading": "くらし"
+              "base": "暮",
+              "reading": "く"
             }
           ]
         },
@@ -112,12 +112,12 @@
               "reading": "おと"
             },
             {
-              "base": "立て",
-              "reading": "たて"
+              "base": "立",
+              "reading": "た"
             },
             {
-              "base": "流れ",
-              "reading": "ながれ"
+              "base": "流",
+              "reading": "なが"
             }
           ]
         },
@@ -131,8 +131,8 @@
               "reading": "きみ"
             },
             {
-              "base": "静か",
-              "reading": "しずか"
+              "base": "静",
+              "reading": "しず"
             }
           ]
         },
@@ -157,8 +157,8 @@
           "zh": "在无人知晓的 清晨里",
           "ruby": [
             {
-              "base": "知ら",
-              "reading": "しら"
+              "base": "知",
+              "reading": "し"
             },
             {
               "base": "朝",
@@ -199,12 +199,12 @@
               "reading": "きず"
             },
             {
-              "base": "数え",
-              "reading": "かぞえ"
+              "base": "数",
+              "reading": "かぞ"
             },
             {
-              "base": "見る",
-              "reading": "みる"
+              "base": "見",
+              "reading": "み"
             }
           ]
         },
@@ -237,8 +237,8 @@
           "zh": "倍感温馨",
           "ruby": [
             {
-              "base": "暖かい",
-              "reading": "あたたかい"
+              "base": "暖",
+              "reading": "あたた"
             },
             {
               "base": "気分",
@@ -268,8 +268,8 @@
               "reading": "あさ"
             },
             {
-              "base": "遠い",
-              "reading": "とおい"
+              "base": "遠",
+              "reading": "とお"
             },
             {
               "base": "友達",
@@ -280,8 +280,8 @@
               "reading": "てがみ"
             },
             {
-              "base": "書く",
-              "reading": "かく"
+              "base": "書",
+              "reading": "か"
             }
           ]
         },
@@ -291,8 +291,8 @@
           "zh": "阳光这样灿烂炫目",
           "ruby": [
             {
-              "base": "眩し",
-              "reading": "まぶし"
+              "base": "眩",
+              "reading": "まぶ"
             },
             {
               "base": "目",
@@ -310,12 +310,12 @@
               "reading": "ぼく"
             },
             {
-              "base": "何に",
-              "reading": "なんに"
+              "base": "何",
+              "reading": "なん"
             },
             {
-              "base": "見え",
-              "reading": "みえ"
+              "base": "見",
+              "reading": "み"
             }
           ]
         },
@@ -325,8 +325,8 @@
           "zh": "在无人知晓的清晨里",
           "ruby": [
             {
-              "base": "知ら",
-              "reading": "しら"
+              "base": "知",
+              "reading": "し"
             },
             {
               "base": "朝",
@@ -348,12 +348,12 @@
               "reading": "おと"
             },
             {
-              "base": "立て",
-              "reading": "たて"
+              "base": "立",
+              "reading": "た"
             },
             {
-              "base": "流れ",
-              "reading": "ながれ"
+              "base": "流",
+              "reading": "なが"
             }
           ]
         },
@@ -363,8 +363,8 @@
           "zh": "而你 安静而仔细地",
           "ruby": [
             {
-              "base": "静か",
-              "reading": "しずか"
+              "base": "静",
+              "reading": "しず"
             }
           ]
         },
@@ -393,8 +393,8 @@
               "reading": "だれ"
             },
             {
-              "base": "知ら",
-              "reading": "しら"
+              "base": "知",
+              "reading": "し"
             },
             {
               "base": "朝",
@@ -437,8 +437,8 @@
               "reading": "うみ"
             },
             {
-              "base": "色褪せ",
-              "reading": "いろあせ"
+              "base": "色褪",
+              "reading": "いろあ"
             }
           ]
         },
@@ -452,8 +452,8 @@
               "reading": "なみま"
             },
             {
-              "base": "去っ",
-              "reading": "さっ"
+              "base": "去",
+              "reading": "さ"
             },
             {
               "base": "夏",
@@ -464,8 +464,12 @@
               "reading": "かげ"
             },
             {
-              "base": "見え隠れ",
-              "reading": "みえかくれ"
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "隠",
+              "reading": "かく"
             }
           ]
         },
@@ -502,8 +506,12 @@
               "reading": "こと"
             },
             {
-              "base": "思い出し",
-              "reading": "おもいだし"
+              "base": "思",
+              "reading": "おも"
+            },
+            {
+              "base": "出",
+              "reading": "だ"
             }
           ]
         },
@@ -525,8 +533,8 @@
               "reading": "きせつ"
             },
             {
-              "base": "居座っ",
-              "reading": "いすわっ"
+              "base": "居座",
+              "reading": "いすわ"
             }
           ]
         },
@@ -536,12 +544,12 @@
           "zh": "向灰色天空的罅隙中",
           "ruby": [
             {
-              "base": "思い",
-              "reading": "おもい"
+              "base": "思",
+              "reading": "おも"
             },
             {
-              "base": "投げかけ",
-              "reading": "なげかけ"
+              "base": "投",
+              "reading": "な"
             }
           ]
         },
@@ -597,8 +605,8 @@
               "reading": "なか"
             },
             {
-              "base": "消え",
-              "reading": "きえ"
+              "base": "消",
+              "reading": "き"
             }
           ]
         },
@@ -616,16 +624,16 @@
               "reading": "きみ"
             },
             {
-              "base": "住む",
-              "reading": "すむ"
+              "base": "住",
+              "reading": "す"
             },
             {
               "base": "街",
               "reading": "まち"
             },
             {
-              "base": "届い",
-              "reading": "とどい"
+              "base": "届",
+              "reading": "とど"
             }
           ]
         },
@@ -639,8 +647,8 @@
               "reading": "かみさき"
             },
             {
-              "base": "揺らす",
-              "reading": "ゆらす"
+              "base": "揺",
+              "reading": "ゆ"
             }
           ]
         },
@@ -650,16 +658,16 @@
           "zh": "我的心在雀跃 脚步轻快",
           "ruby": [
             {
-              "base": "弾み",
-              "reading": "はずみ"
+              "base": "弾",
+              "reading": "はず"
             },
             {
-              "base": "足取り",
-              "reading": "あしどり"
+              "base": "足取",
+              "reading": "あしど"
             },
             {
-              "base": "軽やか",
-              "reading": "かろやか"
+              "base": "軽",
+              "reading": "かろ"
             }
           ]
         },
@@ -673,8 +681,8 @@
               "reading": "ひとり"
             },
             {
-              "base": "遠い",
-              "reading": "とおい"
+              "base": "遠",
+              "reading": "とお"
             },
             {
               "base": "海",
@@ -692,12 +700,12 @@
           "zh": "怎么突然有些孤单",
           "ruby": [
             {
-              "base": "少し",
-              "reading": "すこし"
+              "base": "少",
+              "reading": "すこ"
             },
             {
-              "base": "寂しく",
-              "reading": "さびしく"
+              "base": "寂",
+              "reading": "さび"
             }
           ]
         },
@@ -713,10 +721,6 @@
             {
               "base": "声",
               "reading": "こえ"
-            },
-            {
-              "base": "聞き",
-              "reading": "きき"
             }
           ]
         },
@@ -730,8 +734,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "気付か",
-              "reading": "きづか"
+              "base": "気付",
+              "reading": "きづ"
             }
           ]
         },
@@ -741,8 +745,8 @@
           "zh": "我不知道它从哪里传来",
           "ruby": [
             {
-              "base": "聞こえ",
-              "reading": "きこえ"
+              "base": "聞",
+              "reading": "き"
             }
           ]
         },
@@ -756,8 +760,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "急かす",
-              "reading": "せかす"
+              "base": "急",
+              "reading": "せ"
             },
             {
               "base": "足音",
@@ -794,12 +798,12 @@
           "zh": "再流向远方 悠悠缓缓",
           "ruby": [
             {
-              "base": "緩やか",
-              "reading": "ゆるやか"
+              "base": "緩",
+              "reading": "ゆる"
             },
             {
-              "base": "流れ",
-              "reading": "ながれ"
+              "base": "流",
+              "reading": "なが"
             }
           ]
         },
@@ -817,16 +821,16 @@
               "reading": "きみ"
             },
             {
-              "base": "住む",
-              "reading": "すむ"
+              "base": "住",
+              "reading": "す"
             },
             {
               "base": "街",
               "reading": "まち"
             },
             {
-              "base": "行く",
-              "reading": "いく"
+              "base": "行",
+              "reading": "い"
             }
           ]
         },
@@ -840,16 +844,16 @@
               "reading": "ぼく"
             },
             {
-              "base": "想い",
-              "reading": "おもい"
+              "base": "想",
+              "reading": "おも"
             },
             {
               "base": "君",
               "reading": "きみ"
             },
             {
-              "base": "伝えよう",
-              "reading": "つたえよう"
+              "base": "伝",
+              "reading": "つた"
             }
           ]
         },
@@ -886,8 +890,8 @@
               "reading": "なか"
             },
             {
-              "base": "消え",
-              "reading": "きえ"
+              "base": "消",
+              "reading": "き"
             }
           ]
         },
@@ -905,16 +909,16 @@
               "reading": "きみ"
             },
             {
-              "base": "住む",
-              "reading": "すむ"
+              "base": "住",
+              "reading": "す"
             },
             {
               "base": "街",
               "reading": "まち"
             },
             {
-              "base": "行く",
-              "reading": "いく"
+              "base": "行",
+              "reading": "い"
             }
           ]
         },
@@ -928,16 +932,16 @@
               "reading": "ぼく"
             },
             {
-              "base": "想い",
-              "reading": "おもい"
+              "base": "想",
+              "reading": "おも"
             },
             {
               "base": "君",
               "reading": "きみ"
             },
             {
-              "base": "伝えよう",
-              "reading": "つたえよう"
+              "base": "伝",
+              "reading": "つた"
             }
           ]
         }
@@ -1019,8 +1023,8 @@
               "reading": "じめん"
             },
             {
-              "base": "染まっ",
-              "reading": "そまっ"
+              "base": "染",
+              "reading": "そ"
             }
           ]
         },
@@ -1084,16 +1088,16 @@
           "zh": "步履微摇缓缓前行",
           "ruby": [
             {
-              "base": "頼りない",
-              "reading": "たよりない"
+              "base": "頼",
+              "reading": "たよ"
             },
             {
               "base": "足",
               "reading": "あし"
             },
             {
-              "base": "歩く",
-              "reading": "あるく"
+              "base": "歩",
+              "reading": "ある"
             }
           ]
         },
@@ -1133,12 +1137,12 @@
           "zh": "我走着走着……",
           "ruby": [
             {
-              "base": "歩く",
-              "reading": "あるく"
+              "base": "歩",
+              "reading": "ある"
             },
             {
-              "base": "歩く",
-              "reading": "あるく"
+              "base": "歩",
+              "reading": "ある"
             }
           ]
         },
@@ -1148,8 +1152,12 @@
           "zh": "向着擦肩而过的风",
           "ruby": [
             {
-              "base": "通り抜ける",
-              "reading": "とおりぬける"
+              "base": "通",
+              "reading": "とお"
+            },
+            {
+              "base": "抜",
+              "reading": "ぬ"
             },
             {
               "base": "風",
@@ -1165,10 +1173,6 @@
             {
               "base": "何",
               "reading": "なん"
-            },
-            {
-              "base": "歌う",
-              "reading": "うたう"
             }
           ]
         },
@@ -1182,8 +1186,8 @@
               "reading": "なん"
             },
             {
-              "base": "教える",
-              "reading": "おしえる"
+              "base": "教",
+              "reading": "おし"
             }
           ]
         },
@@ -1193,8 +1197,12 @@
           "zh": "对吹拂而过的气息",
           "ruby": [
             {
-              "base": "通り過ぎる",
-              "reading": "とおりすぎる"
+              "base": "通",
+              "reading": "とお"
+            },
+            {
+              "base": "過",
+              "reading": "す"
             },
             {
               "base": "息吹",
@@ -1212,8 +1220,8 @@
               "reading": "なん"
             },
             {
-              "base": "答える",
-              "reading": "こたえる"
+              "base": "答",
+              "reading": "こた"
             }
           ]
         },
@@ -1227,8 +1235,8 @@
               "reading": "なん"
             },
             {
-              "base": "閉ざす",
-              "reading": "とざす"
+              "base": "閉",
+              "reading": "と"
             }
           ]
         },
@@ -1262,12 +1270,12 @@
           "zh": "长的短的",
           "ruby": [
             {
-              "base": "長い",
-              "reading": "ながい"
+              "base": "長",
+              "reading": "なが"
             },
             {
-              "base": "短い",
-              "reading": "みじかい"
+              "base": "短",
+              "reading": "みじか"
             }
           ]
         },
@@ -1277,12 +1285,12 @@
           "zh": "狭窄的宽广的",
           "ruby": [
             {
-              "base": "狭い",
-              "reading": "せまい"
+              "base": "狭",
+              "reading": "せま"
             },
             {
-              "base": "広い",
-              "reading": "ひろい"
+              "base": "広",
+              "reading": "ひろ"
             }
           ]
         },
@@ -1292,8 +1300,8 @@
           "zh": "令人感到怀念",
           "ruby": [
             {
-              "base": "懐かしい",
-              "reading": "なつかしい"
+              "base": "懐",
+              "reading": "なつ"
             },
             {
               "base": "気",
@@ -1307,12 +1315,12 @@
           "zh": "这香气也分外熟悉",
           "ruby": [
             {
-              "base": "懐かしい",
-              "reading": "なつかしい"
+              "base": "懐",
+              "reading": "なつ"
             },
             {
-              "base": "匂い",
-              "reading": "におい"
+              "base": "匂",
+              "reading": "にお"
             }
           ]
         },
@@ -1351,8 +1359,12 @@
           "zh": "——回忆…",
           "ruby": [
             {
-              "base": "思い出す",
-              "reading": "おもいだす"
+              "base": "思",
+              "reading": "おも"
+            },
+            {
+              "base": "出",
+              "reading": "だ"
             }
           ]
         },
@@ -1506,8 +1518,8 @@
           "zh": "能够听见的气息、",
           "ruby": [
             {
-              "base": "聞こえる",
-              "reading": "きこえる"
+              "base": "聞",
+              "reading": "き"
             },
             {
               "base": "息吹",
@@ -1557,8 +1569,8 @@
           "zh": "亮晶晶的 闪耀着的 许许多多的目光",
           "ruby": [
             {
-              "base": "光る",
-              "reading": "ひかる"
+              "base": "光",
+              "reading": "ひか"
             },
             {
               "base": "眼",
@@ -1576,12 +1588,12 @@
               "reading": "ぼく"
             },
             {
-              "base": "見張り",
-              "reading": "みはり"
+              "base": "見張",
+              "reading": "みは"
             },
             {
-              "base": "見守っ",
-              "reading": "みまもっ"
+              "base": "見守",
+              "reading": "みまも"
             }
           ]
         },
@@ -1591,12 +1603,16 @@
           "zh": "麻烦不要流动 麻烦不要跳跃 24小时~",
           "ruby": [
             {
-              "base": "転ば",
-              "reading": "ころば"
+              "base": "転",
+              "reading": "ころ"
             },
             {
-              "base": "飛び跳ね",
-              "reading": "とびはね"
+              "base": "飛",
+              "reading": "と"
+            },
+            {
+              "base": "跳",
+              "reading": "は"
             },
             {
               "base": "時間",
@@ -1618,8 +1634,8 @@
               "reading": "へや"
             },
             {
-              "base": "入っ",
-              "reading": "はいっ"
+              "base": "入",
+              "reading": "はい"
             }
           ]
         },
@@ -1633,8 +1649,8 @@
               "reading": "たからばこ"
             },
             {
-              "base": "奪っ",
-              "reading": "うばっ"
+              "base": "奪",
+              "reading": "うば"
             }
           ]
         },
@@ -1648,8 +1664,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "迷わ",
-              "reading": "まよわ"
+              "base": "迷",
+              "reading": "まよ"
             }
           ]
         },
@@ -1659,12 +1675,12 @@
           "zh": "我会毫不犹豫的继续唱着 “还给我 还给我”",
           "ruby": [
             {
-              "base": "歌い",
-              "reading": "うたい"
+              "base": "歌",
+              "reading": "うた"
             },
             {
-              "base": "続ける",
-              "reading": "つづける"
+              "base": "続",
+              "reading": "つづ"
             }
           ]
         },
@@ -1674,8 +1690,8 @@
           "zh": "慢慢慢慢没有使用的机会",
           "ruby": [
             {
-              "base": "使え",
-              "reading": "つかえ"
+              "base": "使",
+              "reading": "つか"
             }
           ]
         },
@@ -1689,8 +1705,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "錆びつい",
-              "reading": "さびつい"
+              "base": "錆",
+              "reading": "さ"
             }
           ]
         },
@@ -1700,12 +1716,12 @@
           "zh": "开心也好 悲伤也好 最好也罢 最差也罢",
           "ruby": [
             {
-              "base": "嬉しい",
-              "reading": "うれしい"
+              "base": "嬉",
+              "reading": "うれ"
             },
             {
-              "base": "悲しい",
-              "reading": "かなしい"
+              "base": "悲",
+              "reading": "かな"
             },
             {
               "base": "最高",
@@ -1723,8 +1739,8 @@
           "zh": "不知不觉间 在慢慢的远去",
           "ruby": [
             {
-              "base": "遠ざかっ",
-              "reading": "とおざかっ"
+              "base": "遠",
+              "reading": "とお"
             }
           ]
         },
@@ -1745,12 +1761,12 @@
           "zh": "亮晶晶的 闪耀着的 锐利的眼光",
           "ruby": [
             {
-              "base": "光る",
-              "reading": "ひかる"
+              "base": "光",
+              "reading": "ひか"
             },
             {
-              "base": "鋭い",
-              "reading": "するどい"
+              "base": "鋭",
+              "reading": "するど"
             },
             {
               "base": "眼",
@@ -1785,8 +1801,8 @@
               "reading": "きみ"
             },
             {
-              "base": "気づい",
-              "reading": "きづい"
+              "base": "気",
+              "reading": "き"
             }
           ]
         },
@@ -1796,8 +1812,8 @@
           "zh": "慢慢慢慢没有使用的机会",
           "ruby": [
             {
-              "base": "使え",
-              "reading": "つかえ"
+              "base": "使",
+              "reading": "つか"
             }
           ]
         },
@@ -1811,8 +1827,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "錆びつい",
-              "reading": "さびつい"
+              "base": "錆",
+              "reading": "さ"
             }
           ]
         },
@@ -1822,12 +1838,12 @@
           "zh": "开心也好 悲伤也好 最好也罢 最差也罢",
           "ruby": [
             {
-              "base": "嬉しい",
-              "reading": "うれしい"
+              "base": "嬉",
+              "reading": "うれ"
             },
             {
-              "base": "悲しい",
-              "reading": "かなしい"
+              "base": "悲",
+              "reading": "かな"
             },
             {
               "base": "最高",
@@ -1845,8 +1861,8 @@
           "zh": "不知不觉间 在慢慢的远去",
           "ruby": [
             {
-              "base": "遠ざかっ",
-              "reading": "とおざかっ"
+              "base": "遠",
+              "reading": "とお"
             }
           ]
         },
@@ -1856,8 +1872,8 @@
           "zh": "慢慢慢慢 变得不能唱歌",
           "ruby": [
             {
-              "base": "歌え",
-              "reading": "うたえ"
+              "base": "歌",
+              "reading": "うた"
             }
           ]
         },
@@ -1886,8 +1902,8 @@
               "reading": "さいこう"
             },
             {
-              "base": "気持ち",
-              "reading": "きもち"
+              "base": "気持",
+              "reading": "きも"
             }
           ]
         },
@@ -1901,12 +1917,12 @@
               "reading": "さいだい"
             },
             {
-              "base": "痛み",
-              "reading": "いたみ"
+              "base": "痛",
+              "reading": "いた"
             },
             {
-              "base": "感じ",
-              "reading": "かんじ"
+              "base": "感",
+              "reading": "かん"
             }
           ]
         },
@@ -1916,8 +1932,8 @@
           "zh": "应该听的消息也好",
           "ruby": [
             {
-              "base": "聞こえる",
-              "reading": "きこえる"
+              "base": "聞",
+              "reading": "き"
             }
           ]
         },
@@ -1935,8 +1951,8 @@
               "reading": "こころ"
             },
             {
-              "base": "空い",
-              "reading": "あい"
+              "base": "空",
+              "reading": "あ"
             },
             {
               "base": "穴",
@@ -1950,12 +1966,16 @@
           "zh": "没注意到就走过去了",
           "ruby": [
             {
-              "base": "気づか",
-              "reading": "きづか"
+              "base": "気",
+              "reading": "き"
             },
             {
-              "base": "通り過ぎ",
-              "reading": "とおりすぎ"
+              "base": "通",
+              "reading": "とお"
+            },
+            {
+              "base": "過",
+              "reading": "す"
             }
           ]
         },
@@ -1965,12 +1985,16 @@
           "zh": "没注意到就走过去了",
           "ruby": [
             {
-              "base": "気づか",
-              "reading": "きづか"
+              "base": "気",
+              "reading": "き"
             },
             {
-              "base": "通り過ぎ",
-              "reading": "とおりすぎ"
+              "base": "通",
+              "reading": "とお"
+            },
+            {
+              "base": "過",
+              "reading": "す"
             }
           ]
         },
@@ -1986,8 +2010,8 @@
           "zh": "在慢慢的远去",
           "ruby": [
             {
-              "base": "感じ",
-              "reading": "かんじ"
+              "base": "感",
+              "reading": "かん"
             }
           ]
         },
@@ -1997,8 +2021,8 @@
           "zh": "慢慢慢慢没有使用的机会",
           "ruby": [
             {
-              "base": "使え",
-              "reading": "つかえ"
+              "base": "使",
+              "reading": "つか"
             }
           ]
         },
@@ -2012,8 +2036,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "錆びつい",
-              "reading": "さびつい"
+              "base": "錆",
+              "reading": "さ"
             }
           ]
         },
@@ -2023,12 +2047,12 @@
           "zh": "开心也好 悲伤也好 最好也罢 最差也罢",
           "ruby": [
             {
-              "base": "嬉しい",
-              "reading": "うれしい"
+              "base": "嬉",
+              "reading": "うれ"
             },
             {
-              "base": "悲しい",
-              "reading": "かなしい"
+              "base": "悲",
+              "reading": "かな"
             },
             {
               "base": "最高",
@@ -2046,8 +2070,8 @@
           "zh": "不知不觉间 在慢慢的远去",
           "ruby": [
             {
-              "base": "遠ざかっ",
-              "reading": "とおざかっ"
+              "base": "遠",
+              "reading": "とお"
             }
           ]
         },
@@ -2057,8 +2081,8 @@
           "zh": "慢慢慢慢 变得不能唱歌",
           "ruby": [
             {
-              "base": "歌え",
-              "reading": "うたえ"
+              "base": "歌",
+              "reading": "うた"
             }
           ]
         },
@@ -2083,8 +2107,8 @@
               "reading": "さいこう"
             },
             {
-              "base": "気持ち",
-              "reading": "きもち"
+              "base": "気持",
+              "reading": "きも"
             }
           ]
         },
@@ -2098,12 +2122,12 @@
               "reading": "さいだい"
             },
             {
-              "base": "痛み",
-              "reading": "いたみ"
+              "base": "痛",
+              "reading": "いた"
             },
             {
-              "base": "感じ",
-              "reading": "かんじ"
+              "base": "感",
+              "reading": "かん"
             }
           ]
         },
@@ -2132,8 +2156,8 @@
               "reading": "なん"
             },
             {
-              "base": "歌え",
-              "reading": "うたえ"
+              "base": "歌",
+              "reading": "うた"
             }
           ]
         }
@@ -2152,8 +2176,12 @@
           "zh": "呼出的气飘了起来",
           "ruby": [
             {
-              "base": "真っ黒",
-              "reading": "まっくろ"
+              "base": "真",
+              "reading": "ま"
+            },
+            {
+              "base": "黒",
+              "reading": "くろ"
             },
             {
               "base": "中",
@@ -2164,8 +2192,8 @@
               "reading": "ひと"
             },
             {
-              "base": "消え",
-              "reading": "きえ"
+              "base": "消",
+              "reading": "き"
             }
           ]
         },
@@ -2175,8 +2203,8 @@
           "zh": "消逝于一片漆黑中",
           "ruby": [
             {
-              "base": "浮かぶ",
-              "reading": "うかぶ"
+              "base": "浮",
+              "reading": "う"
             },
             {
               "base": "吐息",
@@ -2190,8 +2218,8 @@
           "zh": "冰冷彻骨的黑夜",
           "ruby": [
             {
-              "base": "冷たい",
-              "reading": "つめたい"
+              "base": "冷",
+              "reading": "つめ"
             },
             {
               "base": "闇夜",
@@ -2209,16 +2237,20 @@
               "reading": "ぼく"
             },
             {
-              "base": "願い",
-              "reading": "ねがい"
+              "base": "願",
+              "reading": "ねが"
             },
             {
-              "base": "飲み込み",
-              "reading": "のみこみ"
+              "base": "飲",
+              "reading": "の"
             },
             {
-              "base": "匿い",
-              "reading": "かくまい"
+              "base": "込",
+              "reading": "こ"
+            },
+            {
+              "base": "匿",
+              "reading": "かくま"
             }
           ]
         },
@@ -2228,8 +2260,12 @@
           "zh": "纯白的气息现如今",
           "ruby": [
             {
-              "base": "真っ白",
-              "reading": "まっしろ"
+              "base": "真",
+              "reading": "ま"
+            },
+            {
+              "base": "白",
+              "reading": "しろ"
             },
             {
               "base": "息",
@@ -2258,16 +2294,12 @@
           "zh": "用颤抖的声音在歌唱着什么呢？",
           "ruby": [
             {
-              "base": "悴ん",
-              "reading": "かじかん"
+              "base": "悴",
+              "reading": "かじか"
             },
             {
               "base": "声",
               "reading": "こえ"
-            },
-            {
-              "base": "歌う",
-              "reading": "うたう"
             }
           ]
         },
@@ -2292,16 +2324,16 @@
           "zh": "什么爱啊恨啊欲望啊",
           "ruby": [
             {
-              "base": "好き",
-              "reading": "すき"
+              "base": "好",
+              "reading": "す"
             },
             {
-              "base": "嫌い",
-              "reading": "きらい"
+              "base": "嫌",
+              "reading": "きら"
             },
             {
-              "base": "欲しい",
-              "reading": "ほしい"
+              "base": "欲",
+              "reading": "ほ"
             }
           ]
         },
@@ -2330,12 +2362,12 @@
               "reading": "しろくろ"
             },
             {
-              "base": "付ける",
-              "reading": "つける"
+              "base": "付",
+              "reading": "つ"
             },
             {
-              "base": "相応しい",
-              "reading": "ふさわしい"
+              "base": "相応",
+              "reading": "ふさわ"
             }
           ]
         },
@@ -2345,8 +2377,8 @@
           "zh": "就如同毁灭的咒文",
           "ruby": [
             {
-              "base": "滅び",
-              "reading": "ほろび"
+              "base": "滅",
+              "reading": "ほろ"
             },
             {
               "base": "呪文",
@@ -2360,8 +2392,8 @@
           "zh": "在全新的孩提时代",
           "ruby": [
             {
-              "base": "真っ",
-              "reading": "まっ"
+              "base": "真",
+              "reading": "ま"
             },
             {
               "base": "新",
@@ -2413,12 +2445,12 @@
           "zh": "那便可以选出正误了",
           "ruby": [
             {
-              "base": "選べる",
-              "reading": "えらべる"
+              "base": "選",
+              "reading": "えら"
             },
             {
-              "base": "思っ",
-              "reading": "おもっ"
+              "base": "思",
+              "reading": "おも"
             }
           ]
         },
@@ -2428,16 +2460,16 @@
           "zh": "可如这般照本宣科地过活",
           "ruby": [
             {
-              "base": "ト書き",
-              "reading": "とがき"
+              "base": "書",
+              "reading": "が"
             },
             {
-              "base": "通り",
-              "reading": "とおり"
+              "base": "通",
+              "reading": "とお"
             },
             {
-              "base": "生き",
-              "reading": "いき"
+              "base": "生",
+              "reading": "い"
             },
             {
               "base": "自分",
@@ -2451,8 +2483,8 @@
           "zh": "自己已应付不来突发情况",
           "ruby": [
             {
-              "base": "慣れ",
-              "reading": "なれ"
+              "base": "慣",
+              "reading": "な"
             },
             {
               "base": "癖",
@@ -2466,16 +2498,16 @@
           "zh": "唯独在你面前",
           "ruby": [
             {
-              "base": "云い",
-              "reading": "いい"
+              "base": "溢",
+              "reading": "あふ"
             },
             {
-              "base": "溢れ出し",
-              "reading": "あふれだし"
+              "base": "出",
+              "reading": "だ"
             },
             {
-              "base": "姦しい",
-              "reading": "かしましい"
+              "base": "姦",
+              "reading": "かしま"
             }
           ]
         },
@@ -2500,8 +2532,8 @@
           "zh": "用双手堵塞着的那些知识",
           "ruby": [
             {
-              "base": "手放し",
-              "reading": "てばなし"
+              "base": "手放",
+              "reading": "てばな"
             },
             {
               "base": "両手",
@@ -2515,8 +2547,8 @@
           "zh": "试着放开手 让其流淌",
           "ruby": [
             {
-              "base": "塞い",
-              "reading": "ふさい"
+              "base": "塞",
+              "reading": "ふさ"
             },
             {
               "base": "知識",
@@ -2530,12 +2562,12 @@
           "zh": "不知这会感到多轻松啊",
           "ruby": [
             {
-              "base": "軽い",
-              "reading": "かるい"
+              "base": "軽",
+              "reading": "かる"
             },
             {
-              "base": "感じる",
-              "reading": "かんじる"
+              "base": "感",
+              "reading": "かん"
             }
           ]
         },
@@ -2553,8 +2585,8 @@
               "reading": "よろい"
             },
             {
-              "base": "呪い",
-              "reading": "のろい"
+              "base": "呪",
+              "reading": "のろ"
             },
             {
               "base": "一切",
@@ -2572,12 +2604,12 @@
           "zh": "若能解除这个诅咒",
           "ruby": [
             {
-              "base": "脱い",
-              "reading": "ぬい"
+              "base": "脱",
+              "reading": "ぬ"
             },
             {
-              "base": "剥い",
-              "reading": "はい"
+              "base": "剥",
+              "reading": "は"
             },
             {
               "base": "一度",
@@ -2595,8 +2627,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "出会え",
-              "reading": "であえ"
+              "base": "出会",
+              "reading": "であ"
             }
           ]
         },
@@ -2606,16 +2638,16 @@
           "zh": "什么爱啊恨啊欲望啊",
           "ruby": [
             {
-              "base": "好き",
-              "reading": "すき"
+              "base": "好",
+              "reading": "す"
             },
             {
-              "base": "嫌い",
-              "reading": "きらい"
+              "base": "嫌",
+              "reading": "きら"
             },
             {
-              "base": "欲しい",
-              "reading": "ほしい"
+              "base": "欲",
+              "reading": "ほ"
             }
           ]
         },
@@ -2625,12 +2657,12 @@
           "zh": "这些话语脱口而出 又将如何",
           "ruby": [
             {
-              "base": "口走っ",
-              "reading": "くちばしっ"
+              "base": "口走",
+              "reading": "くちばし"
             },
             {
-              "base": "如何なる",
-              "reading": "いかなる"
+              "base": "如何",
+              "reading": "いか"
             }
           ]
         },
@@ -2644,12 +2676,12 @@
               "reading": "しろくろ"
             },
             {
-              "base": "付ける",
-              "reading": "つける"
+              "base": "付",
+              "reading": "つ"
             },
             {
-              "base": "恐ろしい",
-              "reading": "おそろしい"
+              "base": "恐",
+              "reading": "おそ"
             }
           ]
         },
@@ -2663,8 +2695,8 @@
               "reading": "せつじつ"
             },
             {
-              "base": "生きれ",
-              "reading": "いきれ"
+              "base": "生",
+              "reading": "い"
             }
           ]
         },
@@ -2678,16 +2710,16 @@
               "reading": "じんせい"
             },
             {
-              "base": "長い",
-              "reading": "ながい"
+              "base": "長",
+              "reading": "なが"
             },
             {
               "base": "世界",
               "reading": "せかい"
             },
             {
-              "base": "広い",
-              "reading": "ひろい"
+              "base": "広",
+              "reading": "ひろ"
             }
           ]
         },
@@ -2731,8 +2763,8 @@
           "zh": "唯有心底在骚动",
           "ruby": [
             {
-              "base": "慌ただしい",
-              "reading": "あわただしい"
+              "base": "慌",
+              "reading": "あわ"
             },
             {
               "base": "胸",
@@ -2743,8 +2775,8 @@
               "reading": "うち"
             },
             {
-              "base": "騒ぐ",
-              "reading": "さわぐ"
+              "base": "騒",
+              "reading": "さわ"
             }
           ]
         },
@@ -2758,8 +2790,8 @@
               "reading": "ひみつ"
             },
             {
-              "base": "守る",
-              "reading": "まもる"
+              "base": "守",
+              "reading": "まも"
             }
           ]
         }
@@ -2778,8 +2810,8 @@
           "zh": "喂 像是早就遗落某处",
           "ruby": [
             {
-              "base": "置い",
-              "reading": "おい"
+              "base": "置",
+              "reading": "お"
             }
           ]
         },
@@ -2801,8 +2833,8 @@
               "reading": "ふた"
             },
             {
-              "base": "浮い",
-              "reading": "うい"
+              "base": "浮",
+              "reading": "う"
             }
           ]
         },
@@ -2812,8 +2844,8 @@
           "zh": "好好地拾起吧",
           "ruby": [
             {
-              "base": "拾っ",
-              "reading": "ひろっ"
+              "base": "拾",
+              "reading": "ひろ"
             }
           ]
         },
@@ -2823,8 +2855,8 @@
           "zh": "在它们化为泡影 被遗忘掉之前",
           "ruby": [
             {
-              "base": "忘れ",
-              "reading": "わすれ"
+              "base": "忘",
+              "reading": "わす"
             },
             {
               "base": "前",
@@ -2838,12 +2870,12 @@
           "zh": "命运滴答轮转 那个女孩与我所选的未来",
           "ruby": [
             {
-              "base": "回り",
-              "reading": "まわり"
+              "base": "回",
+              "reading": "まわ"
             },
             {
-              "base": "出し",
-              "reading": "だし"
+              "base": "出",
+              "reading": "だ"
             },
             {
               "base": "子",
@@ -2865,12 +2897,12 @@
           "zh": "若能停下 在陌生某处重新开始的话",
           "ruby": [
             {
-              "base": "止まり",
-              "reading": "とまり"
+              "base": "止",
+              "reading": "と"
             },
             {
-              "base": "やり直せ",
-              "reading": "やりなおせ"
+              "base": "直",
+              "reading": "なお"
             }
           ]
         },
@@ -2880,12 +2912,12 @@
           "zh": "翩翩旋转着的她  与我都是被害者",
           "ruby": [
             {
-              "base": "回り",
-              "reading": "まわり"
+              "base": "回",
+              "reading": "まわ"
             },
             {
-              "base": "出し",
-              "reading": "だし"
+              "base": "出",
+              "reading": "だ"
             },
             {
               "base": "子",
@@ -2907,8 +2939,12 @@
           "zh": "若能如昨 并肩漫步在遥远长街的话",
           "ruby": [
             {
-              "base": "練り歩け",
-              "reading": "ねりあるけ"
+              "base": "練",
+              "reading": "ね"
+            },
+            {
+              "base": "歩",
+              "reading": "ある"
             }
           ]
         },
@@ -2946,8 +2982,8 @@
               "reading": "わたくし"
             },
             {
-              "base": "会っ",
-              "reading": "あっ"
+              "base": "会",
+              "reading": "あ"
             }
           ]
         },
@@ -2965,8 +3001,8 @@
               "reading": "なか"
             },
             {
-              "base": "置い",
-              "reading": "おい"
+              "base": "置",
+              "reading": "お"
             }
           ]
         },
@@ -2980,8 +3016,8 @@
               "reading": "わたくし"
             },
             {
-              "base": "好き",
-              "reading": "すき"
+              "base": "好",
+              "reading": "す"
             }
           ]
         },
@@ -2995,8 +3031,8 @@
               "reading": "いちど"
             },
             {
-              "base": "会っ",
-              "reading": "あっ"
+              "base": "会",
+              "reading": "あ"
             }
           ]
         },
@@ -3006,12 +3042,12 @@
           "zh": "啊啊  把思绪一脚踢开好了",
           "ruby": [
             {
-              "base": "思い",
-              "reading": "おもい"
+              "base": "思",
+              "reading": "おも"
             },
             {
-              "base": "蹴っ",
-              "reading": "けっ"
+              "base": "蹴",
+              "reading": "け"
             }
           ]
         },
@@ -3038,10 +3074,6 @@
             {
               "base": "愛",
               "reading": "あい"
-            },
-            {
-              "base": "歌う",
-              "reading": "うたう"
             }
           ]
         },
@@ -3059,8 +3091,8 @@
               "reading": "ふたり"
             },
             {
-              "base": "課し",
-              "reading": "かし"
+              "base": "課",
+              "reading": "か"
             }
           ]
         },
@@ -3070,8 +3102,8 @@
           "zh": "两人许下誓言",
           "ruby": [
             {
-              "base": "誓い",
-              "reading": "ちかい"
+              "base": "誓",
+              "reading": "ちか"
             }
           ]
         },
@@ -3081,16 +3113,12 @@
           "zh": "像是在为那不被遗忘的爱而歌唱",
           "ruby": [
             {
-              "base": "忘れ",
-              "reading": "わすれ"
+              "base": "忘",
+              "reading": "わす"
             },
             {
               "base": "愛",
               "reading": "あい"
-            },
-            {
-              "base": "歌う",
-              "reading": "うたう"
             }
           ]
         },
@@ -3100,12 +3128,12 @@
           "zh": "命运滴答轮转 那个女孩与我所选的未来",
           "ruby": [
             {
-              "base": "回り",
-              "reading": "まわり"
+              "base": "回",
+              "reading": "まわ"
             },
             {
-              "base": "出し",
-              "reading": "だし"
+              "base": "出",
+              "reading": "だ"
             },
             {
               "base": "子",
@@ -3127,12 +3155,12 @@
           "zh": "若能停下 在陌生某处重新开始的话",
           "ruby": [
             {
-              "base": "止まり",
-              "reading": "とまり"
+              "base": "止",
+              "reading": "と"
             },
             {
-              "base": "やり直せ",
-              "reading": "やりなおせ"
+              "base": "直",
+              "reading": "なお"
             }
           ]
         },
@@ -3142,12 +3170,12 @@
           "zh": "翩翩旋转着的她  与我都是被害者",
           "ruby": [
             {
-              "base": "回り",
-              "reading": "まわり"
+              "base": "回",
+              "reading": "まわ"
             },
             {
-              "base": "出し",
-              "reading": "だし"
+              "base": "出",
+              "reading": "だ"
             },
             {
               "base": "子",
@@ -3169,8 +3197,12 @@
           "zh": "若能如昨 并肩漫步在遥远长街的话",
           "ruby": [
             {
-              "base": "練り歩け",
-              "reading": "ねりあるけ"
+              "base": "練",
+              "reading": "ね"
+            },
+            {
+              "base": "歩",
+              "reading": "ある"
             }
           ]
         },
@@ -3228,12 +3260,12 @@
           "zh": "命运滴答轮转 那个女孩与我所选的未来",
           "ruby": [
             {
-              "base": "回り",
-              "reading": "まわり"
+              "base": "回",
+              "reading": "まわ"
             },
             {
-              "base": "出し",
-              "reading": "だし"
+              "base": "出",
+              "reading": "だ"
             },
             {
               "base": "子",
@@ -3255,12 +3287,12 @@
           "zh": "若能停下 在陌生某处重新开始的话",
           "ruby": [
             {
-              "base": "止まり",
-              "reading": "とまり"
+              "base": "止",
+              "reading": "と"
             },
             {
-              "base": "やり直せ",
-              "reading": "やりなおせ"
+              "base": "直",
+              "reading": "なお"
             }
           ]
         },
@@ -3270,12 +3302,12 @@
           "zh": "翩翩旋转着的她  与我都是被害者",
           "ruby": [
             {
-              "base": "回り",
-              "reading": "まわり"
+              "base": "回",
+              "reading": "まわ"
             },
             {
-              "base": "出し",
-              "reading": "だし"
+              "base": "出",
+              "reading": "だ"
             },
             {
               "base": "子",
@@ -3297,8 +3329,12 @@
           "zh": "若能如昨 并肩漫步在遥远长街的话",
           "ruby": [
             {
-              "base": "練り歩け",
-              "reading": "ねりあるけ"
+              "base": "練",
+              "reading": "ね"
+            },
+            {
+              "base": "歩",
+              "reading": "ある"
             }
           ]
         },
@@ -3312,12 +3348,12 @@
               "reading": "じだい"
             },
             {
-              "base": "乗っ",
-              "reading": "のっ"
+              "base": "乗",
+              "reading": "の"
             },
             {
-              "base": "僕たち",
-              "reading": "ぼくたち"
+              "base": "僕",
+              "reading": "ぼく"
             }
           ]
         },
@@ -3327,16 +3363,16 @@
           "zh": "会一如既往 活在爱中吧",
           "ruby": [
             {
-              "base": "変わら",
-              "reading": "かわら"
+              "base": "変",
+              "reading": "か"
             },
             {
               "base": "愛",
               "reading": "あい"
             },
             {
-              "base": "生きる",
-              "reading": "いきる"
+              "base": "生",
+              "reading": "い"
             }
           ]
         },
@@ -3350,12 +3386,12 @@
               "reading": "ぼく"
             },
             {
-              "base": "散っ",
-              "reading": "ちっ"
+              "base": "散",
+              "reading": "ち"
             },
             {
-              "base": "残る",
-              "reading": "のこる"
+              "base": "残",
+              "reading": "のこ"
             }
           ]
         },
@@ -3365,8 +3401,8 @@
           "zh": "会是那首不曾改变的爱之歌谣吧",
           "ruby": [
             {
-              "base": "変わら",
-              "reading": "かわら"
+              "base": "変",
+              "reading": "か"
             },
             {
               "base": "愛",
@@ -3388,12 +3424,12 @@
               "reading": "じだい"
             },
             {
-              "base": "乗っ",
-              "reading": "のっ"
+              "base": "乗",
+              "reading": "の"
             },
             {
-              "base": "僕たち",
-              "reading": "ぼくたち"
+              "base": "僕",
+              "reading": "ぼく"
             }
           ]
         },
@@ -3403,16 +3439,16 @@
           "zh": "会一如既往 活在爱中吧",
           "ruby": [
             {
-              "base": "変わら",
-              "reading": "かわら"
+              "base": "変",
+              "reading": "か"
             },
             {
               "base": "愛",
               "reading": "あい"
             },
             {
-              "base": "生きる",
-              "reading": "いきる"
+              "base": "生",
+              "reading": "い"
             }
           ]
         },
@@ -3426,12 +3462,12 @@
               "reading": "ぼく"
             },
             {
-              "base": "散っ",
-              "reading": "ちっ"
+              "base": "散",
+              "reading": "ち"
             },
             {
-              "base": "残る",
-              "reading": "のこる"
+              "base": "残",
+              "reading": "のこ"
             }
           ]
         },
@@ -3441,8 +3477,8 @@
           "zh": "会是那首不曾改变的爱之歌谣吧",
           "ruby": [
             {
-              "base": "変わら",
-              "reading": "かわら"
+              "base": "変",
+              "reading": "か"
             },
             {
               "base": "愛",
@@ -3516,8 +3552,8 @@
               "reading": "きず"
             },
             {
-              "base": "残す",
-              "reading": "のこす"
+              "base": "残",
+              "reading": "のこ"
             }
           ]
         },
@@ -3527,8 +3563,8 @@
           "zh": "没有例外",
           "ruby": [
             {
-              "base": "全て",
-              "reading": "すべて"
+              "base": "全",
+              "reading": "すべ"
             },
             {
               "base": "例外",
@@ -3542,12 +3578,12 @@
           "zh": "命中注定",
           "ruby": [
             {
-              "base": "必ず",
-              "reading": "かならず"
+              "base": "必",
+              "reading": "かなら"
             },
             {
-              "base": "必ず",
-              "reading": "かならず"
+              "base": "必",
+              "reading": "かなら"
             }
           ]
         },
@@ -3557,8 +3593,8 @@
           "zh": "总有一天会结束",
           "ruby": [
             {
-              "base": "終わり",
-              "reading": "おわり"
+              "base": "終",
+              "reading": "お"
             }
           ]
         },
@@ -3568,8 +3604,8 @@
           "zh": "今后也相同",
           "ruby": [
             {
-              "base": "変わら",
-              "reading": "かわら"
+              "base": "変",
+              "reading": "か"
             }
           ]
         },
@@ -3579,8 +3615,8 @@
           "zh": "这样平静的时光",
           "ruby": [
             {
-              "base": "穏やか",
-              "reading": "おだやか"
+              "base": "穏",
+              "reading": "おだ"
             },
             {
               "base": "時間",
@@ -3594,8 +3630,8 @@
           "zh": "和你一起度过",
           "ruby": [
             {
-              "base": "過ごす",
-              "reading": "すごす"
+              "base": "過",
+              "reading": "す"
             }
           ]
         },
@@ -3613,8 +3649,8 @@
               "reading": "ねん"
             },
             {
-              "base": "振り",
-              "reading": "ふり"
+              "base": "振",
+              "reading": "ふ"
             }
           ]
         },
@@ -3624,12 +3660,8 @@
           "zh": "我小心抱起即将坠落的",
           "ruby": [
             {
-              "base": "落とさ",
-              "reading": "おとさ"
-            },
-            {
-              "base": "抱い",
-              "reading": "いだい"
+              "base": "落",
+              "reading": "お"
             }
           ]
         },
@@ -3639,8 +3671,8 @@
           "zh": "你小小的身体",
           "ruby": [
             {
-              "base": "小さく",
-              "reading": "ちいさく"
+              "base": "小",
+              "reading": "ちい"
             },
             {
               "base": "体",
@@ -3658,8 +3690,12 @@
               "reading": "しん"
             },
             {
-              "base": "分け隔て",
-              "reading": "わけへだて"
+              "base": "分",
+              "reading": "わ"
+            },
+            {
+              "base": "隔",
+              "reading": "へだ"
             }
           ]
         },
@@ -3680,8 +3716,8 @@
           "zh": "都要遵循这不变的法则",
           "ruby": [
             {
-              "base": "変わら",
-              "reading": "かわら"
+              "base": "変",
+              "reading": "か"
             },
             {
               "base": "法則",
@@ -3695,12 +3731,12 @@
           "zh": "急不得 一切必然",
           "ruby": [
             {
-              "base": "急が",
-              "reading": "いそが"
+              "base": "急",
+              "reading": "いそ"
             },
             {
-              "base": "必ず",
-              "reading": "かならず"
+              "base": "必",
+              "reading": "かなら"
             }
           ]
         },
@@ -3710,8 +3746,8 @@
           "zh": "没有例外",
           "ruby": [
             {
-              "base": "全て",
-              "reading": "すべて"
+              "base": "全",
+              "reading": "すべ"
             },
             {
               "base": "例外",
@@ -3725,12 +3761,12 @@
           "zh": "无法预测",
           "ruby": [
             {
-              "base": "図ら",
-              "reading": "はから"
+              "base": "図",
+              "reading": "はか"
             },
             {
-              "base": "図ら",
-              "reading": "はから"
+              "base": "図",
+              "reading": "はか"
             }
           ]
         },
@@ -3744,8 +3780,8 @@
               "reading": "いま"
             },
             {
-              "base": "終わり",
-              "reading": "おわり"
+              "base": "終",
+              "reading": "お"
             }
           ]
         },
@@ -3759,12 +3795,12 @@
               "reading": "なみ"
             },
             {
-              "base": "反っ",
-              "reading": "そっ"
+              "base": "反",
+              "reading": "そ"
             },
             {
-              "base": "消える",
-              "reading": "きえる"
+              "base": "消",
+              "reading": "き"
             }
           ]
         },
@@ -3774,8 +3810,8 @@
           "zh": "没有例外",
           "ruby": [
             {
-              "base": "全て",
-              "reading": "すべて"
+              "base": "全",
+              "reading": "すべ"
             },
             {
               "base": "例外",
@@ -3789,12 +3825,12 @@
           "zh": "命中注定",
           "ruby": [
             {
-              "base": "必ず",
-              "reading": "かならず"
+              "base": "必",
+              "reading": "かなら"
             },
             {
-              "base": "必ず",
-              "reading": "かならず"
+              "base": "必",
+              "reading": "かなら"
             }
           ]
         },
@@ -3808,8 +3844,8 @@
               "reading": "どこ"
             },
             {
-              "base": "向かい",
-              "reading": "むかい"
+              "base": "向",
+              "reading": "む"
             }
           ]
         },
@@ -3819,8 +3855,8 @@
           "zh": "一如既往",
           "ruby": [
             {
-              "base": "変わら",
-              "reading": "かわら"
+              "base": "変",
+              "reading": "か"
             }
           ]
         }
@@ -3839,12 +3875,12 @@
           "zh": "午后时分 迈出步伐",
           "ruby": [
             {
-              "base": "走り",
-              "reading": "はしり"
+              "base": "走",
+              "reading": "はし"
             },
             {
-              "base": "出し",
-              "reading": "だし"
+              "base": "出",
+              "reading": "だ"
             },
             {
               "base": "午後",
@@ -3858,8 +3894,12 @@
           "zh": "日复一日",
           "ruby": [
             {
-              "base": "重ね合う",
-              "reading": "かさねあう"
+              "base": "重",
+              "reading": "かさ"
+            },
+            {
+              "base": "合",
+              "reading": "あ"
             },
             {
               "base": "日々",
@@ -3873,20 +3913,20 @@
           "zh": "这一切注定将迎来终焉",
           "ruby": [
             {
-              "base": "避け",
-              "reading": "さけ"
+              "base": "避",
+              "reading": "さ"
             },
             {
-              "base": "全て",
-              "reading": "すべて"
+              "base": "全",
+              "reading": "すべ"
             },
             {
-              "base": "終わり",
-              "reading": "おわり"
+              "base": "終",
+              "reading": "お"
             },
             {
-              "base": "来る",
-              "reading": "くる"
+              "base": "来",
+              "reading": "く"
             }
           ]
         },
@@ -3907,8 +3947,8 @@
           "zh": "浅浅的悸动",
           "ruby": [
             {
-              "base": "淡い",
-              "reading": "あわい"
+              "base": "淡",
+              "reading": "あわ"
             }
           ]
         },
@@ -3918,8 +3958,8 @@
           "zh": "所有的一切 就把它们留在某处",
           "ruby": [
             {
-              "base": "置い",
-              "reading": "おい"
+              "base": "置",
+              "reading": "お"
             }
           ]
         },
@@ -3929,8 +3969,8 @@
           "zh": "那样也好",
           "ruby": [
             {
-              "base": "良かっ",
-              "reading": "よかっ"
+              "base": "良",
+              "reading": "よ"
             }
           ]
         },
@@ -3940,8 +3980,8 @@
           "zh": "这样也罢",
           "ruby": [
             {
-              "base": "良かっ",
-              "reading": "よかっ"
+              "base": "良",
+              "reading": "よ"
             }
           ]
         },
@@ -3951,12 +3991,16 @@
           "zh": "直到迎来我们健健康康 相视而笑的那一天",
           "ruby": [
             {
-              "base": "健やか",
-              "reading": "すこやか"
+              "base": "健",
+              "reading": "すこ"
             },
             {
-              "base": "笑い合える",
-              "reading": "わらいあえる"
+              "base": "笑",
+              "reading": "わら"
+            },
+            {
+              "base": "合",
+              "reading": "あ"
             },
             {
               "base": "日",
@@ -3970,16 +4014,16 @@
           "zh": "黎明时分也好 日近黄昏也罢",
           "ruby": [
             {
-              "base": "明け",
-              "reading": "あけ"
+              "base": "明",
+              "reading": "あ"
             },
             {
               "base": "空",
               "reading": "そら"
             },
             {
-              "base": "暮れ",
-              "reading": "くれ"
+              "base": "暮",
+              "reading": "く"
             },
             {
               "base": "空",
@@ -3997,8 +4041,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "超え",
-              "reading": "こえ"
+              "base": "超",
+              "reading": "こ"
             }
           ]
         },
@@ -4008,8 +4052,8 @@
           "zh": "时过境迁 我们虽无计可施",
           "ruby": [
             {
-              "base": "変わりゆく",
-              "reading": "かわりゆく"
+              "base": "変",
+              "reading": "か"
             },
             {
               "base": "仕方",
@@ -4027,16 +4071,16 @@
               "reading": "て"
             },
             {
-              "base": "放す",
-              "reading": "はなす"
+              "base": "放",
+              "reading": "はな"
             },
             {
-              "base": "軽く",
-              "reading": "かるく"
+              "base": "軽",
+              "reading": "かる"
             },
             {
-              "base": "満ち",
-              "reading": "みち"
+              "base": "満",
+              "reading": "み"
             }
           ]
         },
@@ -4046,8 +4090,8 @@
           "zh": "逐渐满溢",
           "ruby": [
             {
-              "base": "満ち",
-              "reading": "みち"
+              "base": "満",
+              "reading": "み"
             }
           ]
         },
@@ -4072,12 +4116,12 @@
           "zh": "转瞬即逝的喜悦",
           "ruby": [
             {
-              "base": "無くなる",
-              "reading": "なくなる"
+              "base": "無",
+              "reading": "な"
             },
             {
-              "base": "喜び",
-              "reading": "よろこび"
+              "base": "喜",
+              "reading": "よろこ"
             }
           ]
         },
@@ -4087,8 +4131,8 @@
           "zh": "总是去追逐那些虚幻之物",
           "ruby": [
             {
-              "base": "追いかけ",
-              "reading": "おいかけ"
+              "base": "追",
+              "reading": "お"
             }
           ]
         },
@@ -4129,8 +4173,8 @@
               "reading": "いみ"
             },
             {
-              "base": "分かる",
-              "reading": "わかる"
+              "base": "分",
+              "reading": "わ"
             }
           ]
         },
@@ -4140,8 +4184,8 @@
           "zh": "为了被爱而去爱",
           "ruby": [
             {
-              "base": "愛さ",
-              "reading": "あいさ"
+              "base": "愛",
+              "reading": "あい"
             },
             {
               "base": "為",
@@ -4155,8 +4199,8 @@
           "zh": "只不过是一场悲剧",
           "ruby": [
             {
-              "base": "愛す",
-              "reading": "あいす"
+              "base": "愛",
+              "reading": "あい"
             },
             {
               "base": "悲劇",
@@ -4174,8 +4218,8 @@
               "reading": "こころ"
             },
             {
-              "base": "恵み",
-              "reading": "めぐみ"
+              "base": "恵",
+              "reading": "めぐ"
             }
           ]
         },
@@ -4185,16 +4229,16 @@
           "zh": "无论放晴 还是云卷风起",
           "ruby": [
             {
-              "base": "晴れ",
-              "reading": "はれ"
+              "base": "晴",
+              "reading": "は"
             },
             {
               "base": "空",
               "reading": "そら"
             },
             {
-              "base": "荒れ",
-              "reading": "あれ"
+              "base": "荒",
+              "reading": "あ"
             },
             {
               "base": "空",
@@ -4212,8 +4256,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "愛で",
-              "reading": "めで"
+              "base": "愛",
+              "reading": "め"
             }
           ]
         },
@@ -4227,12 +4271,16 @@
               "reading": "なん"
             },
             {
-              "base": "全て",
-              "reading": "すべて"
+              "base": "全",
+              "reading": "すべ"
             },
             {
-              "base": "差し出す",
-              "reading": "さしだす"
+              "base": "差",
+              "reading": "さ"
+            },
+            {
+              "base": "出",
+              "reading": "だ"
             }
           ]
         },
@@ -4246,16 +4294,16 @@
               "reading": "て"
             },
             {
-              "base": "放す",
-              "reading": "はなす"
+              "base": "放",
+              "reading": "はな"
             },
             {
-              "base": "軽く",
-              "reading": "かるく"
+              "base": "軽",
+              "reading": "かる"
             },
             {
-              "base": "満ち",
-              "reading": "みち"
+              "base": "満",
+              "reading": "み"
             }
           ]
         },
@@ -4265,8 +4313,12 @@
           "zh": "敞开胸怀 绽放光芒",
           "ruby": [
             {
-              "base": "開け放つ",
-              "reading": "あけはなつ"
+              "base": "開",
+              "reading": "あ"
+            },
+            {
+              "base": "放",
+              "reading": "はな"
             },
             {
               "base": "胸",
@@ -4288,16 +4340,16 @@
               "reading": "やみ"
             },
             {
-              "base": "照らし",
-              "reading": "てらし"
+              "base": "照",
+              "reading": "て"
             },
             {
               "base": "道",
               "reading": "みち"
             },
             {
-              "base": "示す",
-              "reading": "しめす"
+              "base": "示",
+              "reading": "しめ"
             }
           ]
         },
@@ -4311,12 +4363,12 @@
               "reading": "せいし"
             },
             {
-              "base": "超え",
-              "reading": "こえ"
+              "base": "超",
+              "reading": "こ"
             },
             {
-              "base": "繋がる",
-              "reading": "つながる"
+              "base": "繋",
+              "reading": "つな"
             }
           ]
         },
@@ -4334,16 +4386,16 @@
               "reading": "て"
             },
             {
-              "base": "放す",
-              "reading": "はなす"
+              "base": "放",
+              "reading": "はな"
             },
             {
-              "base": "軽く",
-              "reading": "かるく"
+              "base": "軽",
+              "reading": "かる"
             },
             {
-              "base": "満ち",
-              "reading": "みち"
+              "base": "満",
+              "reading": "み"
             }
           ]
         },
@@ -4353,16 +4405,16 @@
           "zh": "无论放晴 还是云卷风起",
           "ruby": [
             {
-              "base": "晴れ",
-              "reading": "はれ"
+              "base": "晴",
+              "reading": "は"
             },
             {
               "base": "空",
               "reading": "そら"
             },
             {
-              "base": "荒れ",
-              "reading": "あれ"
+              "base": "荒",
+              "reading": "あ"
             },
             {
               "base": "空",
@@ -4380,8 +4432,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "愛で",
-              "reading": "めで"
+              "base": "愛",
+              "reading": "め"
             }
           ]
         },
@@ -4395,12 +4447,16 @@
               "reading": "なん"
             },
             {
-              "base": "全て",
-              "reading": "すべて"
+              "base": "全",
+              "reading": "すべ"
             },
             {
-              "base": "差し出す",
-              "reading": "さしだす"
+              "base": "差",
+              "reading": "さ"
+            },
+            {
+              "base": "出",
+              "reading": "だ"
             }
           ]
         },
@@ -4414,16 +4470,16 @@
               "reading": "て"
             },
             {
-              "base": "放す",
-              "reading": "はなす"
+              "base": "放",
+              "reading": "はな"
             },
             {
-              "base": "軽く",
-              "reading": "かるく"
+              "base": "軽",
+              "reading": "かる"
             },
             {
-              "base": "満ち",
-              "reading": "みち"
+              "base": "満",
+              "reading": "み"
             }
           ]
         }
@@ -4454,16 +4510,16 @@
               "reading": "じてんしゃ"
             },
             {
-              "base": "乗っ",
-              "reading": "のっ"
+              "base": "乗",
+              "reading": "の"
             },
             {
               "base": "君",
               "reading": "きみ"
             },
             {
-              "base": "訪ねよう",
-              "reading": "たずねよう"
+              "base": "訪",
+              "reading": "たず"
             }
           ]
         },
@@ -4477,16 +4533,16 @@
               "reading": "うみ"
             },
             {
-              "base": "横切り",
-              "reading": "よこぎり"
+              "base": "横切",
+              "reading": "よこぎ"
             },
             {
               "base": "森",
               "reading": "もり"
             },
             {
-              "base": "抜け",
-              "reading": "ぬけ"
+              "base": "抜",
+              "reading": "ぬ"
             },
             {
               "base": "君",
@@ -4497,8 +4553,8 @@
               "reading": "まち"
             },
             {
-              "base": "走り",
-              "reading": "はしり"
+              "base": "走",
+              "reading": "はし"
             }
           ]
         },
@@ -4512,8 +4568,8 @@
               "reading": "みち"
             },
             {
-              "base": "見つけ",
-              "reading": "みつけ"
+              "base": "見",
+              "reading": "み"
             },
             {
               "base": "季節",
@@ -4539,8 +4595,8 @@
           "zh": "无论是快乐的事还是辛酸的事 都会一点点地分享",
           "ruby": [
             {
-              "base": "楽しい",
-              "reading": "たのしい"
+              "base": "楽",
+              "reading": "たの"
             },
             {
               "base": "事",
@@ -4551,12 +4607,16 @@
               "reading": "こと"
             },
             {
-              "base": "少し",
-              "reading": "すこし"
+              "base": "少",
+              "reading": "すこ"
             },
             {
-              "base": "話し合う",
-              "reading": "はなしあう"
+              "base": "話",
+              "reading": "はな"
+            },
+            {
+              "base": "合",
+              "reading": "あ"
             }
           ]
         },
@@ -4570,16 +4630,16 @@
               "reading": "じてんしゃ"
             },
             {
-              "base": "乗っ",
-              "reading": "のっ"
+              "base": "乗",
+              "reading": "の"
             },
             {
               "base": "海",
               "reading": "うみ"
             },
             {
-              "base": "目指せ",
-              "reading": "めざせ"
+              "base": "目指",
+              "reading": "めざ"
             }
           ]
         },
@@ -4593,8 +4653,8 @@
               "reading": "かぜ"
             },
             {
-              "base": "出会う",
-              "reading": "であう"
+              "base": "出会",
+              "reading": "であ"
             }
           ]
         },
@@ -4608,16 +4668,16 @@
               "reading": "じてんしゃ"
             },
             {
-              "base": "乗っ",
-              "reading": "のっ"
+              "base": "乗",
+              "reading": "の"
             },
             {
               "base": "森",
               "reading": "もり"
             },
             {
-              "base": "目指せ",
-              "reading": "めざせ"
+              "base": "目指",
+              "reading": "めざ"
             }
           ]
         },
@@ -4627,20 +4687,20 @@
           "zh": "邂逅盛开的花朵",
           "ruby": [
             {
-              "base": "小さく",
-              "reading": "ちいさく"
+              "base": "小",
+              "reading": "ちい"
             },
             {
-              "base": "咲い",
-              "reading": "さい"
+              "base": "咲",
+              "reading": "さ"
             },
             {
               "base": "花",
               "reading": "はな"
             },
             {
-              "base": "出会う",
-              "reading": "であう"
+              "base": "出会",
+              "reading": "であ"
             }
           ]
         },
@@ -4654,16 +4714,16 @@
               "reading": "じてんしゃ"
             },
             {
-              "base": "乗っ",
-              "reading": "のっ"
+              "base": "乗",
+              "reading": "の"
             },
             {
               "base": "君",
               "reading": "きみ"
             },
             {
-              "base": "目指せ",
-              "reading": "めざせ"
+              "base": "目指",
+              "reading": "めざ"
             }
           ]
         },
@@ -4677,12 +4737,12 @@
               "reading": "こころ"
             },
             {
-              "base": "踊り",
-              "reading": "おどり"
+              "base": "踊",
+              "reading": "おど"
             },
             {
-              "base": "出す",
-              "reading": "だす"
+              "base": "出",
+              "reading": "だ"
             }
           ]
         },
@@ -4702,8 +4762,8 @@
               "reading": "あめ"
             },
             {
-              "base": "降る",
-              "reading": "ふる"
+              "base": "降",
+              "reading": "ふ"
             },
             {
               "base": "日",
@@ -4714,12 +4774,12 @@
               "reading": "おれ"
             },
             {
-              "base": "小さく",
-              "reading": "ちいさく"
+              "base": "小",
+              "reading": "ちい"
             },
             {
-              "base": "響かせ",
-              "reading": "ひびかせ"
+              "base": "響",
+              "reading": "ひび"
             }
           ]
         },
@@ -4741,12 +4801,12 @@
               "reading": "うた"
             },
             {
-              "base": "少し",
-              "reading": "すこし"
+              "base": "少",
+              "reading": "すこ"
             },
             {
-              "base": "届ける",
-              "reading": "とどける"
+              "base": "届",
+              "reading": "とど"
             }
           ]
         },
@@ -4760,16 +4820,16 @@
               "reading": "そで"
             },
             {
-              "base": "通せ",
-              "reading": "とおせ"
+              "base": "通",
+              "reading": "とお"
             },
             {
               "base": "勇気",
               "reading": "ゆうき"
             },
             {
-              "base": "出る",
-              "reading": "でる"
+              "base": "出",
+              "reading": "で"
             }
           ]
         },
@@ -4787,16 +4847,16 @@
               "reading": "きみ"
             },
             {
-              "base": "少し",
-              "reading": "すこし"
+              "base": "少",
+              "reading": "すこ"
             },
             {
-              "base": "輝き",
-              "reading": "かがやき"
+              "base": "輝",
+              "reading": "かがや"
             },
             {
-              "base": "出す",
-              "reading": "だす"
+              "base": "出",
+              "reading": "だ"
             }
           ]
         },
@@ -4810,16 +4870,16 @@
               "reading": "じてんしゃ"
             },
             {
-              "base": "乗っ",
-              "reading": "のっ"
+              "base": "乗",
+              "reading": "の"
             },
             {
               "base": "海",
               "reading": "うみ"
             },
             {
-              "base": "目指せ",
-              "reading": "めざせ"
+              "base": "目指",
+              "reading": "めざ"
             }
           ]
         },
@@ -4833,8 +4893,8 @@
               "reading": "かぜ"
             },
             {
-              "base": "出会う",
-              "reading": "であう"
+              "base": "出会",
+              "reading": "であ"
             }
           ]
         },
@@ -4848,16 +4908,16 @@
               "reading": "じてんしゃ"
             },
             {
-              "base": "乗っ",
-              "reading": "のっ"
+              "base": "乗",
+              "reading": "の"
             },
             {
               "base": "森",
               "reading": "もり"
             },
             {
-              "base": "目指せ",
-              "reading": "めざせ"
+              "base": "目指",
+              "reading": "めざ"
             }
           ]
         },
@@ -4867,20 +4927,20 @@
           "zh": "邂逅盛开的小小花朵",
           "ruby": [
             {
-              "base": "小さく",
-              "reading": "ちいさく"
+              "base": "小",
+              "reading": "ちい"
             },
             {
-              "base": "咲い",
-              "reading": "さい"
+              "base": "咲",
+              "reading": "さ"
             },
             {
               "base": "花",
               "reading": "はな"
             },
             {
-              "base": "出会う",
-              "reading": "であう"
+              "base": "出会",
+              "reading": "であ"
             }
           ]
         },
@@ -4894,16 +4954,16 @@
               "reading": "じてんしゃ"
             },
             {
-              "base": "乗っ",
-              "reading": "のっ"
+              "base": "乗",
+              "reading": "の"
             },
             {
               "base": "君",
               "reading": "きみ"
             },
             {
-              "base": "目指せ",
-              "reading": "めざせ"
+              "base": "目指",
+              "reading": "めざ"
             }
           ]
         },
@@ -4917,12 +4977,12 @@
               "reading": "こころ"
             },
             {
-              "base": "踊り",
-              "reading": "おどり"
+              "base": "踊",
+              "reading": "おど"
             },
             {
-              "base": "出す",
-              "reading": "だす"
+              "base": "出",
+              "reading": "だ"
             }
           ]
         },
@@ -4951,16 +5011,16 @@
               "reading": "こうさ"
             },
             {
-              "base": "彷徨う",
-              "reading": "さまよう"
+              "base": "彷徨",
+              "reading": "さまよ"
             },
             {
               "base": "影",
               "reading": "かげ"
             },
             {
-              "base": "追いかけ",
-              "reading": "おいかけ"
+              "base": "追",
+              "reading": "お"
             }
           ]
         },
@@ -4978,8 +5038,8 @@
               "reading": "ふたり"
             },
             {
-              "base": "追いかけ",
-              "reading": "おいかけ"
+              "base": "追",
+              "reading": "お"
             }
           ]
         },
@@ -4989,8 +5049,8 @@
           "zh": "还要更深 还远远不够",
           "ruby": [
             {
-              "base": "深く",
-              "reading": "ふかく"
+              "base": "深",
+              "reading": "ふか"
             },
             {
               "base": "全然",
@@ -5012,16 +5072,16 @@
               "reading": "ふたり"
             },
             {
-              "base": "行け",
-              "reading": "いけ"
+              "base": "行",
+              "reading": "い"
             },
             {
-              "base": "見える",
-              "reading": "みえる"
+              "base": "見",
+              "reading": "み"
             },
             {
-              "base": "言う",
-              "reading": "ゆう"
+              "base": "言",
+              "reading": "ゆ"
             }
           ]
         },
@@ -5039,16 +5099,16 @@
               "reading": "ふたり"
             },
             {
-              "base": "行け",
-              "reading": "いけ"
+              "base": "行",
+              "reading": "い"
             },
             {
-              "base": "触れる",
-              "reading": "ふれる"
+              "base": "触",
+              "reading": "ふ"
             },
             {
-              "base": "言う",
-              "reading": "ゆう"
+              "base": "言",
+              "reading": "ゆ"
             }
           ]
         },
@@ -5066,8 +5126,8 @@
               "reading": "よる"
             },
             {
-              "base": "追いかけ",
-              "reading": "おいかけ"
+              "base": "追",
+              "reading": "お"
             }
           ]
         },
@@ -5085,8 +5145,8 @@
               "reading": "ふたり"
             },
             {
-              "base": "追いかけ",
-              "reading": "おいかけ"
+              "base": "追",
+              "reading": "お"
             }
           ]
         },
@@ -5096,8 +5156,8 @@
           "zh": "还未消失的声音 还远远没有",
           "ruby": [
             {
-              "base": "消え",
-              "reading": "きえ"
+              "base": "消",
+              "reading": "き"
             },
             {
               "base": "声",
@@ -5123,16 +5183,16 @@
               "reading": "ふたり"
             },
             {
-              "base": "行け",
-              "reading": "いけ"
+              "base": "行",
+              "reading": "い"
             },
             {
-              "base": "見える",
-              "reading": "みえる"
+              "base": "見",
+              "reading": "み"
             },
             {
-              "base": "言う",
-              "reading": "ゆう"
+              "base": "言",
+              "reading": "ゆ"
             }
           ]
         },
@@ -5150,16 +5210,16 @@
               "reading": "ふたり"
             },
             {
-              "base": "行け",
-              "reading": "いけ"
+              "base": "行",
+              "reading": "い"
             },
             {
-              "base": "触れる",
-              "reading": "ふれる"
+              "base": "触",
+              "reading": "ふ"
             },
             {
-              "base": "言う",
-              "reading": "ゆう"
+              "base": "言",
+              "reading": "ゆ"
             }
           ]
         },
@@ -5177,8 +5237,8 @@
               "reading": "だれ"
             },
             {
-              "base": "考え",
-              "reading": "かんがえ"
+              "base": "考",
+              "reading": "かんが"
             }
           ]
         },
@@ -5219,16 +5279,16 @@
               "reading": "ふたり"
             },
             {
-              "base": "行け",
-              "reading": "いけ"
+              "base": "行",
+              "reading": "い"
             },
             {
-              "base": "見える",
-              "reading": "みえる"
+              "base": "見",
+              "reading": "み"
             },
             {
-              "base": "言う",
-              "reading": "ゆう"
+              "base": "言",
+              "reading": "ゆ"
             }
           ]
         },
@@ -5246,8 +5306,8 @@
               "reading": "ふたり"
             },
             {
-              "base": "足り",
-              "reading": "たり"
+              "base": "足",
+              "reading": "た"
             },
             {
               "base": "最近",
@@ -5258,8 +5318,8 @@
               "reading": "ふたり"
             },
             {
-              "base": "感じ",
-              "reading": "かんじ"
+              "base": "感",
+              "reading": "かん"
             }
           ]
         },
@@ -5277,8 +5337,8 @@
               "reading": "ふたり"
             },
             {
-              "base": "足り",
-              "reading": "たり"
+              "base": "足",
+              "reading": "た"
             },
             {
               "base": "最近",
@@ -5289,8 +5349,8 @@
               "reading": "ふたり"
             },
             {
-              "base": "感じ",
-              "reading": "かんじ"
+              "base": "感",
+              "reading": "かん"
             }
           ]
         },
@@ -5306,8 +5366,8 @@
           "zh": "就这样吧 去向远方",
           "ruby": [
             {
-              "base": "遠く",
-              "reading": "とおく"
+              "base": "遠",
+              "reading": "とお"
             }
           ]
         },
@@ -5325,8 +5385,8 @@
               "reading": "よる"
             },
             {
-              "base": "追いかけ",
-              "reading": "おいかけ"
+              "base": "追",
+              "reading": "お"
             }
           ]
         },
@@ -5336,24 +5396,24 @@
           "zh": "只想如此坚信 追随漂泊的两人 还未消失的声音 还远远没有",
           "ruby": [
             {
-              "base": "信じ",
-              "reading": "しんじ"
+              "base": "信",
+              "reading": "しん"
             },
             {
-              "base": "漂う",
-              "reading": "ただよう"
+              "base": "漂",
+              "reading": "ただよ"
             },
             {
               "base": "二人",
               "reading": "ふたり"
             },
             {
-              "base": "追いかけ",
-              "reading": "おいかけ"
+              "base": "追",
+              "reading": "お"
             },
             {
-              "base": "消え",
-              "reading": "きえ"
+              "base": "消",
+              "reading": "き"
             },
             {
               "base": "声",
@@ -5375,16 +5435,16 @@
               "reading": "ふたり"
             },
             {
-              "base": "行け",
-              "reading": "いけ"
+              "base": "行",
+              "reading": "い"
             },
             {
-              "base": "見える",
-              "reading": "みえる"
+              "base": "見",
+              "reading": "み"
             },
             {
-              "base": "言う",
-              "reading": "ゆう"
+              "base": "言",
+              "reading": "ゆ"
             }
           ]
         },
@@ -5402,16 +5462,16 @@
               "reading": "ふたり"
             },
             {
-              "base": "行け",
-              "reading": "いけ"
+              "base": "行",
+              "reading": "い"
             },
             {
-              "base": "触れる",
-              "reading": "ふれる"
+              "base": "触",
+              "reading": "ふ"
             },
             {
-              "base": "言う",
-              "reading": "ゆう"
+              "base": "言",
+              "reading": "ゆ"
             }
           ]
         },
@@ -5429,8 +5489,8 @@
               "reading": "だれ"
             },
             {
-              "base": "考え",
-              "reading": "かんがえ"
+              "base": "考",
+              "reading": "かんが"
             }
           ]
         },
@@ -5471,16 +5531,16 @@
               "reading": "ふたり"
             },
             {
-              "base": "行け",
-              "reading": "いけ"
+              "base": "行",
+              "reading": "い"
             },
             {
-              "base": "見える",
-              "reading": "みえる"
+              "base": "見",
+              "reading": "み"
             },
             {
-              "base": "言う",
-              "reading": "ゆう"
+              "base": "言",
+              "reading": "ゆ"
             }
           ]
         }
@@ -5509,8 +5569,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "知っ",
-              "reading": "しっ"
+              "base": "知",
+              "reading": "し"
             }
           ]
         },
@@ -5520,12 +5580,12 @@
           "zh": "在温暖的日光下",
           "ruby": [
             {
-              "base": "暖かい",
-              "reading": "あたたかい"
+              "base": "暖",
+              "reading": "あたた"
             },
             {
-              "base": "陽だまり",
-              "reading": "ひだまり"
+              "base": "陽",
+              "reading": "ひ"
             },
             {
               "base": "中",
@@ -5539,8 +5599,12 @@
           "zh": "总是会回想起这些",
           "ruby": [
             {
-              "base": "思い出し",
-              "reading": "おもいだし"
+              "base": "思",
+              "reading": "おも"
+            },
+            {
+              "base": "出",
+              "reading": "だ"
             }
           ]
         },
@@ -5556,8 +5620,8 @@
           "zh": "虽然为时已晚",
           "ruby": [
             {
-              "base": "今さら",
-              "reading": "いまさら"
+              "base": "今",
+              "reading": "いま"
             }
           ]
         },
@@ -5575,8 +5639,8 @@
               "reading": "あめ"
             },
             {
-              "base": "降ら",
-              "reading": "ふら"
+              "base": "降",
+              "reading": "ふ"
             }
           ]
         },
@@ -5590,8 +5654,12 @@
               "reading": "かた"
             },
             {
-              "base": "寄せ合え",
-              "reading": "よせあえ"
+              "base": "寄",
+              "reading": "よ"
+            },
+            {
+              "base": "合",
+              "reading": "あ"
             }
           ]
         },
@@ -5601,8 +5669,8 @@
           "zh": "那时候  真是幸福啊",
           "ruby": [
             {
-              "base": "幸せ",
-              "reading": "しあわせ"
+              "base": "幸",
+              "reading": "しあわ"
             }
           ]
         },
@@ -5612,8 +5680,8 @@
           "zh": "像这样拥有实感的日子",
           "ruby": [
             {
-              "base": "触れる",
-              "reading": "ふれる"
+              "base": "触",
+              "reading": "ふ"
             },
             {
               "base": "時間",
@@ -5627,8 +5695,8 @@
           "zh": "也终有一天会结束吧",
           "ruby": [
             {
-              "base": "終わる",
-              "reading": "おわる"
+              "base": "終",
+              "reading": "お"
             }
           ]
         },
@@ -5642,8 +5710,8 @@
               "reading": "いや"
             },
             {
-              "base": "好き",
-              "reading": "すき"
+              "base": "好",
+              "reading": "す"
             }
           ]
         },
@@ -5675,8 +5743,8 @@
           "zh": "就考虑起了这些",
           "ruby": [
             {
-              "base": "考え",
-              "reading": "かんがえ"
+              "base": "考",
+              "reading": "かんが"
             }
           ]
         },
@@ -5694,8 +5762,8 @@
               "reading": "かんたん"
             },
             {
-              "base": "困る",
-              "reading": "こまる"
+              "base": "困",
+              "reading": "こま"
             }
           ]
         },
@@ -5707,10 +5775,6 @@
             {
               "base": "大袈裟",
               "reading": "おおげさ"
-            },
-            {
-              "base": "笑わ",
-              "reading": "わらわ"
             }
           ]
         },
@@ -5724,8 +5788,8 @@
               "reading": "め"
             },
             {
-              "base": "閉じ",
-              "reading": "とじ"
+              "base": "閉",
+              "reading": "と"
             }
           ]
         },
@@ -5769,12 +5833,12 @@
           "zh": "​要不要在那边 稍微散个步呢？",
           "ruby": [
             {
-              "base": "少し",
-              "reading": "すこし"
+              "base": "少",
+              "reading": "すこ"
             },
             {
-              "base": "歩き",
-              "reading": "あるき"
+              "base": "歩",
+              "reading": "ある"
             }
           ]
         },
@@ -5792,8 +5856,12 @@
               "reading": "あお"
             },
             {
-              "base": "混ぜ合わせ",
-              "reading": "まぜあわせ"
+              "base": "混",
+              "reading": "ま"
+            },
+            {
+              "base": "合",
+              "reading": "あ"
             }
           ]
         },
@@ -5803,12 +5871,12 @@
           "zh": "​就能描绘出我们的真实",
           "ruby": [
             {
-              "base": "僕たち",
-              "reading": "ぼくたち"
+              "base": "僕",
+              "reading": "ぼく"
             },
             {
-              "base": "描く",
-              "reading": "えがく"
+              "base": "描",
+              "reading": "えが"
             }
           ]
         },
@@ -5818,8 +5886,8 @@
           "zh": "像是用水流冲开凝固的画笔",
           "ruby": [
             {
-              "base": "固まっ",
-              "reading": "かたまっ"
+              "base": "固",
+              "reading": "かた"
             },
             {
               "base": "筆",
@@ -5830,8 +5898,8 @@
               "reading": "みず"
             },
             {
-              "base": "解く",
-              "reading": "とく"
+              "base": "解",
+              "reading": "と"
             }
           ]
         },
@@ -5845,16 +5913,16 @@
               "reading": "いろ"
             },
             {
-              "base": "流れ",
-              "reading": "ながれ"
+              "base": "流",
+              "reading": "なが"
             },
             {
               "base": "中",
               "reading": "なか"
             },
             {
-              "base": "泳ぐ",
-              "reading": "およぐ"
+              "base": "泳",
+              "reading": "およ"
             }
           ]
         },
@@ -5872,8 +5940,8 @@
               "reading": "え"
             },
             {
-              "base": "重ね",
-              "reading": "かさね"
+              "base": "重",
+              "reading": "かさ"
             },
             {
               "base": "線",
@@ -5884,8 +5952,8 @@
               "reading": "あぶら"
             },
             {
-              "base": "思い",
-              "reading": "おもい"
+              "base": "思",
+              "reading": "おも"
             }
           ]
         },
@@ -5895,8 +5963,8 @@
           "zh": "​只为了不要让我们刚刚诞生的羁绊消散",
           "ruby": [
             {
-              "base": "生まれ",
-              "reading": "うまれ"
+              "base": "生",
+              "reading": "う"
             },
             {
               "base": "僕",
@@ -5907,8 +5975,8 @@
               "reading": "きずな"
             },
             {
-              "base": "消さ",
-              "reading": "けさ"
+              "base": "消",
+              "reading": "け"
             }
           ]
         },
@@ -5930,8 +5998,8 @@
               "reading": "て"
             },
             {
-              "base": "繋い",
-              "reading": "つない"
+              "base": "繋",
+              "reading": "つな"
             }
           ]
         },
@@ -5960,8 +6028,8 @@
               "reading": "あお"
             },
             {
-              "base": "開い",
-              "reading": "ひらい"
+              "base": "開",
+              "reading": "ひら"
             }
           ]
         },
@@ -5971,16 +6039,16 @@
           "zh": "​就继续描绘我们的真实吧",
           "ruby": [
             {
-              "base": "僕たち",
-              "reading": "ぼくたち"
+              "base": "僕",
+              "reading": "ぼく"
             },
             {
-              "base": "描き",
-              "reading": "えがき"
+              "base": "描",
+              "reading": "えが"
             },
             {
-              "base": "続け",
-              "reading": "つづけ"
+              "base": "続",
+              "reading": "つづ"
             }
           ]
         },
@@ -6002,8 +6070,8 @@
               "reading": "て"
             },
             {
-              "base": "繋ぎ",
-              "reading": "つなぎ"
+              "base": "繋",
+              "reading": "つな"
             }
           ]
         },
@@ -6013,8 +6081,8 @@
           "zh": "​将会描绘出一个 怎样的世界呢",
           "ruby": [
             {
-              "base": "描い",
-              "reading": "えがい"
+              "base": "描",
+              "reading": "えが"
             },
             {
               "base": "世界",
@@ -6041,12 +6109,12 @@
               "reading": "あらの"
             },
             {
-              "base": "果て",
-              "reading": "はて"
+              "base": "果",
+              "reading": "は"
             },
             {
-              "base": "眩しい",
-              "reading": "まぶしい"
+              "base": "眩",
+              "reading": "まぶ"
             }
           ]
         },
@@ -6060,12 +6128,12 @@
               "reading": "こうかい"
             },
             {
-              "base": "群れ",
-              "reading": "むれ"
+              "base": "群",
+              "reading": "む"
             },
             {
-              "base": "寂しい",
-              "reading": "さびしい"
+              "base": "寂",
+              "reading": "さび"
             }
           ]
         },
@@ -6087,12 +6155,12 @@
           "zh": "但闪着光、闪耀着光",
           "ruby": [
             {
-              "base": "光っ",
-              "reading": "ひかっ"
+              "base": "光",
+              "reading": "ひか"
             },
             {
-              "base": "光っ",
-              "reading": "ひかっ"
+              "base": "光",
+              "reading": "ひか"
             }
           ]
         },
@@ -6102,8 +6170,8 @@
           "zh": "为什么你在发着光呢？",
           "ruby": [
             {
-              "base": "光っ",
-              "reading": "ひかっ"
+              "base": "光",
+              "reading": "ひか"
             }
           ]
         },
@@ -6125,12 +6193,12 @@
           "zh": "但闪着光、闪耀着光",
           "ruby": [
             {
-              "base": "光っ",
-              "reading": "ひかっ"
+              "base": "光",
+              "reading": "ひか"
             },
             {
-              "base": "光っ",
-              "reading": "ひかっ"
+              "base": "光",
+              "reading": "ひか"
             }
           ]
         },
@@ -6144,8 +6212,8 @@
               "reading": "ぼく"
             },
             {
-              "base": "光っ",
-              "reading": "ひかっ"
+              "base": "光",
+              "reading": "ひか"
             }
           ]
         },
@@ -6217,12 +6285,12 @@
               "reading": "あらの"
             },
             {
-              "base": "果て",
-              "reading": "はて"
+              "base": "果",
+              "reading": "は"
             },
             {
-              "base": "眩しい",
-              "reading": "まぶしい"
+              "base": "眩",
+              "reading": "まぶ"
             }
           ]
         },
@@ -6240,8 +6308,8 @@
               "reading": "なみ"
             },
             {
-              "base": "寂しい",
-              "reading": "さびしい"
+              "base": "寂",
+              "reading": "さび"
             }
           ]
         },
@@ -6263,8 +6331,8 @@
               "reading": "ひとり"
             },
             {
-              "base": "歩い",
-              "reading": "あるい"
+              "base": "歩",
+              "reading": "ある"
             }
           ]
         },
@@ -6274,12 +6342,12 @@
           "zh": "还是翻开发光的崭新一页",
           "ruby": [
             {
-              "base": "新しい",
-              "reading": "あたらしい"
+              "base": "新",
+              "reading": "あたら"
             },
             {
-              "base": "光っ",
-              "reading": "ひかっ"
+              "base": "光",
+              "reading": "ひか"
             }
           ]
         },
@@ -6289,16 +6357,16 @@
           "zh": "只要我活着 就在爱你",
           "ruby": [
             {
-              "base": "生き",
-              "reading": "いき"
+              "base": "生",
+              "reading": "い"
             },
             {
               "base": "君",
               "reading": "きみ"
             },
             {
-              "base": "好き",
-              "reading": "すき"
+              "base": "好",
+              "reading": "す"
             }
           ]
         },
@@ -6316,8 +6384,8 @@
               "reading": "なん"
             },
             {
-              "base": "歌っ",
-              "reading": "うたっ"
+              "base": "歌",
+              "reading": "うた"
             }
           ]
         },
@@ -6339,16 +6407,16 @@
           "zh": "只要我活着 就在爱你",
           "ruby": [
             {
-              "base": "生き",
-              "reading": "いき"
+              "base": "生",
+              "reading": "い"
             },
             {
               "base": "君",
               "reading": "きみ"
             },
             {
-              "base": "好き",
-              "reading": "すき"
+              "base": "好",
+              "reading": "す"
             }
           ]
         },
@@ -6358,16 +6426,16 @@
           "zh": "不管去哪儿都喜欢你",
           "ruby": [
             {
-              "base": "行っ",
-              "reading": "いっ"
+              "base": "行",
+              "reading": "い"
             },
             {
               "base": "君",
               "reading": "きみ"
             },
             {
-              "base": "好き",
-              "reading": "すき"
+              "base": "好",
+              "reading": "す"
             }
           ]
         },
@@ -6401,16 +6469,20 @@
           "zh": "不觉疲倦的候鸟啊",
           "ruby": [
             {
-              "base": "疲れ",
-              "reading": "つかれ"
+              "base": "疲",
+              "reading": "つか"
             },
             {
-              "base": "知ら",
-              "reading": "しら"
+              "base": "知",
+              "reading": "し"
             },
             {
-              "base": "渡り鳥",
-              "reading": "わたりどり"
+              "base": "渡",
+              "reading": "わた"
+            },
+            {
+              "base": "鳥",
+              "reading": "どり"
             }
           ]
         },
@@ -6452,8 +6524,8 @@
               "reading": "なん"
             },
             {
-              "base": "知ら",
-              "reading": "しら"
+              "base": "知",
+              "reading": "し"
             }
           ]
         },
@@ -6487,8 +6559,8 @@
           "zh": "可爱的你啊",
           "ruby": [
             {
-              "base": "可愛い",
-              "reading": "かわいい"
+              "base": "可愛",
+              "reading": "かわ"
             },
             {
               "base": "君",
@@ -6612,8 +6684,8 @@
               "reading": "ことば"
             },
             {
-              "base": "軽く",
-              "reading": "かるく"
+              "base": "軽",
+              "reading": "かる"
             }
           ]
         },
@@ -6623,20 +6695,24 @@
           "zh": "你越是无法交流，有时就越感到疏远",
           "ruby": [
             {
-              "base": "引き換え",
-              "reading": "ひきかえ"
+              "base": "引",
+              "reading": "ひ"
+            },
+            {
+              "base": "換",
+              "reading": "か"
             },
             {
               "base": "時",
               "reading": "とき"
             },
             {
-              "base": "疎ましく",
-              "reading": "うとましく"
+              "base": "疎",
+              "reading": "うと"
             },
             {
-              "base": "思う",
-              "reading": "おもう"
+              "base": "思",
+              "reading": "おも"
             }
           ]
         },
@@ -6650,16 +6726,16 @@
               "reading": "せいめい"
             },
             {
-              "base": "等しく",
-              "reading": "ひとしく"
+              "base": "等",
+              "reading": "ひと"
             },
             {
               "base": "手",
               "reading": "て"
             },
             {
-              "base": "入る",
-              "reading": "はいる"
+              "base": "入",
+              "reading": "はい"
             }
           ]
         },
@@ -6673,12 +6749,12 @@
               "reading": "じぶん"
             },
             {
-              "base": "愛する",
-              "reading": "あいする"
+              "base": "愛",
+              "reading": "あい"
             },
             {
-              "base": "後ろめたい",
-              "reading": "うしろめたい"
+              "base": "後",
+              "reading": "うし"
             }
           ]
         },
@@ -6696,24 +6772,24 @@
               "reading": "まど"
             },
             {
-              "base": "閉め",
-              "reading": "しめ"
+              "base": "閉",
+              "reading": "し"
             },
             {
-              "base": "湿っ",
-              "reading": "しめっ"
+              "base": "湿",
+              "reading": "しめ"
             },
             {
               "base": "空気",
               "reading": "くうき"
             },
             {
-              "base": "思いきり",
-              "reading": "おもいきり"
+              "base": "思",
+              "reading": "おも"
             },
             {
-              "base": "吸っ",
-              "reading": "すっ"
+              "base": "吸",
+              "reading": "す"
             }
           ]
         },
@@ -6723,20 +6799,24 @@
           "zh": "锈迹斑斑的街道，摇曳的窗帘，甚至是你无梦的故事",
           "ruby": [
             {
-              "base": "錆び付い",
-              "reading": "さびつい"
+              "base": "錆",
+              "reading": "さ"
+            },
+            {
+              "base": "付",
+              "reading": "つ"
             },
             {
               "base": "街",
               "reading": "まち"
             },
             {
-              "base": "匂い",
-              "reading": "におい"
+              "base": "匂",
+              "reading": "にお"
             },
             {
-              "base": "揺れる",
-              "reading": "ゆれる"
+              "base": "揺",
+              "reading": "ゆ"
             },
             {
               "base": "君",
@@ -6760,10 +6840,6 @@
             {
               "base": "夜空",
               "reading": "よぞら"
-            },
-            {
-              "base": "暗く",
-              "reading": "くらく"
             }
           ]
         },
@@ -6781,24 +6857,24 @@
               "reading": "とばり"
             },
             {
-              "base": "下りる",
-              "reading": "おりる"
+              "base": "下",
+              "reading": "お"
             },
             {
               "base": "頃",
               "reading": "ころ"
             },
             {
-              "base": "美しい",
-              "reading": "うつくしい"
+              "base": "美",
+              "reading": "うつく"
             },
             {
               "base": "涙",
               "reading": "なみだ"
             },
             {
-              "base": "流す",
-              "reading": "ながす"
+              "base": "流",
+              "reading": "なが"
             }
           ]
         },
@@ -6812,12 +6888,16 @@
               "reading": "せいめい"
             },
             {
-              "base": "等しく",
-              "reading": "ひとしく"
+              "base": "等",
+              "reading": "ひと"
             },
             {
-              "base": "分け与え",
-              "reading": "わけあたえ"
+              "base": "分",
+              "reading": "わ"
+            },
+            {
+              "base": "与",
+              "reading": "あた"
             }
           ]
         },
@@ -6831,12 +6911,12 @@
               "reading": "じぶん"
             },
             {
-              "base": "裏切る",
-              "reading": "うらぎる"
+              "base": "裏切",
+              "reading": "うらぎ"
             },
             {
-              "base": "容易く",
-              "reading": "たやすく"
+              "base": "容易",
+              "reading": "たやす"
             }
           ]
         },
@@ -6854,20 +6934,24 @@
               "reading": "まど"
             },
             {
-              "base": "閉め",
-              "reading": "しめ"
+              "base": "閉",
+              "reading": "し"
             },
             {
-              "base": "使い捨て",
-              "reading": "つかいすて"
+              "base": "使",
+              "reading": "つか"
+            },
+            {
+              "base": "捨",
+              "reading": "す"
             },
             {
               "base": "心",
               "reading": "こころ"
             },
             {
-              "base": "慰め",
-              "reading": "なぐさめ"
+              "base": "慰",
+              "reading": "なぐさ"
             }
           ]
         },
@@ -6877,8 +6961,8 @@
           "zh": "苍白的月光，摇曳的窗帘，以及你无梦的故事",
           "ruby": [
             {
-              "base": "青白い",
-              "reading": "あおじろい"
+              "base": "青白",
+              "reading": "あおじろ"
             },
             {
               "base": "月",
@@ -6889,8 +6973,8 @@
               "reading": "ひかり"
             },
             {
-              "base": "揺れる",
-              "reading": "ゆれる"
+              "base": "揺",
+              "reading": "ゆ"
             },
             {
               "base": "君",
@@ -6914,10 +6998,6 @@
             {
               "base": "夜空",
               "reading": "よぞら"
-            },
-            {
-              "base": "暗く",
-              "reading": "くらく"
             }
           ]
         },
@@ -6935,24 +7015,24 @@
               "reading": "とばり"
             },
             {
-              "base": "下りる",
-              "reading": "おりる"
+              "base": "下",
+              "reading": "お"
             },
             {
               "base": "頃",
               "reading": "ころ"
             },
             {
-              "base": "美しい",
-              "reading": "うつくしい"
+              "base": "美",
+              "reading": "うつく"
             },
             {
               "base": "涙",
               "reading": "なみだ"
             },
             {
-              "base": "流す",
-              "reading": "ながす"
+              "base": "流",
+              "reading": "なが"
             }
           ]
         },
@@ -6981,16 +7061,20 @@
           "zh": "有时，无法交换的东西才显得最美",
           "ruby": [
             {
-              "base": "引き換え",
-              "reading": "ひきかえ"
+              "base": "引",
+              "reading": "ひ"
+            },
+            {
+              "base": "換",
+              "reading": "か"
             },
             {
               "base": "時",
               "reading": "とき"
             },
             {
-              "base": "美しく",
-              "reading": "うつくしく"
+              "base": "美",
+              "reading": "うつく"
             }
           ]
         }
@@ -7013,20 +7097,24 @@
               "reading": "ひ"
             },
             {
-              "base": "跳ね",
-              "reading": "はね"
+              "base": "跳",
+              "reading": "は"
             },
             {
               "base": "光景",
               "reading": "こうけい"
             },
             {
-              "base": "遠い",
-              "reading": "とおい"
+              "base": "遠",
+              "reading": "とお"
             },
             {
-              "base": "呼び声",
-              "reading": "よびごえ"
+              "base": "呼",
+              "reading": "よ"
+            },
+            {
+              "base": "声",
+              "reading": "ごえ"
             }
           ]
         },
@@ -7040,16 +7128,16 @@
               "reading": "め"
             },
             {
-              "base": "消え",
-              "reading": "きえ"
+              "base": "消",
+              "reading": "き"
             },
             {
               "base": "光景",
               "reading": "こうけい"
             },
             {
-              "base": "遠い",
-              "reading": "とおい"
+              "base": "遠",
+              "reading": "とお"
             },
             {
               "base": "黄昏",
@@ -7067,24 +7155,24 @@
               "reading": "て"
             },
             {
-              "base": "溶け",
-              "reading": "とけ"
+              "base": "溶",
+              "reading": "と"
             },
             {
               "base": "光景",
               "reading": "こうけい"
             },
             {
-              "base": "遠く",
-              "reading": "とおく"
+              "base": "遠",
+              "reading": "とお"
             },
             {
-              "base": "募る",
-              "reading": "つのる"
+              "base": "募",
+              "reading": "つの"
             },
             {
-              "base": "届く",
-              "reading": "とどく"
+              "base": "届",
+              "reading": "とど"
             }
           ]
         },
@@ -7098,20 +7186,24 @@
               "reading": "ことば"
             },
             {
-              "base": "跳ね",
-              "reading": "はね"
+              "base": "跳",
+              "reading": "は"
             },
             {
               "base": "後悔",
               "reading": "こうかい"
             },
             {
-              "base": "遠い",
-              "reading": "とおい"
+              "base": "遠",
+              "reading": "とお"
             },
             {
-              "base": "呼び声",
-              "reading": "よびごえ"
+              "base": "呼",
+              "reading": "よ"
+            },
+            {
+              "base": "声",
+              "reading": "ごえ"
             }
           ]
         },
@@ -7125,16 +7217,16 @@
               "reading": "こども"
             },
             {
-              "base": "消え",
-              "reading": "きえ"
+              "base": "消",
+              "reading": "き"
             },
             {
               "base": "後悔",
               "reading": "こうかい"
             },
             {
-              "base": "遠い",
-              "reading": "とおい"
+              "base": "遠",
+              "reading": "とお"
             },
             {
               "base": "黄昏",
@@ -7152,24 +7244,24 @@
               "reading": "こずえ"
             },
             {
-              "base": "溶け",
-              "reading": "とけ"
+              "base": "溶",
+              "reading": "と"
             },
             {
               "base": "後悔",
               "reading": "こうかい"
             },
             {
-              "base": "遠く",
-              "reading": "とおく"
+              "base": "遠",
+              "reading": "とお"
             },
             {
-              "base": "募る",
-              "reading": "つのる"
+              "base": "募",
+              "reading": "つの"
             },
             {
-              "base": "残る",
-              "reading": "のこる"
+              "base": "残",
+              "reading": "のこ"
             }
           ]
         },
@@ -7179,16 +7271,16 @@
           "zh": "用浮现的话语　以及郁郁不乐的目光",
           "ruby": [
             {
-              "base": "浮かん",
-              "reading": "うかん"
+              "base": "浮",
+              "reading": "う"
             },
             {
               "base": "言葉",
               "reading": "ことば"
             },
             {
-              "base": "沈ん",
-              "reading": "しずん"
+              "base": "沈",
+              "reading": "しず"
             },
             {
               "base": "瞳",
@@ -7202,16 +7294,16 @@
           "zh": "来填补有缺陷的每一天",
           "ruby": [
             {
-              "base": "足り",
-              "reading": "たり"
+              "base": "足",
+              "reading": "た"
             },
             {
               "base": "日々",
               "reading": "ひび"
             },
             {
-              "base": "埋める",
-              "reading": "うめる"
+              "base": "埋",
+              "reading": "う"
             }
           ]
         },
@@ -7221,20 +7313,20 @@
           "zh": "再次漂浮起来的手心 不过是沉没的回忆",
           "ruby": [
             {
-              "base": "浮かん",
-              "reading": "うかん"
+              "base": "浮",
+              "reading": "う"
             },
             {
-              "base": "手のひら",
-              "reading": "てのひら"
+              "base": "手",
+              "reading": "て"
             },
             {
-              "base": "沈ん",
-              "reading": "しずん"
+              "base": "沈",
+              "reading": "しず"
             },
             {
-              "base": "想い",
-              "reading": "おもい"
+              "base": "想",
+              "reading": "おも"
             }
           ]
         },
@@ -7250,8 +7342,12 @@
           "zh": "溢出的后悔浮出水面",
           "ruby": [
             {
-              "base": "溢れ出し",
-              "reading": "あふれだし"
+              "base": "溢",
+              "reading": "あふ"
+            },
+            {
+              "base": "出",
+              "reading": "だ"
             },
             {
               "base": "後悔",
@@ -7284,16 +7380,16 @@
               "reading": "ひ"
             },
             {
-              "base": "跳ね",
-              "reading": "はね"
+              "base": "跳",
+              "reading": "は"
             },
             {
               "base": "風景",
               "reading": "ふうけい"
             },
             {
-              "base": "遠い",
-              "reading": "とおい"
+              "base": "遠",
+              "reading": "とお"
             },
             {
               "base": "歌声",
@@ -7311,16 +7407,16 @@
               "reading": "め"
             },
             {
-              "base": "消え",
-              "reading": "きえ"
+              "base": "消",
+              "reading": "き"
             },
             {
               "base": "風景",
               "reading": "ふうけい"
             },
             {
-              "base": "遠い",
-              "reading": "とおい"
+              "base": "遠",
+              "reading": "とお"
             },
             {
               "base": "黄昏",
@@ -7338,24 +7434,24 @@
               "reading": "て"
             },
             {
-              "base": "溶け",
-              "reading": "とけ"
+              "base": "溶",
+              "reading": "と"
             },
             {
               "base": "風景",
               "reading": "ふうけい"
             },
             {
-              "base": "遠く",
-              "reading": "とおく"
+              "base": "遠",
+              "reading": "とお"
             },
             {
-              "base": "募る",
-              "reading": "つのる"
+              "base": "募",
+              "reading": "つの"
             },
             {
-              "base": "響く",
-              "reading": "ひびく"
+              "base": "響",
+              "reading": "ひび"
             }
           ]
         },
@@ -7365,16 +7461,16 @@
           "zh": "只是逐渐沉默的话语　以及逐渐浮现的双眸",
           "ruby": [
             {
-              "base": "沈ん",
-              "reading": "しずん"
+              "base": "沈",
+              "reading": "しず"
             },
             {
               "base": "言葉",
               "reading": "ことば"
             },
             {
-              "base": "浮かん",
-              "reading": "うかん"
+              "base": "浮",
+              "reading": "う"
             },
             {
               "base": "瞳",
@@ -7388,8 +7484,8 @@
           "zh": "积攒有遗憾的每一天",
           "ruby": [
             {
-              "base": "足り",
-              "reading": "たり"
+              "base": "足",
+              "reading": "た"
             },
             {
               "base": "日々",
@@ -7403,20 +7499,20 @@
           "zh": "只是渐渐沉没的手掌　以及渐渐浮现的回忆",
           "ruby": [
             {
-              "base": "沈ん",
-              "reading": "しずん"
+              "base": "沈",
+              "reading": "しず"
             },
             {
-              "base": "手のひら",
-              "reading": "てのひら"
+              "base": "手",
+              "reading": "て"
             },
             {
-              "base": "浮かん",
-              "reading": "うかん"
+              "base": "浮",
+              "reading": "う"
             },
             {
-              "base": "想い",
-              "reading": "おもい"
+              "base": "想",
+              "reading": "おも"
             }
           ]
         },
@@ -7432,8 +7528,12 @@
           "zh": "溢出的后悔浮出水面",
           "ruby": [
             {
-              "base": "溢れ出し",
-              "reading": "あふれだし"
+              "base": "溢",
+              "reading": "あふ"
+            },
+            {
+              "base": "出",
+              "reading": "だ"
             },
             {
               "base": "後悔",
