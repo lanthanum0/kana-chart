@@ -552,224 +552,256 @@
       "reading": "ハイキング",
       "pos": "名",
       "meaning": "郊游，远足",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "お別れ",
       "reading": "おわかれ",
       "pos": "名",
       "meaning": "分别，分手",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "話",
       "reading": "はなし",
       "pos": "名",
       "meaning": "说话",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "見送り",
       "reading": "みおくり",
       "pos": "名",
       "meaning": "送行，送别",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "間",
       "reading": "あいだ",
       "pos": "名",
       "meaning": "时间，期间",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "法律",
       "reading": "ほうりつ",
       "pos": "名",
       "meaning": "法律",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "思います",
       "reading": "おもいます",
       "pos": "动1",
       "meaning": "想，思考",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "言います",
       "reading": "いいます",
       "pos": "动1",
       "meaning": "说，讲",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "探します",
       "reading": "さがします",
       "pos": "动1",
       "meaning": "找，寻找，寻求",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "笑います",
       "reading": "わらいます",
       "pos": "动1",
       "meaning": "笑",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "やめます",
       "reading": "やめます",
       "pos": "动2",
       "meaning": "戒，停止，放弃",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "決めます",
       "reading": "きめます",
       "pos": "动2",
       "meaning": "决定",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "寝坊します",
       "reading": "ねぼうします",
       "pos": "动3",
       "meaning": "睡懒觉",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "外出します",
       "reading": "がいしゅつします",
       "pos": "动3",
       "meaning": "外出，出去",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "研究します",
       "reading": "けんきゅうします",
       "pos": "动3",
       "meaning": "研究",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "おかしい",
       "reading": "おかしい",
       "pos": "形1",
       "meaning": "可笑，滑稽",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "いっぱい",
       "reading": "いっぱい",
       "pos": "副",
       "meaning": "满",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "すごい",
       "reading": "すごい",
       "pos": "形1",
       "meaning": "惊人的，了不起",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "とうとう",
       "reading": "とうとう",
       "pos": "副",
       "meaning": "终于，终究，到底",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "必ず",
       "reading": "かならず",
       "pos": "副",
       "meaning": "一定，必定",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "絶対に",
       "reading": "ぜったいに",
       "pos": "副",
       "meaning": "绝对",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "馬",
       "reading": "ば",
       "pos": "专",
       "meaning": "马",
-      "category": "单词"
+      "category": "单词",
+      "page": 308
     },
     {
       "word": "お世話になりました",
       "reading": "おせわになりました",
       "pos": "",
       "meaning": "承蒙照顾",
-      "category": "短语"
+      "category": "短语",
+      "page": 308
     },
     {
       "word": "よろしくお伝えください",
       "reading": "よろしくおつたえください",
       "pos": "",
       "meaning": "请代问好",
-      "category": "短语"
+      "category": "短语",
+      "page": 308
     },
     {
       "word": "お元気で",
       "reading": "おげんきで",
       "pos": "",
       "meaning": "请多保重",
-      "category": "短语"
+      "category": "短语",
+      "page": 308
     },
     {
       "word": "お気をつけて",
       "reading": "おきをつけて",
       "pos": "",
       "meaning": "小心点儿",
-      "category": "短语"
+      "category": "短语",
+      "page": 308
     },
     {
       "word": "さようなら",
       "reading": "さようなら",
       "pos": "",
       "meaning": "再见",
-      "category": "短语"
+      "category": "短语",
+      "page": 308
     },
     {
       "word": "どうやって",
       "reading": "どうやって",
       "pos": "",
       "meaning": "怎样，如何",
-      "category": "短语"
+      "category": "短语",
+      "page": 308
     },
     {
       "word": "役に立ちます",
       "reading": "やくにたちます",
       "pos": "",
       "meaning": "有用",
-      "category": "短语"
+      "category": "短语",
+      "page": 308
     },
     {
       "word": "おなかがいっぱいです",
       "reading": "おなかがいっぱいです",
       "pos": "",
       "meaning": "吃饱，饱",
-      "category": "短语"
+      "category": "短语",
+      "page": 308
     },
     {
       "word": "～中",
       "reading": "～ちゅう",
       "pos": "",
       "meaning": "",
-      "category": "句型"
+      "category": "句型",
+      "page": 308
     },
     {
       "word": "～について",
       "reading": "～について",
       "pos": "",
       "meaning": "",
-      "category": "句型"
+      "category": "句型",
+      "page": 308
     }
   ],
   "grammar_ids": [
@@ -787,5 +819,13 @@
     "yoroshiku-otsutae-kudasai",
     "ogenki-de-okiotsukete",
     "chu"
+  ],
+  "readings": [
+    {
+      "id": "lesson24-r1",
+      "page": 308,
+      "title": "「見送り」",
+      "text": "“見送り”意思是“送行”“送别”，如“代表団の　見送り（送别代表团）”。其反义词是“出迎え（迎接）”。\n其动词形式是“見送る”，有以下几种含义。\n① 送行，送别\n空港まで　先生を　見送りに　行く。（去机场给老师送行。）\n② 目送，凝望\n校門で　卒業生を　見送る。（在学校门口目送毕业生。）\n③ 延期，推迟\n新人の　採用を　見送る。（推迟录用新人。）\n④ 只旁观不参与\n絶好の　機会を　見送った。（错过了一个极好的机会。）"
+    }
   ]
 }

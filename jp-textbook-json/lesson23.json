@@ -303,6 +303,336 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lesson23-d6",
+      "page": 294,
+      "title": "应用课文 送別会",
+      "part": 1,
+      "lines": [
+        {
+          "speaker": "森",
+          "jp": "小野さん，何を 買うか 決まりましたか。",
+          "zh": "小野女士，决定买什么了吗？",
+          "zh_source": "ai",
+          "reading": "おのさん，なにを かうか きまりましたか。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "買",
+              "reading": "か"
+            },
+            {
+              "base": "決",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "浴衣は どうですか。",
+          "zh": "浴衣怎么样？",
+          "zh_source": "ai",
+          "reading": "ゆかたは どうですか。",
+          "ruby": [
+            {
+              "base": "浴衣",
+              "reading": "ゆかた"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "いいですね。でも，高く ないですか。",
+          "zh": "很好啊。不过，不贵吗？",
+          "zh_source": "ai",
+          "reading": "いいですね。でも，たかく ないですか。",
+          "ruby": [
+            {
+              "base": "高",
+              "reading": "たか"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "高かったり 安かったり，いろいろ あります。あっ，そうだ。生地を 買って，わたしが 作りますよ。",
+          "zh": "有贵的，也有便宜的，种类很多。啊，对了。买布料，我来做吧。",
+          "zh_source": "ai",
+          "reading": "たかかったり やすかったり，いろいろ あります。あっ，そうだ。きじを かって，わたしが つくりますよ。",
+          "ruby": [
+            {
+              "base": "高",
+              "reading": "たか"
+            },
+            {
+              "base": "安",
+              "reading": "やす"
+            },
+            {
+              "base": "生地",
+              "reading": "きじ"
+            },
+            {
+              "base": "買",
+              "reading": "か"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson23-d7",
+      "page": 294,
+      "title": "应用课文 送別会",
+      "part": 2,
+      "lines": [
+        {
+          "speaker": "吉田",
+          "jp": "日本の 生活は どうでしたか。",
+          "zh": "在日本的生活怎么样？",
+          "zh_source": "ai",
+          "reading": "にほんの せいかつは どうでしたか。",
+          "ruby": [
+            {
+              "base": "日本",
+              "reading": "にほん"
+            },
+            {
+              "base": "生活",
+              "reading": "せいかつ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "温泉に 入ったり 歌舞伎を 見たり して，とても 楽しかったです。",
+          "zh": "泡了温泉，看了歌舞伎，非常开心。",
+          "zh_source": "ai",
+          "reading": "おんせんに はいったり かぶきを みたり して，とても たのしかったです。",
+          "ruby": [
+            {
+              "base": "温泉",
+              "reading": "おんせん"
+            },
+            {
+              "base": "入",
+              "reading": "はい"
+            },
+            {
+              "base": "歌舞伎",
+              "reading": "かぶき"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "楽",
+              "reading": "たの"
+            }
+          ]
+        },
+        {
+          "speaker": "吉田",
+          "jp": "ご両親に いつ 帰るか 知らせましたか。",
+          "zh": "告诉父母什么时候回去了吗？",
+          "zh_source": "ai",
+          "reading": "ごりょうしんに いつ かえるか しらせましたか。",
+          "ruby": [
+            {
+              "base": "両親",
+              "reading": "りょうしん"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            },
+            {
+              "base": "知",
+              "reading": "し"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "はい，昨日 母に メールで 知らせました。",
+          "zh": "是的，昨天用邮件告诉母亲了。",
+          "zh_source": "ai",
+          "reading": "はい，きのう ははに メールで しらせました。",
+          "ruby": [
+            {
+              "base": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "base": "母",
+              "reading": "はは"
+            },
+            {
+              "base": "知",
+              "reading": "し"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ご両親は メールが できますか。",
+          "zh": "你的父母会发邮件吗？",
+          "zh_source": "ai",
+          "reading": "ごりょうしんは メールが できますか。",
+          "ruby": [
+            {
+              "base": "両親",
+              "reading": "りょうしん"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "母は できますが，父は 電話か 手紙ですね。",
+          "zh": "母亲会，不过父亲是打电话或者写信吧。",
+          "zh_source": "ai",
+          "reading": "ははは できますが，ちちは でんわか てがみですね。",
+          "ruby": [
+            {
+              "base": "母",
+              "reading": "はは"
+            },
+            {
+              "base": "父",
+              "reading": "ちち"
+            },
+            {
+              "base": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "base": "手紙",
+              "reading": "てがみ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "北京へ 帰った 後，どうしますか。",
+          "zh": "回北京以后，打算做什么？",
+          "zh_source": "ai",
+          "reading": "ペキンへ かえった あと，どうしますか。",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            },
+            {
+              "base": "後",
+              "reading": "あと"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "1週間ぐらい 休みたいですね。春節に 休みが なかったですから。",
+          "zh": "想休息一个星期左右。因为春节没有休息。",
+          "zh_source": "ai",
+          "reading": "いっしゅうかんぐらい やすみたいですね。しゅんせつに やすみが なかったですから。",
+          "ruby": [
+            {
+              "base": "1週間",
+              "reading": "いっしゅうかん"
+            },
+            {
+              "base": "休",
+              "reading": "やす"
+            },
+            {
+              "base": "春節",
+              "reading": "しゅんせつ"
+            },
+            {
+              "base": "休",
+              "reading": "やす"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "休みに 何を しますか。旅行に 行きますか。",
+          "zh": "休息日做什么？去旅行吗？",
+          "zh_source": "ai",
+          "reading": "やすみに なにを しますか。りょこうに いきますか。",
+          "ruby": [
+            {
+              "base": "休",
+              "reading": "やす"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "旅行",
+              "reading": "りょこう"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "旅行に 行くか どうか，分かりません。たぶん 友達に 会ったり，食事に 行ったり します。",
+          "zh": "还不知道去不去旅行。大概会见朋友、去吃饭之类的。",
+          "zh_source": "ai",
+          "reading": "りょこうに いくか どうか，わかりません。たぶん ともだちに あったり，しょくじに いったり します。",
+          "ruby": [
+            {
+              "base": "旅行",
+              "reading": "りょこう"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "分",
+              "reading": "わ"
+            },
+            {
+              "base": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "base": "会",
+              "reading": "あ"
+            },
+            {
+              "base": "食事",
+              "reading": "しょくじ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
     }
   ],
   "words": [
@@ -311,147 +641,328 @@
       "reading": "しゅうまつ",
       "pos": "名詞",
       "meaning": "周末",
-      "category": "时间"
+      "category": "时间",
+      "page": 298
     },
     {
       "word": "スケート",
       "reading": "スケート",
       "pos": "名詞",
       "meaning": "滑冰，溜冰",
-      "category": "休闲运动"
+      "category": "休闲运动",
+      "page": 298
     },
     {
       "word": "味",
       "reading": "あじ",
       "pos": "名詞",
       "meaning": "口味，（食物的）味道",
-      "category": "饮食"
+      "category": "饮食",
+      "page": 298
     },
     {
       "word": "毎回",
       "reading": "まいかい",
       "pos": "名詞",
       "meaning": "每次，每回",
-      "category": "频率"
+      "category": "频率",
+      "page": 298
     },
     {
       "word": "通勤",
       "reading": "つうきん",
       "pos": "名詞",
       "meaning": "上下班，通勤",
-      "category": "工作生活"
+      "category": "工作生活",
+      "page": 298
     },
     {
       "word": "船",
       "reading": "ふね",
       "pos": "名詞",
       "meaning": "船",
-      "category": "交通"
+      "category": "交通",
+      "page": 298
     },
     {
       "word": "生地",
       "reading": "きじ",
       "pos": "名詞",
       "meaning": "布料，衣料",
-      "category": "服装"
+      "category": "服装",
+      "page": 298
     },
     {
       "word": "閉店時刻",
       "reading": "へいてんじこく",
       "pos": "名詞",
       "meaning": "关门时间",
-      "category": "时间"
+      "category": "时间",
+      "page": 298
     },
     {
       "word": "卒業式",
       "reading": "そつぎょうしき",
       "pos": "名詞",
       "meaning": "毕业典礼",
-      "category": "学校活动"
+      "category": "学校活动",
+      "page": 298
     },
     {
       "word": "違います",
       "reading": "ちがいます",
       "pos": "动1",
       "meaning": "不相同，不一样",
-      "category": "状态变化"
+      "category": "状态变化",
+      "page": 298
     },
     {
       "word": "込みます",
       "reading": "こみます",
       "pos": "动1",
       "meaning": "拥挤，混杂",
-      "category": "状态变化"
+      "category": "状态变化",
+      "page": 298
     },
     {
       "word": "決まります",
       "reading": "きまります",
       "pos": "动1",
       "meaning": "定，决定",
-      "category": "决定"
+      "category": "决定",
+      "page": 298
     },
     {
       "word": "知らせます",
       "reading": "しらせます",
       "pos": "动2",
       "meaning": "告诉",
-      "category": "交流"
+      "category": "交流",
+      "page": 298
     },
     {
       "word": "確かめます",
       "reading": "たしかめます",
       "pos": "动2",
       "meaning": "查（看），弄清",
-      "category": "确认"
+      "category": "确认",
+      "page": 298
     },
     {
       "word": "濃い",
       "reading": "こい",
       "pos": "形1",
       "meaning": "（口味）重；浓",
-      "category": "性质状态"
+      "category": "性质状态",
+      "page": 298
     },
     {
       "word": "薄い",
       "reading": "うすい",
       "pos": "形1",
       "meaning": "（口味）轻；薄",
-      "category": "性质状态"
+      "category": "性质状态",
+      "page": 298
     },
     {
       "word": "早い",
       "reading": "はやい",
       "pos": "形1",
       "meaning": "早",
-      "category": "时间"
+      "category": "时间",
+      "page": 298
     },
     {
       "word": "遅い",
       "reading": "おそい",
       "pos": "形1",
       "meaning": "晚；慢",
-      "category": "时间速度"
+      "category": "时间速度",
+      "page": 298
     },
     {
       "word": "たぶん",
       "reading": "たぶん",
       "pos": "副詞",
       "meaning": "可能，大概",
-      "category": "推测"
+      "category": "推测",
+      "page": 298
     },
     {
       "word": "東京駅",
       "reading": "とうきょうえき",
       "pos": "専有名詞",
       "meaning": "东京站",
-      "category": "地点"
+      "category": "地点",
+      "page": 298
     },
     {
-      "word": "～によって／～により",
-      "reading": "～によって／～により",
+      "word": "～によって／～によります",
+      "reading": "～によって／～によります",
       "pos": "助詞",
       "meaning": "根据；由于；通过",
-      "category": "语法表达"
+      "category": "语法表达",
+      "page": 298
+    },
+    {
+      "page": 293,
+      "word": "郵便局",
+      "reading": "ゆうびんきょく",
+      "pos": null,
+      "meaning": "邮局",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "ポスト",
+      "reading": "ポスト",
+      "pos": null,
+      "meaning": "邮筒",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "郵便番号",
+      "reading": "ゆうびんばんごう",
+      "pos": null,
+      "meaning": "邮政编码",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "住所",
+      "reading": "じゅうしょ",
+      "pos": null,
+      "meaning": "地址",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "宛て名",
+      "reading": "あてな",
+      "pos": null,
+      "meaning": "收件人姓名",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "切手",
+      "reading": "きって",
+      "pos": null,
+      "meaning": "邮票",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "はがき",
+      "reading": "はがき",
+      "pos": null,
+      "meaning": "明信片",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "絵はがき",
+      "reading": "えはがき",
+      "pos": null,
+      "meaning": "美术明信片",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "往復はがき",
+      "reading": "おうふくはがき",
+      "pos": null,
+      "meaning": "往返明信片",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "小包",
+      "reading": "こづつみ",
+      "pos": null,
+      "meaning": "邮包",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "電報",
+      "reading": "でんぽう",
+      "pos": null,
+      "meaning": "电报",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "速達",
+      "reading": "そくたつ",
+      "pos": null,
+      "meaning": "快信，快件",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "書留",
+      "reading": "かきとめ",
+      "pos": null,
+      "meaning": "挂号信",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "現金書留",
+      "reading": "げんきんかきとめ",
+      "pos": null,
+      "meaning": "现款挂号信",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "EMS",
+      "reading": "イーエムエス",
+      "pos": null,
+      "meaning": "EMS 特快专递",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "国際郵便",
+      "reading": "こくさいゆうびん",
+      "pos": null,
+      "meaning": "国际邮件",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "船便",
+      "reading": "ふなびん",
+      "pos": null,
+      "meaning": "船运邮件",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "航空便",
+      "reading": "こうくうびん",
+      "pos": null,
+      "meaning": "航空邮件",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "エアメール",
+      "reading": "エアメール",
+      "pos": null,
+      "meaning": "航空邮件",
+      "category": "邮政"
+    },
+    {
+      "page": 293,
+      "word": "郵便貯金",
+      "reading": "ゆうびんちょきん",
+      "pos": null,
+      "meaning": "邮政储蓄",
+      "category": "邮政"
     }
   ],
   "grammar_ids": [
@@ -464,5 +975,13 @@
     "takakattari-yasukattari",
     "at-souda",
     "yukata"
+  ],
+  "readings": [
+    {
+      "id": "lesson23-r1",
+      "page": 298,
+      "title": "电子邮件",
+      "text": "近年来，发展最快的通讯手段当首推电子邮件。电子邮件可以通过互联网系统发送、接收数据（文件、图像等），瞬间实现数据的交换，在提高工作效率方面发挥着很大作用。\n手机也具备电子邮件的功能。在日本，手机的迅速普及是在数字化迅猛发展的20世纪90年代后期。自那时起，手机的功能进一步得到充实，性能也越来越好。到2004年1月，手机的使用数已逾7 900万台，普及率已达60%左右。\n现在，电子邮件的功能与通话功能一样，成为手机的重要功能。随着具备电子邮件功能的手机终端上市，邮件可以随时随地进行交换，手机的邮件功能已经成为十分方便的通讯手段之一。有照相功能的手机的出现，使其利用价值更上一层楼。\n随着手机的普及，不论男女老少，公事、私事，利用邮件的机会都增加了。可以说，利用电子邮件的通讯已经日常化、大众化了。"
+    }
   ]
 }

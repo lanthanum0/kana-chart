@@ -612,7 +612,7 @@
       "reading": "スキーじょう",
       "pos": "名",
       "meaning": "滑雪场",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -620,7 +620,7 @@
       "reading": "そうべつかい",
       "pos": "名",
       "meaning": "欢送会",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -628,7 +628,7 @@
       "reading": "つごう",
       "pos": "名",
       "meaning": "方便；情况",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -636,7 +636,7 @@
       "reading": "よてい",
       "pos": "名",
       "meaning": "预计，预定",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -644,7 +644,7 @@
       "reading": "おもちゃ",
       "pos": "名",
       "meaning": "玩具",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -652,15 +652,15 @@
       "reading": "かじ",
       "pos": "名",
       "meaning": "火灾",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
-      "word": "時間",
-      "reading": "じかん",
+      "word": "期間",
+      "reading": "きかん",
       "pos": "名",
       "meaning": "时间，期间",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -668,7 +668,7 @@
       "reading": "てんきん",
       "pos": "名",
       "meaning": "调动工作",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -676,7 +676,7 @@
       "reading": "けいたい",
       "pos": "名",
       "meaning": "手机",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -684,7 +684,7 @@
       "reading": "バドミントン",
       "pos": "名",
       "meaning": "羽毛球",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -692,7 +692,7 @@
       "reading": "ラケット",
       "pos": "名",
       "meaning": "球拍",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -700,7 +700,7 @@
       "reading": "おくさん",
       "pos": "名",
       "meaning": "夫人，（别人的）爱人",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -708,7 +708,7 @@
       "reading": "かしゅ",
       "pos": "名",
       "meaning": "歌手",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -716,7 +716,7 @@
       "reading": "だいとうりょう",
       "pos": "名",
       "meaning": "总统",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -724,7 +724,7 @@
       "reading": "やります",
       "pos": "动1",
       "meaning": "做",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -732,7 +732,7 @@
       "reading": "うれしい",
       "pos": "形1",
       "meaning": "高兴",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -740,7 +740,7 @@
       "reading": "ねむい",
       "pos": "形1",
       "meaning": "困倦",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -748,7 +748,7 @@
       "reading": "おもい",
       "pos": "形1",
       "meaning": "重，沉重",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -756,7 +756,7 @@
       "reading": "きゅう",
       "pos": "形2",
       "meaning": "突然；紧急",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -764,7 +764,7 @@
       "reading": "まあまあ",
       "pos": "副",
       "meaning": "大致，还算",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -772,7 +772,7 @@
       "reading": "あんまり",
       "pos": "副",
       "meaning": "太，非常，过于",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -780,7 +780,7 @@
       "reading": "ごめん",
       "pos": "叹",
       "meaning": "抱歉，请原谅",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -788,7 +788,7 @@
       "reading": "ううん／いや",
       "pos": "叹",
       "meaning": "不",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -796,7 +796,7 @@
       "reading": "うん",
       "pos": "叹",
       "meaning": "嗯",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -804,7 +804,7 @@
       "reading": "しみず",
       "pos": "专",
       "meaning": "清水",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -812,7 +812,7 @@
       "reading": "おおた",
       "pos": "专",
       "meaning": "太田",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -820,7 +820,7 @@
       "reading": "モーツァルト",
       "pos": "专",
       "meaning": "莫扎特",
-      "category": null
+      "category": "生词表"
     },
     {
       "page": 288,
@@ -828,7 +828,7 @@
       "reading": "ディズニーランド",
       "pos": "专",
       "meaning": "迪斯尼乐园",
-      "category": null
+      "category": "生词表"
     }
   ],
   "grammar_ids": [
@@ -850,5 +850,13 @@
     "wa-yo-sentence-final",
     "telephone-number-reading",
     "kata-method"
+  ],
+  "readings": [
+    {
+      "id": "lesson22-r1",
+      "page": 288,
+      "title": "亲昵的用语",
+      "text": "有“タメ口”这样一个新词，“タメ”表示同等、对等的关系及伙伴或同学关系。“タメ口”是指像伙伴间亲昵的说话方式。这个新词20世纪70年代之后，在年轻人中广为流传，80年代就普及了。在年轻人之间，对方和自己年龄相同时有时说：“タメだね（我们是同年生的啊）”。\n在公司里，部下对上司、或者晚辈对前辈说话时，一般都要使用郑重、礼貌的语言。但最近，出现了对上司、前辈也用“タメ口”说话的年轻职员。如果遇到年轻职员用“过分亲昵的用语”对自己说话，有的上司、前辈会不由自主地用严厉的口气予以纠正，有的故意用更加郑重、礼貌的口吻来应答对方，可以说，对“タメ口”的反应是各种各样的。"
+    }
   ]
 }
