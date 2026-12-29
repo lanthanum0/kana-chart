@@ -817,6 +817,10 @@ backdrop.addEventListener("click", closeSidebar);
 const navItems = document.querySelectorAll(".nav-item");
 function showView(name) {
   const navName = name === "words" ? "dialogue" : name;
+  if (name !== "song") {
+    const audio = document.getElementById("songAudio");
+    if (audio) audio.pause();
+  }
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + name));
   navItems.forEach((n) => n.classList.toggle("active", n.dataset.view === navName));
   document.getElementById("navCatalog").classList.toggle("show", name === "dialogue" || name === "words");
@@ -1310,10 +1314,11 @@ function renderSong(songId) {
     if (idx === curIdx) return;
     curIdx = idx;
     const els = lyrics.querySelectorAll(".lyric-line");
+    const panelOpen = lyrics.querySelector(".parse-panel:not([hidden])");
     els.forEach((el, i) => {
       const on = i === idx;
       el.classList.toggle("current", on);
-      if (on) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      if (on && !panelOpen) el.scrollIntoView({ behavior: "smooth", block: "center" });
     });
   }
 
