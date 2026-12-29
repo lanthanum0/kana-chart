@@ -1,0 +1,1331 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语 初级下册（第二版）",
+    "lesson": "第7单元末（阅读文、实用场景会话、词语之泉、日本风情）",
+    "unit_no": 7,
+    "pdf_pages": [
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "generated_at": "2026-12-29"
+  },
+  "dialogues": [
+    {
+      "id": "unit7-d1",
+      "page": 60,
+      "title": "阅读文 北京支社の人々",
+      "title_reading": "ペキンししゃのひとびと",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "森さんは先週，引っ越しました。",
+          "zh": "森上星期搬家了，",
+          "reading": "もりさんはせんしゅう，ひっこしました。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "先週",
+              "reading": "せんしゅう"
+            },
+            {
+              "base": "引",
+              "reading": "ひ"
+            },
+            {
+              "base": "越",
+              "reading": "こ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "国際貿易センターの隣に最近できた20階建てのマンションです。",
+          "zh": "（新居）在国际贸易中心旁边，是最近建成的20层高级公寓。",
+          "reading": "こくさいぼうえきセンターのとなりにさいきんできたにじゅっかいだてのマンションです。",
+          "ruby": [
+            {
+              "base": "国際貿易",
+              "reading": "こくさいぼうえき"
+            },
+            {
+              "base": "隣",
+              "reading": "となり"
+            },
+            {
+              "base": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "base": "20",
+              "reading": "にじゅっ"
+            },
+            {
+              "base": "階",
+              "reading": "かい"
+            },
+            {
+              "base": "建",
+              "reading": "だ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "近くを地下鉄が走っていて，交通の便がとてもいい所です。",
+          "zh": "附近有地铁运行，交通十分方便。",
+          "reading": "ちかくをちかてつがはしっていて，こうつうのべんがとてもいいところです。",
+          "ruby": [
+            {
+              "base": "近",
+              "reading": "ちか"
+            },
+            {
+              "base": "地下鉄",
+              "reading": "ちかてつ"
+            },
+            {
+              "base": "走",
+              "reading": "はし"
+            },
+            {
+              "base": "交通",
+              "reading": "こうつう"
+            },
+            {
+              "base": "便",
+              "reading": "べん"
+            },
+            {
+              "base": "所",
+              "reading": "ところ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "部屋を探すのは大変でしたが，森さんは北京支社の人たちにいろいろ助けてもらいました。",
+          "zh": "找房子是件很累人的事，但森得到了北京分公司职员们的多方协助。",
+          "reading": "へやをさがすのはたいへんでしたが，もりさんはペキンししゃのひとたちにいろいろたすけてもらいました。",
+          "ruby": [
+            {
+              "base": "部屋",
+              "reading": "へや"
+            },
+            {
+              "base": "探",
+              "reading": "さが"
+            },
+            {
+              "base": "大変",
+              "reading": "たいへん"
+            },
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "支社",
+              "reading": "ししゃ"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "助",
+              "reading": "たす"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "引っ越しの時には，みんな手伝いに来てくれました。",
+          "zh": "搬家时，大家都来帮忙了，",
+          "reading": "ひっこしのときには，みんなてつだいにきてくれました。",
+          "ruby": [
+            {
+              "base": "引",
+              "reading": "ひ"
+            },
+            {
+              "base": "越",
+              "reading": "こ"
+            },
+            {
+              "base": "時",
+              "reading": "とき"
+            },
+            {
+              "base": "手伝",
+              "reading": "てつだ"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "とてもいいスタッフです。",
+          "zh": "他们都是非常好的同事。",
+          "reading": "とてもいいスタッフです。",
+          "ruby": []
+        },
+        {
+          "speaker": null,
+          "jp": "森さんが北京に来てから間もなく，支社のスタッフが歓迎会を開きました。",
+          "zh": "森来北京后不久，分公司的工作人员为他开了欢迎会。",
+          "reading": "もりさんがペキンにきてからまもなく，ししゃのスタッフがかんげいかいをひらきました。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            },
+            {
+              "base": "間",
+              "reading": "ま"
+            },
+            {
+              "base": "支社",
+              "reading": "ししゃ"
+            },
+            {
+              "base": "歓迎会",
+              "reading": "かんげいかい"
+            },
+            {
+              "base": "開",
+              "reading": "ひら"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "その時に撮った写真があります。",
+          "zh": "这儿有那时拍的照片，",
+          "reading": "そのときにとったしゃしんがあります。",
+          "ruby": [
+            {
+              "base": "時",
+              "reading": "とき"
+            },
+            {
+              "base": "撮",
+              "reading": "と"
+            },
+            {
+              "base": "写真",
+              "reading": "しゃしん"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "写真を見ながら北京支社の人たちを紹介しましょう。",
+          "zh": "让我们一边看照片一边来介绍北京分公司的职员吧。",
+          "reading": "しゃしんをみながらペキンししゃのひとたちをしょうかいしましょう。",
+          "ruby": [
+            {
+              "base": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "支社",
+              "reading": "ししゃ"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "紹介",
+              "reading": "しょうかい"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "場所は，王府井にあるレストランです。",
+          "zh": "（拍照）地点是位于王府井的一家餐馆。",
+          "reading": "ばしょは，ワンフーチンにあるレストランです。",
+          "ruby": [
+            {
+              "base": "場所",
+              "reading": "ばしょ"
+            },
+            {
+              "base": "王府井",
+              "reading": "ワンフーチン"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "支社の人たちがよく行くお店で，北京ダックがとてもおいしいです。",
+          "zh": "分公司的人常常去那儿用餐，这家餐馆的北京烤鸭很好吃。",
+          "reading": "ししゃのひとたちがよくいくおみせで，ペキンダックがとてもおいしいです。",
+          "ruby": [
+            {
+              "base": "支社",
+              "reading": "ししゃ"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "店",
+              "reading": "みせ"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "森さんの隣にいるのが李さんです。",
+          "zh": "森旁边是小李，",
+          "reading": "もりさんのとなりにいるのがりさんです。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "隣",
+              "reading": "となり"
+            },
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "そして，李さんの前にいる髭のある人は加藤支社長です。",
+          "zh": "小李前面留胡子的人是分公司经理加藤。",
+          "reading": "そして，りさんのまえにいるひげのあるひとはかとうししゃちょうです。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            },
+            {
+              "base": "髭",
+              "reading": "ひげ"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "加藤",
+              "reading": "かとう"
+            },
+            {
+              "base": "支社長",
+              "reading": "ししゃちょう"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "単身赴任で，東京にいるお嬢さんとよくメールの交換をしています。",
+          "zh": "加藤先生是单身赴任，因此常和在东京的女儿互发电子邮件。",
+          "reading": "たんしんふにんで，とうきょうにいるおじょうさんとよくメールのこうかんをしています。",
+          "ruby": [
+            {
+              "base": "単身赴任",
+              "reading": "たんしんふにん"
+            },
+            {
+              "base": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "base": "嬢",
+              "reading": "じょう"
+            },
+            {
+              "base": "交換",
+              "reading": "こうかん"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "加藤支社長の隣にいる女性は陳副支社長です。",
+          "zh": "加藤经理旁边的女士是分公司的陈副经理。",
+          "reading": "かとうししゃちょうのとなりにいるじょせいはちんふくししゃちょうです。",
+          "ruby": [
+            {
+              "base": "加藤",
+              "reading": "かとう"
+            },
+            {
+              "base": "支社長",
+              "reading": "ししゃちょう"
+            },
+            {
+              "base": "隣",
+              "reading": "となり"
+            },
+            {
+              "base": "女性",
+              "reading": "じょせい"
+            },
+            {
+              "base": "陳",
+              "reading": "ちん"
+            },
+            {
+              "base": "副支社長",
+              "reading": "ふくししゃちょう"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "ちょっと厳しいですが，とても頼りになる人です。",
+          "zh": "她有点严厉，但是个可以信赖的人。",
+          "reading": "ちょっときびしいですが，とてもたよりになるひとです。",
+          "ruby": [
+            {
+              "base": "厳",
+              "reading": "きび"
+            },
+            {
+              "base": "頼",
+              "reading": "たよ"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "髪の長い若い女性は戴さんです。",
+          "zh": "长头发的年轻女士是小戴，",
+          "reading": "かみのながいわかいじょせいはたいさんです。",
+          "ruby": [
+            {
+              "base": "髪",
+              "reading": "かみ"
+            },
+            {
+              "base": "長",
+              "reading": "なが"
+            },
+            {
+              "base": "若",
+              "reading": "わか"
+            },
+            {
+              "base": "女性",
+              "reading": "じょせい"
+            },
+            {
+              "base": "戴",
+              "reading": "たい"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "英語がとても上手で，受付と秘書をしています。",
+          "zh": "英语很棒，做接待和秘书工作。",
+          "reading": "えいごがとてもじょうずで，うけつけとひしょをしています。",
+          "ruby": [
+            {
+              "base": "英語",
+              "reading": "えいご"
+            },
+            {
+              "base": "上手",
+              "reading": "じょうず"
+            },
+            {
+              "base": "受付",
+              "reading": "うけつけ"
+            },
+            {
+              "base": "秘書",
+              "reading": "ひしょ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "働きながら学校に通っています。",
+          "zh": "她一边工作一边还上学。",
+          "reading": "はたらきながらがっこうにかよっています。",
+          "ruby": [
+            {
+              "base": "働",
+              "reading": "はたら"
+            },
+            {
+              "base": "学校",
+              "reading": "がっこう"
+            },
+            {
+              "base": "通",
+              "reading": "かよ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "グラスを持った男性は馬さんで，車の運転が上手です。",
+          "zh": "端着玻璃杯的男士是小马，驾驶技术很好。",
+          "reading": "グラスをもっただんせいはばさんで，くるまのうんてんがじょうずです。",
+          "ruby": [
+            {
+              "base": "持",
+              "reading": "も"
+            },
+            {
+              "base": "男性",
+              "reading": "だんせい"
+            },
+            {
+              "base": "馬",
+              "reading": "ば"
+            },
+            {
+              "base": "車",
+              "reading": "くるま"
+            },
+            {
+              "base": "運転",
+              "reading": "うんてん"
+            },
+            {
+              "base": "上手",
+              "reading": "じょうず"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "森さんが北京に着いた時，李さんといっしょに空港まで迎えに来てくれました。",
+          "zh": "森到达北京时，就是他和小李一起去机场迎接的。",
+          "reading": "もりさんがペキンについたとき，りさんといっしょにくうこうまでむかえにきてくれました。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "着",
+              "reading": "つ"
+            },
+            {
+              "base": "時",
+              "reading": "とき"
+            },
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "空港",
+              "reading": "くうこう"
+            },
+            {
+              "base": "迎",
+              "reading": "むか"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "みんな明るい人たちでしょう？",
+          "zh": "（这些人）看起来都很快活吧？",
+          "reading": "みんなあかるいひとたちでしょう？",
+          "ruby": [
+            {
+              "base": "明",
+              "reading": "あか"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "森さんは北京支社の人たちに助けてもらいながら働いています。",
+          "zh": "森就是在他们的协助下工作着。",
+          "reading": "もりさんはペキンししゃのひとたちにたすけてもらいながらはたらいています。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "支社",
+              "reading": "ししゃ"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "助",
+              "reading": "たす"
+            },
+            {
+              "base": "働",
+              "reading": "はたら"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "さあ，森さんは北京でどんな活躍をするでしょうか。",
+          "zh": "那么，森在北京会怎样大显身手呢？",
+          "reading": "さあ，もりさんはペキンでどんなかつやくをするでしょうか。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "活躍",
+              "reading": "かつやく"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit7-d2",
+      "page": 61,
+      "title": "实用场景对话 找房子",
+      "part": 1,
+      "scene": "被问及要找什么样的房子",
+      "lines": [
+        {
+          "speaker": "不動産屋",
+          "jp": "どんなお部屋を…。",
+          "zh": "你想要什么样的房子呢？",
+          "reading": "どんなおへやを…。",
+          "ruby": [
+            {
+              "base": "部屋",
+              "reading": "へや"
+            }
+          ],
+          "speaker_reading": "ふどうさんや",
+          "speaker_zh": "房产商"
+        },
+        {
+          "speaker": "王",
+          "jp": "ええと，交通の便がよくて，家賃が高くない部屋がいいんですが…。",
+          "zh": "嗯，我想要交通方便，房租又不贵的房子。",
+          "reading": "ええと，こうつうのべんがよくて，やちんがたかくないへやがいいんですが…。",
+          "ruby": [
+            {
+              "base": "交通",
+              "reading": "こうつう"
+            },
+            {
+              "base": "便",
+              "reading": "べん"
+            },
+            {
+              "base": "家賃",
+              "reading": "やちん"
+            },
+            {
+              "base": "高",
+              "reading": "たか"
+            },
+            {
+              "base": "部屋",
+              "reading": "へや"
+            }
+          ],
+          "speaker_reading": "おう",
+          "speaker_zh": "王"
+        }
+      ]
+    },
+    {
+      "id": "unit7-d3",
+      "page": 61,
+      "title": "实用场景对话 找房子",
+      "part": 2,
+      "scene": "去看房",
+      "lines": [
+        {
+          "speaker": "不動産屋",
+          "jp": "これは最近できたマンションです。耐震構造ですから，地震の時，安全ですよ。",
+          "zh": "这是最近盖好的公寓。抗震结构，地震时很安全的。",
+          "reading": "これはさいきんできたマンションです。たいしんこうぞうですから，じしんのとき，あんぜんですよ。",
+          "ruby": [
+            {
+              "base": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "base": "耐震構造",
+              "reading": "たいしんこうぞう"
+            },
+            {
+              "base": "地震",
+              "reading": "じしん"
+            },
+            {
+              "base": "時",
+              "reading": "とき"
+            },
+            {
+              "base": "安全",
+              "reading": "あんぜん"
+            }
+          ],
+          "speaker_reading": "ふどうさんや",
+          "speaker_zh": "房产商"
+        },
+        {
+          "speaker": "王",
+          "jp": "へえ，そうなんですか…。",
+          "zh": "啊？是吗？",
+          "reading": "へえ，そうなんですか…。",
+          "ruby": [],
+          "speaker_reading": "おう",
+          "speaker_zh": "王"
+        }
+      ]
+    },
+    {
+      "id": "unit7-d4",
+      "page": 61,
+      "title": "实用场景对话 找房子",
+      "part": 3,
+      "scene": "询问交通是否方便",
+      "lines": [
+        {
+          "speaker": "王",
+          "jp": "駅までは，どのぐらいかかりますか。",
+          "zh": "到电车站要用多长时间？",
+          "reading": "えきまでは，どのぐらいかかりますか。",
+          "ruby": [
+            {
+              "base": "駅",
+              "reading": "えき"
+            }
+          ],
+          "speaker_reading": "おう",
+          "speaker_zh": "王"
+        },
+        {
+          "speaker": "不動産屋",
+          "jp": "バスで10分ぐらいです。駅へ行くバスは，1時間に4本走っています。",
+          "zh": "乘公共汽车需要10分钟左右。去电车站的公共汽车每小时有4趟。",
+          "reading": "バスでじゅっぷんぐらいです。えきへいくバスは，いちじかんによんほんはしっています。",
+          "ruby": [
+            {
+              "base": "10分",
+              "reading": "じゅっぷん"
+            },
+            {
+              "base": "駅",
+              "reading": "えき"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "1時間",
+              "reading": "いちじかん"
+            },
+            {
+              "base": "4本",
+              "reading": "よんほん"
+            },
+            {
+              "base": "走",
+              "reading": "はし"
+            }
+          ],
+          "speaker_reading": "ふどうさんや",
+          "speaker_zh": "房产商"
+        }
+      ]
+    },
+    {
+      "id": "unit7-d5",
+      "page": 61,
+      "title": "实用场景对话 找房子",
+      "part": 4,
+      "scene": "被问及是否能定下来",
+      "lines": [
+        {
+          "speaker": "不動産屋",
+          "jp": "いいお部屋でしょう？　どうしますか。",
+          "zh": "这房子不错吧？怎么样？",
+          "reading": "いいおへやでしょう？　どうしますか。",
+          "ruby": [
+            {
+              "base": "部屋",
+              "reading": "へや"
+            }
+          ],
+          "speaker_reading": "ふどうさんや",
+          "speaker_zh": "房产商"
+        },
+        {
+          "speaker": "王",
+          "jp": "うーん，駅まで10分かかるのは…。ほかの所も見せてくれませんか。",
+          "zh": "嗯……到电车站要用10分钟左右……能不能让我再看看别处的房子？",
+          "reading": "うーん，えきまでじゅっぷんかかるのは…。ほかのところもみせてくれませんか。",
+          "ruby": [
+            {
+              "base": "駅",
+              "reading": "えき"
+            },
+            {
+              "base": "10分",
+              "reading": "じゅっぷん"
+            },
+            {
+              "base": "所",
+              "reading": "ところ"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            }
+          ],
+          "speaker_reading": "おう",
+          "speaker_zh": "王"
+        },
+        {
+          "speaker": "不動産屋",
+          "jp": "ええ，もちろん。",
+          "zh": "当然可以。",
+          "reading": "ええ，もちろん。",
+          "ruby": [],
+          "speaker_reading": "ふどうさんや",
+          "speaker_zh": "房产商"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "unit7-r1",
+      "page": 64,
+      "title": "日本风情 租房子",
+      "text": "在日本，找住房可以利用互联网、专业信息杂志等，但最常用的方法还是去找房产商。房产商可以根据顾客对房租、距离车站远近等要求介绍房屋。\n\n不动产信息【传单】\n关于地址，房屋结构以及建筑年数的信息\n关于房屋设备，朝向等方面的信息\n賃貸マンション\n＜メゾン村光＞203号室\n所在地：品川区上大崎 2-19-9\n構造：鉄筋 5階建\n築 10年\n外国人相談\n山手線目黒駅徒歩7分\nエアコン完備／ガスキッチン\n角部屋／日当たり良好\n賃料：85,000円\n礼金：2ヶ月\n敷金：2ヶ月\n契約期間：2年間（更新可）\n光不動産 03-3493-3945\n（4.5畳）　玄　洋室（6畳）　洗　バルコニー　N\n家賃（房租）\n最寄り駅（最近的电车站）\n1畳：1.45m²\n間取り（房间平面布置）\n連絡先（联系办法）\n敷金：入住时付给房东的押金。解除合同时，依据房子的使用情况，扣除修缮费，余额返还给租房人。\n礼金：感谢房东的酬金。不返还。\n※另外，作为中介手续费，要向房产商支付半个月或1个月的房租。\n\n房间平面布置（两居室）\n在日本，说明房间布局时，采用“2LDK（两居室）”的说法。“L（Living room）”是起居室；“D（Dining room）”是餐厅；“K（Kitchen）”是厨房。如左图所示，“2LDK”表示除了上述房间外，还有两个单间和浴室、卫生间。"
+    }
+  ],
+  "words": [
+    {
+      "page": 62,
+      "word": "切手",
+      "reading": "きって",
+      "pos": null,
+      "meaning": "邮票",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "地図",
+      "reading": "ちず",
+      "pos": null,
+      "meaning": "地图",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "香典袋",
+      "reading": "こうでんぶくろ",
+      "pos": null,
+      "meaning": "奠仪袋",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "CD",
+      "reading": "シーディー",
+      "pos": null,
+      "meaning": "CD",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "新聞",
+      "reading": "しんぶん",
+      "pos": null,
+      "meaning": "报纸",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "ファックス",
+      "reading": "ファックス",
+      "pos": null,
+      "meaning": "传真",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "ATM",
+      "reading": "エーティーエム",
+      "pos": null,
+      "meaning": "自动存取款机",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "コピー機",
+      "reading": "コピーき",
+      "pos": null,
+      "meaning": "复印机",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "雑誌",
+      "reading": "ざっし",
+      "pos": null,
+      "meaning": "杂志",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "漫画",
+      "reading": "まんが",
+      "pos": null,
+      "meaning": "漫画",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "トイレ",
+      "reading": "トイレ",
+      "pos": null,
+      "meaning": "卫生间",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "アイスクリーム",
+      "reading": "アイスクリーム",
+      "pos": null,
+      "meaning": "冰激凌",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "ソフトクリーム",
+      "reading": "ソフトクリーム",
+      "pos": null,
+      "meaning": "软冰激凌",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "ビニール袋",
+      "reading": "ビニールぶくろ",
+      "pos": null,
+      "meaning": "塑料袋",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "買い物かご",
+      "reading": "かいものかご",
+      "pos": null,
+      "meaning": "购物篮（框）",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "宅配便",
+      "reading": "たくはいびん",
+      "pos": null,
+      "meaning": "送货上门服务",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "レジ",
+      "reading": "レジ",
+      "pos": null,
+      "meaning": "收银台",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "洗剤",
+      "reading": "せんざい",
+      "pos": null,
+      "meaning": "洗涤剂，洗衣粉",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "トイレットペーパー",
+      "reading": "トイレットペーパー",
+      "pos": null,
+      "meaning": "手纸",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "ティッシュペーパー",
+      "reading": "ティッシュペーパー",
+      "pos": null,
+      "meaning": "纸巾，化妆纸",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "電池",
+      "reading": "でんち",
+      "pos": null,
+      "meaning": "电池",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "文房具",
+      "reading": "ぶんぼうぐ",
+      "pos": null,
+      "meaning": "文具",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "化粧品",
+      "reading": "けしょうひん",
+      "pos": null,
+      "meaning": "化妆品",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "生理用品",
+      "reading": "せいりようひん",
+      "pos": null,
+      "meaning": "卫生巾、卫生护垫等",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "せっけん",
+      "reading": "せっけん",
+      "pos": null,
+      "meaning": "肥皂",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "タオル",
+      "reading": "タオル",
+      "pos": null,
+      "meaning": "毛巾",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 62,
+      "word": "日用品",
+      "reading": "にちようひん",
+      "pos": null,
+      "meaning": "日用品",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "チョコレート",
+      "reading": "チョコレート",
+      "pos": null,
+      "meaning": "巧克力",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "ポテトチップス",
+      "reading": "ポテトチップス",
+      "pos": null,
+      "meaning": "薯片",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "ガム",
+      "reading": "ガム",
+      "pos": null,
+      "meaning": "口香糖",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "あめ",
+      "reading": "あめ",
+      "pos": null,
+      "meaning": "糖",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "せんべい",
+      "reading": "せんべい",
+      "pos": null,
+      "meaning": "脆饼",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "お菓子",
+      "reading": "おかし",
+      "pos": null,
+      "meaning": "点心",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "カップめん",
+      "reading": "カップめん",
+      "pos": null,
+      "meaning": "碗装方便面",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "カップスープ",
+      "reading": "カップスープ",
+      "pos": null,
+      "meaning": "碗装汤（料）",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "冷凍食品",
+      "reading": "れいとうしょくひん",
+      "pos": null,
+      "meaning": "冷冻食品",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "氷",
+      "reading": "こおり",
+      "pos": null,
+      "meaning": "冰",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "缶詰",
+      "reading": "かんづめ",
+      "pos": null,
+      "meaning": "罐头",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "お茶",
+      "reading": "おちゃ",
+      "pos": null,
+      "meaning": "茶",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "ミネラルウォーター",
+      "reading": "ミネラルウォーター",
+      "pos": null,
+      "meaning": "矿泉水",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "お酒",
+      "reading": "おさけ",
+      "pos": null,
+      "meaning": "酒",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "パン",
+      "reading": "パン",
+      "pos": null,
+      "meaning": "面包",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "肉まん",
+      "reading": "にくまん",
+      "pos": null,
+      "meaning": "肉包子",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "ホットドッグ",
+      "reading": "ホットドッグ",
+      "pos": null,
+      "meaning": "热狗",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "お弁当",
+      "reading": "おべんとう",
+      "pos": null,
+      "meaning": "盒饭",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "おにぎり",
+      "reading": "おにぎり",
+      "pos": null,
+      "meaning": "饭团子",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "惣菜",
+      "reading": "そうざい",
+      "pos": null,
+      "meaning": "家常菜，副食",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "ゼリー",
+      "reading": "ゼリー",
+      "pos": null,
+      "meaning": "果冻",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "デザート",
+      "reading": "デザート",
+      "pos": null,
+      "meaning": "餐后点心",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "ペットボトル",
+      "reading": "ペットボトル",
+      "pos": null,
+      "meaning": "塑料瓶",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "タバコ",
+      "reading": "タバコ",
+      "pos": null,
+      "meaning": "香烟",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "傘",
+      "reading": "かさ",
+      "pos": null,
+      "meaning": "伞",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "下着",
+      "reading": "したぎ",
+      "pos": null,
+      "meaning": "内衣",
+      "category": "词语之泉 コンビニ"
+    },
+    {
+      "page": 63,
+      "word": "紙袋",
+      "reading": "かみぶくろ",
+      "pos": null,
+      "meaning": "纸袋",
+      "category": "词语之泉 コンビニ"
+    }
+  ],
+  "grammar": [],
+  "unclassified": [],
+  "grammar_ids": [],
+  "expression_ids": [
+    "yachin",
+    "moyori-eki",
+    "ichi-jou",
+    "madori",
+    "renrakusaki",
+    "shikikin",
+    "reikin",
+    "two-ldk"
+  ]
+}

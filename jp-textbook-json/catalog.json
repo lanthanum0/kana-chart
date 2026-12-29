@@ -209,6 +209,26 @@
               "id": "lesson27",
               "file": "lesson27.json",
               "title": "第27课 子供の時、大きな地震がありました"
+            },
+            {
+              "id": "lesson28",
+              "file": "lesson28.json",
+              "title": "第28课 馬さんはわたしに地図をくれました"
+            },
+            {
+              "id": "lesson29",
+              "file": "lesson29.json",
+              "title": "第29课 電気を消せ"
+            },
+            {
+              "id": "lesson30",
+              "file": "lesson30.json",
+              "title": "第30课 もう11時だから寝よう"
+            },
+            {
+              "id": "unit7-end",
+              "file": "unit07.json",
+              "title": "第7单元末"
             }
           ]
         }

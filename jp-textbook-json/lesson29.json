@@ -1,0 +1,1226 @@
+{
+  "meta": {
+    "lesson": "第29课 電気を消せ",
+    "pages": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      75
+    ]
+  },
+  "dialogues": [
+    {
+      "id": "lesson29-d1",
+      "page": 66,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "電気を消せ。",
+          "zh": "关灯！",
+          "zh_source": "ai",
+          "reading": "でんきをけせ。",
+          "ruby": [
+            {
+              "base": "電気",
+              "reading": "でんき"
+            },
+            {
+              "base": "消",
+              "reading": "け"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "次の文章を読んで、質問に答えなさい。",
+          "zh": "读下面的文章，回答问题。",
+          "zh_source": "ai",
+          "reading": "つぎのぶんしょうをよんで、しつもんにこたえなさい。",
+          "ruby": [
+            {
+              "base": "次",
+              "reading": "つぎ"
+            },
+            {
+              "base": "文章",
+              "reading": "ぶんしょう"
+            },
+            {
+              "base": "読",
+              "reading": "よ"
+            },
+            {
+              "base": "質問",
+              "reading": "しつもん"
+            },
+            {
+              "base": "答",
+              "reading": "こた"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "ここに車を止めるな。",
+          "zh": "别把车停在这里！",
+          "zh_source": "ai",
+          "reading": "ここにくるまをとめるな。",
+          "ruby": [
+            {
+              "base": "車",
+              "reading": "くるま"
+            },
+            {
+              "base": "止",
+              "reading": "と"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "このマークは「タバコを吸うな」という意味です。",
+          "zh": "这个符号的意思是“禁止吸烟”。",
+          "zh_source": "ai",
+          "reading": "このマークは「タバコをすうな」といういみです。",
+          "ruby": [
+            {
+              "base": "吸",
+              "reading": "す"
+            },
+            {
+              "base": "意味",
+              "reading": "いみ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson29-d2",
+      "page": 66,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "さっき部長は何と言いましたか。",
+          "zh": "刚才部长说什么了？",
+          "zh_source": "ai",
+          "reading": "さっきぶちょうはなんといいましたか。",
+          "ruby": [
+            {
+              "base": "部長",
+              "reading": "ぶちょう"
+            },
+            {
+              "base": "何",
+              "reading": "なん"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "「書類を早く提出しろ」と言いました。",
+          "zh": "他说：“快交文件！”",
+          "zh_source": "ai",
+          "reading": "「しょるいをはやくていしゅつしろ」といいました。",
+          "ruby": [
+            {
+              "base": "書類",
+              "reading": "しょるい"
+            },
+            {
+              "base": "早",
+              "reading": "はや"
+            },
+            {
+              "base": "提出",
+              "reading": "ていしゅつ"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson29-d3",
+      "page": 66,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "誠、早くお風呂に入りなさい。",
+          "zh": "阿诚，快去洗澡。",
+          "zh_source": "ai",
+          "reading": "まこと、はやくおふろにはいりなさい。",
+          "ruby": [
+            {
+              "base": "誠",
+              "reading": "まこと"
+            },
+            {
+              "base": "早",
+              "reading": "はや"
+            },
+            {
+              "base": "風呂",
+              "reading": "ふろ"
+            },
+            {
+              "base": "入",
+              "reading": "はい"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "今宿題しているんだ。お母さん先に入ってよ。",
+          "zh": "我正做作业呢。妈妈，你先洗吧。",
+          "zh_source": "ai",
+          "reading": "いましゅくだいしているんだ。おかあさんさきにはいってよ。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "宿題",
+              "reading": "しゅくだい"
+            },
+            {
+              "base": "母",
+              "reading": "かあ"
+            },
+            {
+              "base": "先",
+              "reading": "さき"
+            },
+            {
+              "base": "入",
+              "reading": "はい"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson29-d4",
+      "page": 66,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "すみません、これは何と読みますか。",
+          "zh": "请问，这个怎么读？",
+          "zh_source": "ai",
+          "reading": "すみません、これはなんとよみますか。",
+          "ruby": [
+            {
+              "base": "何",
+              "reading": "なん"
+            },
+            {
+              "base": "読",
+              "reading": "よ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "「たちいりきんし（立入禁止）」と読みます。「ここに入るな」という意味ですよ。",
+          "zh": "读作“たちいりきんし”，意思是“不准进入这里”。",
+          "zh_source": "ai",
+          "reading": "「たちいりきんし」とよみます。「ここにはいるな」といういみですよ。",
+          "ruby": [
+            {
+              "base": "読",
+              "reading": "よ"
+            },
+            {
+              "base": "入",
+              "reading": "はい"
+            },
+            {
+              "base": "意味",
+              "reading": "いみ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson29-d5",
+      "page": 66,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "この花の名前を知っていますか。",
+          "zh": "你知道这种花叫什么名字吗？",
+          "zh_source": "ai",
+          "reading": "このはなのなまえをしっていますか。",
+          "ruby": [
+            {
+              "base": "花",
+              "reading": "はな"
+            },
+            {
+              "base": "名前",
+              "reading": "なまえ"
+            },
+            {
+              "base": "知",
+              "reading": "し"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ、それはフジという花です。",
+          "zh": "知道，那种花叫紫藤。",
+          "zh_source": "ai",
+          "reading": "ええ、それはフジというはなです。",
+          "ruby": [
+            {
+              "base": "花",
+              "reading": "はな"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson29-d6",
+      "page": 71,
+      "title": "应用课文 カラオケ",
+      "lines": [
+        {
+          "speaker": "加藤",
+          "jp": "森君、次、歌いなさいよ！",
+          "zh": "小森，下一个你唱吧！",
+          "zh_source": "ai",
+          "reading": "もりくん、つぎ、うたいなさいよ！",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "君",
+              "reading": "くん"
+            },
+            {
+              "base": "次",
+              "reading": "つぎ"
+            },
+            {
+              "base": "歌",
+              "reading": "うた"
+            }
+          ]
+        },
+        {
+          "speaker": "戴",
+          "jp": "そう、そう。森さん、歌いなさい！",
+          "zh": "对，对。森先生，你唱！",
+          "zh_source": "ai",
+          "reading": "そう、そう。もりさん、うたいなさい！",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "歌",
+              "reading": "うた"
+            }
+          ]
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson29-d7",
+      "page": 71,
+      "title": "应用课文 カラオケ",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "戴さん、自分より年上の森さんに「歌いなさい」と言うのは失礼ですよ。",
+          "zh": "小戴，对比你年长的森先生说“你唱”可不礼貌啊。",
+          "zh_source": "ai",
+          "reading": "たいさん、じぶんよりとしうえのもりさんに「うたいなさい」というのはしつれいですよ。",
+          "ruby": [
+            {
+              "base": "戴",
+              "reading": "たい"
+            },
+            {
+              "base": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "base": "年上",
+              "reading": "としうえ"
+            },
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "歌",
+              "reading": "うた"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            },
+            {
+              "base": "失礼",
+              "reading": "しつれい"
+            }
+          ]
+        },
+        {
+          "speaker": "加藤",
+          "jp": "そうだね。この場合は「歌ってください」と言わないとね。",
+          "zh": "是啊。这种场合得说“请您唱一首”。",
+          "zh_source": "ai",
+          "reading": "そうだね。このばあいは「うたってください」といわないとね。",
+          "ruby": [
+            {
+              "base": "場合",
+              "reading": "ばあい"
+            },
+            {
+              "base": "歌",
+              "reading": "うた"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "戴",
+          "jp": "はい、分かりました。森さん、すみませんでした。",
+          "zh": "好的，我明白了。森先生，刚才对不起。",
+          "zh_source": "ai",
+          "reading": "はい、わかりました。もりさん、すみませんでした。",
+          "ruby": [
+            {
+              "base": "分",
+              "reading": "わ"
+            },
+            {
+              "base": "森",
+              "reading": "もり"
+            }
+          ]
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": "lesson29-d8",
+      "page": 71,
+      "title": "应用课文 カラオケ",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "日本にいる時、日本人の男性が友達に、「来い」「遠慮するな」などと言っているのをよく聞きました。これは親しい人に使うんですね。",
+          "zh": "在日本时，我常听到日本男性对朋友说“来吧”“别客气”之类的话。这是对关系亲近的人说的吧？",
+          "zh_source": "ai",
+          "reading": "にほんにいるとき、にほんじんのだんせいがともだちに、「こい」「えんりょするな」などといっているのをよくききました。これはしたしいひとにつかうんですね。",
+          "ruby": [
+            {
+              "base": "日本",
+              "reading": "にほん"
+            },
+            {
+              "base": "時",
+              "reading": "とき"
+            },
+            {
+              "base": "日本人",
+              "reading": "にほんじん"
+            },
+            {
+              "base": "男性",
+              "reading": "だんせい"
+            },
+            {
+              "base": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "base": "来",
+              "reading": "こ"
+            },
+            {
+              "base": "遠慮",
+              "reading": "えんりょ"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            },
+            {
+              "base": "聞",
+              "reading": "き"
+            },
+            {
+              "base": "親",
+              "reading": "した"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "使",
+              "reading": "つか"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ええ。でも、女性はあまり使いません。「来てください」「遠慮しないでください」と言ったほうがいいですよ。",
+          "zh": "对。不过女性不太这么说。还是说“请过来”“请别客气”比较好。",
+          "zh_source": "ai",
+          "reading": "ええ。でも、じょせいはあまりつかいません。「きてください」「えんりょしないでください」といったほうがいいですよ。",
+          "ruby": [
+            {
+              "base": "女性",
+              "reading": "じょせい"
+            },
+            {
+              "base": "使",
+              "reading": "つか"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            },
+            {
+              "base": "遠慮",
+              "reading": "えんりょ"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "「ください」を取って、「来て」「遠慮しないで」などという言い方をしている女性もいました。",
+          "zh": "也有些女性省去“ください”，说“来吧”“别客气”之类的话。",
+          "zh_source": "ai",
+          "reading": "「ください」をとって、「きて」「えんりょしないで」などといういいかたをしているじょせいもいました。",
+          "ruby": [
+            {
+              "base": "取",
+              "reading": "と"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            },
+            {
+              "base": "遠慮",
+              "reading": "えんりょ"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            },
+            {
+              "base": "方",
+              "reading": "かた"
+            },
+            {
+              "base": "女性",
+              "reading": "じょせい"
+            }
+          ]
+        },
+        {
+          "speaker": "戴",
+          "jp": "そうですか。中国語でも親しい相手には、“来，来！”“别客气！”と言って“请”を付けませんから、同じですね。",
+          "zh": "是吗？汉语里对亲近的人也说“来，来！”“别客气！”，不加“请”字，看来是一样的呢。",
+          "zh_source": "ai",
+          "reading": "そうですか。ちゅうごくごでもしたしいあいてには、“来，来！”“别客气！”といって“请”をつけませんから、おなじですね。",
+          "ruby": [
+            {
+              "base": "中国語",
+              "reading": "ちゅうごくご"
+            },
+            {
+              "base": "親",
+              "reading": "した"
+            },
+            {
+              "base": "相手",
+              "reading": "あいて"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            },
+            {
+              "base": "付",
+              "reading": "つ"
+            },
+            {
+              "base": "同",
+              "reading": "おな"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "そうですね。それから、野球場で女の人が「頑張れ！」と言うのを聞きました。",
+          "zh": "是啊。还有，我在棒球场听到过女性喊“加油！”。",
+          "zh_source": "ai",
+          "reading": "そうですね。それから、やきゅうじょうでおんなのひとが「がんばれ！」というのをききました。",
+          "ruby": [
+            {
+              "base": "野球場",
+              "reading": "やきゅうじょう"
+            },
+            {
+              "base": "女",
+              "reading": "おんな"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "頑張",
+              "reading": "がんば"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            },
+            {
+              "base": "聞",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "危険な時や丁寧に言う暇がない時は使ってもいいんです。",
+          "zh": "遇到危险或者来不及说客气话的时候也可以用。",
+          "zh_source": "ai",
+          "reading": "きけんなときやていねいにいうひまがないときはつかってもいいんです。",
+          "ruby": [
+            {
+              "base": "危険",
+              "reading": "きけん"
+            },
+            {
+              "base": "時",
+              "reading": "とき"
+            },
+            {
+              "base": "丁寧",
+              "reading": "ていねい"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            },
+            {
+              "base": "暇",
+              "reading": "ひま"
+            },
+            {
+              "base": "時",
+              "reading": "とき"
+            },
+            {
+              "base": "使",
+              "reading": "つか"
+            }
+          ]
+        }
+      ],
+      "part": 3
+    }
+  ],
+  "words": [
+    {
+      "page": 70,
+      "word": "地震",
+      "reading": "じしん",
+      "pos": null,
+      "meaning": "地震",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "地盤沈下",
+      "reading": "じばんちんか",
+      "pos": null,
+      "meaning": "地壳下沉",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "雷",
+      "reading": "かみなり",
+      "pos": null,
+      "meaning": "雷",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "火事",
+      "reading": "かじ",
+      "pos": null,
+      "meaning": "火灾",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "台風",
+      "reading": "たいふう",
+      "pos": null,
+      "meaning": "台风",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "竜巻",
+      "reading": "たつまき",
+      "pos": null,
+      "meaning": "龙卷风",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "干ばつ",
+      "reading": "かんばつ",
+      "pos": null,
+      "meaning": "干旱",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "洪水",
+      "reading": "こうずい",
+      "pos": null,
+      "meaning": "洪水",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "墜落",
+      "reading": "ついらく",
+      "pos": null,
+      "meaning": "坠落",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "沈没",
+      "reading": "ちんぼつ",
+      "pos": null,
+      "meaning": "沉没",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "爆発",
+      "reading": "ばくはつ",
+      "pos": null,
+      "meaning": "爆炸",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "交通事故",
+      "reading": "こうつうじこ",
+      "pos": null,
+      "meaning": "交通事故",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "誘拐",
+      "reading": "ゆうかい",
+      "pos": null,
+      "meaning": "拐骗",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "強盗",
+      "reading": "ごうとう",
+      "pos": null,
+      "meaning": "强盗",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "殺人",
+      "reading": "さつじん",
+      "pos": null,
+      "meaning": "杀人",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 70,
+      "word": "ハイジャック",
+      "reading": "ハイジャック",
+      "pos": null,
+      "meaning": "劫持飞机",
+      "category": "自然灾害、事故、事件"
+    },
+    {
+      "page": 75,
+      "word": "質問",
+      "reading": "しつもん",
+      "pos": "名",
+      "meaning": "提问，问题",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "場合",
+      "reading": "ばあい",
+      "pos": "名",
+      "meaning": "场合，情况",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "迷惑",
+      "reading": "めいわく",
+      "pos": "名",
+      "meaning": "麻烦",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "フジ",
+      "reading": "フジ",
+      "pos": "名",
+      "meaning": "紫藤",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "カササギ",
+      "reading": "カササギ",
+      "pos": "名",
+      "meaning": "喜鹊",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "鳥",
+      "reading": "とり",
+      "pos": "名",
+      "meaning": "鸟",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "マーク",
+      "reading": "マーク",
+      "pos": "名",
+      "meaning": "符号",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "標識",
+      "reading": "ひょうしき",
+      "pos": "名",
+      "meaning": "标记",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "横断禁止",
+      "reading": "おうだんきんし",
+      "pos": "名",
+      "meaning": "禁止横穿",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "スピード",
+      "reading": "スピード",
+      "pos": "名",
+      "meaning": "速度",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "免許証",
+      "reading": "めんきょしょう",
+      "pos": "名",
+      "meaning": "许可证，执照",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "企画書",
+      "reading": "きかくしょ",
+      "pos": "名",
+      "meaning": "计划书",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "野球場",
+      "reading": "やきゅうじょう",
+      "pos": "名",
+      "meaning": "棒球场",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "テーブル",
+      "reading": "テーブル",
+      "pos": "名",
+      "meaning": "桌子",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "テレビ講座",
+      "reading": "テレビこうざ",
+      "pos": "名",
+      "meaning": "电视讲座",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "漢字",
+      "reading": "かんじ",
+      "pos": "名",
+      "meaning": "汉字",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "戦争",
+      "reading": "せんそう",
+      "pos": "名",
+      "meaning": "战争",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "警官",
+      "reading": "けいかん",
+      "pos": "名",
+      "meaning": "警察",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "年上",
+      "reading": "としうえ",
+      "pos": "名",
+      "meaning": "年长者",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "止まります",
+      "reading": "とまります",
+      "pos": "动1",
+      "meaning": "停，停住",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "変わります",
+      "reading": "かわります",
+      "pos": "动1",
+      "meaning": "变，转变",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "頑張ります",
+      "reading": "がんばります",
+      "pos": "动1",
+      "meaning": "拼命努力",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "謝ります",
+      "reading": "あやまります",
+      "pos": "动1",
+      "meaning": "道歉",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "サボります",
+      "reading": "サボります",
+      "pos": "动1",
+      "meaning": "逃学，怠工",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "破ります",
+      "reading": "やぶります",
+      "pos": "动1",
+      "meaning": "爽约，打破",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "引きます",
+      "reading": "ひきます",
+      "pos": "动1",
+      "meaning": "拉，抽",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "守ります",
+      "reading": "まもります",
+      "pos": "动1",
+      "meaning": "遵守，保护",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "答えます",
+      "reading": "こたえます",
+      "pos": "动2",
+      "meaning": "回答",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "逃げます",
+      "reading": "にげます",
+      "pos": "动2",
+      "meaning": "逃跑",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "助けます",
+      "reading": "たすけます",
+      "pos": "动2",
+      "meaning": "救助，帮助",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "付けます",
+      "reading": "つけます",
+      "pos": "动2",
+      "meaning": "添加，附加",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "覚えます",
+      "reading": "おぼえます",
+      "pos": "动2",
+      "meaning": "记住，掌握",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "提出します",
+      "reading": "ていしゅつします",
+      "pos": "动3",
+      "meaning": "提交，提出",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "遠慮します",
+      "reading": "えんりょします",
+      "pos": "动3",
+      "meaning": "客气",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "シュートします",
+      "reading": "シュートします",
+      "pos": "动3",
+      "meaning": "（足球）射门，投篮",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "注意します",
+      "reading": "ちゅういします",
+      "pos": "动3",
+      "meaning": "注意",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "親しい",
+      "reading": "したしい",
+      "pos": "形1",
+      "meaning": "熟悉，亲切，亲密",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "乱暴",
+      "reading": "らんぼう",
+      "pos": "形2",
+      "meaning": "粗暴",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "失礼",
+      "reading": "しつれい",
+      "pos": "形2",
+      "meaning": "不礼貌",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "同じ",
+      "reading": "おなじ",
+      "pos": "形2",
+      "meaning": "一样，相同",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "危険",
+      "reading": "きけん",
+      "pos": "形2",
+      "meaning": "危险",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "そんな",
+      "reading": "そんな",
+      "pos": "连体",
+      "meaning": "那样的",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "丁寧に",
+      "reading": "ていねいに",
+      "pos": "副",
+      "meaning": "恭敬地；细心地",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "おい",
+      "reading": "おい",
+      "pos": "叹",
+      "meaning": "哎，喂",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "誠",
+      "reading": "まこと",
+      "pos": "专",
+      "meaning": "诚，阿诚",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "周恩来",
+      "reading": "しゅうおんらい",
+      "pos": "专",
+      "meaning": "周恩来",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "魯迅",
+      "reading": "ろじん",
+      "pos": "专",
+      "meaning": "鲁迅",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "世田谷",
+      "reading": "せたがや",
+      "pos": "专",
+      "meaning": "世田谷",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "富士",
+      "reading": "ふじ",
+      "pos": "专",
+      "meaning": "富士",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "変わった",
+      "reading": "かわった",
+      "pos": null,
+      "meaning": "怪",
+      "category": "生词表"
+    },
+    {
+      "page": 75,
+      "word": "風邪を引きます",
+      "reading": "かぜをひきます",
+      "pos": null,
+      "meaning": "感冒",
+      "category": "生词表"
+    }
+  ],
+  "unclassified": [],
+  "readings": [
+    {
+      "id": "lesson29-r1",
+      "page": 75,
+      "title": "卡拉OK包厢",
+      "text": "在日本也好、中国也好，不论男女老少，“カラオケ（卡拉OK）”都是最受人欢迎的娱乐活动之一。“カラオケ”本来是广播行业的用语，“カラ”是“空”的意思，“オケ”是“オーケストラ（管弦乐）”的略称。与歌手的歌和管弦乐队的演奏都录在一起的情况不同，“カラオケ”不录歌曲只录管弦乐。\n在日本的饮食店、酒吧出现卡拉OK设备是20世纪70年代的事情，当时卡拉OK作为对顾客的一种服务，主要是饮酒时的一个娱乐项目。之后，随着卡拉OK受欢迎的程度提高，它不再作为饮酒时的娱乐项目，享受卡拉OK自身的需求也大大增长。在卡拉OK发展过程中产生的“カラオケボックス（卡拉OK包厢）”出现于1985年，其后迅速普及。它是一个在独立的空间里享受卡拉OK的娱乐设施，大部分卡拉OK包厢都是简易单间，除了卡拉OK器具外，只放置桌子和沙发。\n卡拉OK包厢是社会成人、学生举行联欢会之后第二次聚会的场所，或者作为约会、朋友间的消遣场所而加以利用。此外，也有为练习唱歌而一个人使用卡拉OK包厢的情况。"
+    }
+  ],
+  "grammar_ids": [
+    "verb-imperative",
+    "nasai-command",
+    "dictionary-form-na-prohibition",
+    "te-naide-casual-request",
+    "to-iu-naming",
+    "to-iu-imi-definition"
+  ],
+  "expression_ids": [
+    "imperative-prohibition-usage",
+    "naito-nakereba-ellipsis",
+    "kata-o-suru"
+  ]
+}
