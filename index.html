@@ -1850,7 +1850,7 @@ function panelHead(title, onClose) {
   btn.className = "gram-close";
   btn.setAttribute("aria-label", "关闭");
   btn.textContent = "×";
-  btn.addEventListener("click", onClose);
+  btn.addEventListener("click", (e) => { e.stopPropagation(); onClose(); });
   head.append(t, btn);
   return head;
 }
