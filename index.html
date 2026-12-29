@@ -1135,7 +1135,7 @@ function makeLyricLine(line) {
   el.className = "lyric-line";
   el.dataset.t = line.t;
   el._line = line;
-  el._st = { grammar: false, word: false };
+  el._st = { ruby: false, grammar: false, word: false };
 
   const jp = document.createElement("div");
   jp.className = "ljp";
@@ -1173,7 +1173,7 @@ function renderLyricLine(el) {
   const selWordEl = jp.querySelector(".word-hl.selected");
   const selWi = selWordEl ? selWordEl.dataset.wi : null;
 
-  jp.innerHTML = renderLineText(line.jp, line.ruby || [], false, st.grammar, st.word);
+  jp.innerHTML = renderLineText(line.jp, line.ruby || [], st.ruby, st.grammar, st.word);
   let reselected = false;
   jp.querySelectorAll(".gram-hl, .word-hl").forEach((hl) => {
     const hlGid = hl.dataset.gid || null;
@@ -1266,6 +1266,7 @@ function renderSong(songId) {
   const toolbar = document.createElement("div");
   toolbar.className = "song-toolbar";
   toolbar.innerHTML = `<div class="seg">
+    <button class="seg-btn" data-songmode="ruby">注音</button>
     <button class="seg-btn" data-songmode="grammar">语法</button>
     <button class="seg-btn" data-songmode="word">单词</button>
     <button class="seg-btn" data-songmode="clear">清除</button>
@@ -1283,7 +1284,7 @@ function renderSong(songId) {
       const mode = btn.dataset.songmode;
       if (mode === "clear") {
         body.querySelectorAll(".lyric-line").forEach((ln) => {
-          ln._st.grammar = ln._st.word = false;
+          ln._st.ruby = ln._st.grammar = ln._st.word = false;
           renderLyricLine(ln);
         });
         body.querySelectorAll(".lyric-line .parse-panel").forEach((p) => { p.hidden = true; p.innerHTML = ""; });
