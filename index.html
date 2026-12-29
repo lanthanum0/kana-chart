@@ -1249,12 +1249,17 @@ function renderSong(songId) {
   controls.append(playBtn, time, seek);
   head.appendChild(controls);
 
-  if (!song.audioUrl) {
-    const note = document.createElement("div");
-    note.className = "song-unavailable";
-    note.textContent = "音频源待补充：播放链接暂不可用，可先查看歌词与解析。";
-    head.appendChild(note);
+  const note = document.createElement("div");
+  note.className = "song-unavailable";
+  note.hidden = true;
+  head.appendChild(note);
+  function showAudioNote(msg) {
+    note.textContent = msg;
+    note.hidden = false;
+    playBtn.disabled = true;
   }
+  if (!song.audioUrl) showAudioNote("音频源待补充：播放链接暂不可用，可先查看歌词与解析。");
+  audio.addEventListener("error", () => showAudioNote("音频源无法加载：外链可能已失效或受地区限制，可先查看歌词与解析。"));
 
   body.appendChild(head);
 
