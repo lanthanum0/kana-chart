@@ -1,0 +1,1421 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语初级下册（第二版）",
+    "lesson": "第31课 このボタンを押すと，電源が入ります",
+    "pdf_pages": [
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      95
+    ],
+    "generated_at": "2026-12-30"
+  },
+  "dialogues": [
+    {
+      "id": "lesson31-d1",
+      "page": 86,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "このボタンを押すと，電源が入ります。",
+          "zh": "一按这个按钮，电源就接通了。",
+          "zh_source": "ai",
+          "reading": "このボタンをおすと，でんげんがはいります。",
+          "ruby": [
+            {
+              "base": "押",
+              "reading": "お"
+            },
+            {
+              "base": "電源",
+              "reading": "でんげん"
+            },
+            {
+              "base": "入",
+              "reading": "はい"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "そのパソコンは，たまにフリーズすることがあります。",
+          "zh": "那台电脑偶尔会死机。",
+          "zh_source": "ai",
+          "reading": "そのパソコンは，たまにフリーズすることがあります。",
+          "ruby": []
+        },
+        {
+          "speaker": null,
+          "jp": "馬さんはとても上手にレポートをまとめました。",
+          "zh": "小马把报告整理得非常好。",
+          "zh_source": "ai",
+          "reading": "ばさんはとてもじょうずにレポートをまとめました。",
+          "ruby": [
+            {
+              "base": "馬",
+              "reading": "ば"
+            },
+            {
+              "base": "上手",
+              "reading": "じょうず"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "李さんは来るでしょうか。",
+          "zh": "小李会来吗？",
+          "zh_source": "ai",
+          "reading": "りさんはくるでしょうか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "来",
+              "reading": "く"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson31-d2",
+      "page": 86,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "すみません。市役所へはどう行くんですか。",
+          "zh": "请问，去市政府怎么走？",
+          "zh_source": "ai",
+          "reading": "すみません。しやくしょへはどういくんですか。",
+          "ruby": [
+            {
+              "base": "市役所",
+              "reading": "しやくしょ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "この道をまっすぐ行くと，デパートがあります。市役所はその隣ですよ。",
+          "zh": "沿这条路一直走，有一家百货商店。市政府就在它旁边。",
+          "zh_source": "ai",
+          "reading": "このみちをまっすぐいくと，デパートがあります。しやくしょはそのとなりですよ。",
+          "ruby": [
+            {
+              "base": "道",
+              "reading": "みち"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "市役所",
+              "reading": "しやくしょ"
+            },
+            {
+              "base": "隣",
+              "reading": "となり"
+            }
+          ]
+        },
+        {
+          "speaker": "甲",
+          "jp": "ありがとうございます。",
+          "zh": "谢谢您。",
+          "zh_source": "ai",
+          "reading": "ありがとうございます。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson31-d3",
+      "page": 86,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "朝ご飯は毎日きちんと食べますか。",
+          "zh": "你每天都好好吃早饭吗？",
+          "zh_source": "ai",
+          "reading": "あさごはんはまいにちきちんとたべますか。",
+          "ruby": [
+            {
+              "base": "朝",
+              "reading": "あさ"
+            },
+            {
+              "base": "飯",
+              "reading": "はん"
+            },
+            {
+              "base": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ。でも，たまに食べないことがあります。",
+          "zh": "是的。不过，偶尔也有不吃的时候。",
+          "zh_source": "ai",
+          "reading": "ええ。でも，たまにたべないことがあります。",
+          "ruby": [
+            {
+              "base": "食",
+              "reading": "た"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson31-d4",
+      "page": 86,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "あっ，雨ですよ。",
+          "zh": "啊，下雨了！",
+          "zh_source": "ai",
+          "reading": "あっ，あめですよ。",
+          "ruby": [
+            {
+              "base": "雨",
+              "reading": "あめ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "本当ですね。早く家に帰りましょう。",
+          "zh": "真的啊。咱们快回家吧。",
+          "zh_source": "ai",
+          "reading": "ほんとうですね。はやくいえにかえりましょう。",
+          "ruby": [
+            {
+              "base": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "base": "早",
+              "reading": "はや"
+            },
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson31-d5",
+      "page": 86,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "すみません，馬さんはどちらでしょうか。",
+          "zh": "请问，小马在哪儿？",
+          "zh_source": "ai",
+          "reading": "すみません，ばさんはどちらでしょうか。",
+          "ruby": [
+            {
+              "base": "馬",
+              "reading": "ば"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "馬さんはさっき出かけましたよ。",
+          "zh": "小马刚才出去了。",
+          "zh_source": "ai",
+          "reading": "ばさんはさっきでかけましたよ。",
+          "ruby": [
+            {
+              "base": "馬",
+              "reading": "ば"
+            },
+            {
+              "base": "出",
+              "reading": "で"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson31-d6",
+      "page": 91,
+      "title": "应用课文 散歩",
+      "lines": [
+        {
+          "speaker": "馬",
+          "jp": "ここを曲がると小さな公園があって，子供たちがよく卓球をしているんですよ。",
+          "zh": "从这儿拐过去有个小公园，孩子们经常在那里打乒乓球。",
+          "zh_source": "ai",
+          "reading": "ここをまがるとちいさなこうえんがあって，こどもたちがよくたっきゅうをしているんですよ。",
+          "ruby": [
+            {
+              "base": "曲",
+              "reading": "ま"
+            },
+            {
+              "base": "小",
+              "reading": "ちい"
+            },
+            {
+              "base": "公園",
+              "reading": "こうえん"
+            },
+            {
+              "base": "子供",
+              "reading": "こども"
+            },
+            {
+              "base": "卓球",
+              "reading": "たっきゅう"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "卓球ですか？　公園で？",
+          "zh": "打乒乓球？在公园里？",
+          "zh_source": "ai",
+          "reading": "たっきゅうですか？　こうえんで？",
+          "ruby": [
+            {
+              "base": "卓球",
+              "reading": "たっきゅう"
+            },
+            {
+              "base": "公園",
+              "reading": "こうえん"
+            }
+          ]
+        },
+        {
+          "speaker": "馬",
+          "jp": "そうです。その公園にはコンクリートでできた卓球台があるんです。",
+          "zh": "是啊。那个公园里有混凝土做的乒乓球台。",
+          "zh_source": "ai",
+          "reading": "そうです。そのこうえんにはコンクリートでできたたっきゅうだいがあるんです。",
+          "ruby": [
+            {
+              "base": "公園",
+              "reading": "こうえん"
+            },
+            {
+              "base": "卓球台",
+              "reading": "たっきゅうだい"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "コンクリートの卓球台？　へえ，おもしろいですね。",
+          "zh": "混凝土做的乒乓球台？哎呀，真有意思。",
+          "zh_source": "ai",
+          "reading": "コンクリートのたっきゅうだい？　へえ，おもしろいですね。",
+          "ruby": [
+            {
+              "base": "卓球台",
+              "reading": "たっきゅうだい"
+            }
+          ]
+        },
+        {
+          "speaker": "馬",
+          "jp": "ええ，卓球をしたい時にいつでもできるんです。たまに公園のそばを通ることがあるんですが，必ずだれかがやっていますね。",
+          "zh": "是啊，想打乒乓球的时候随时都可以打。我偶尔从公园旁边经过，每次都能看到有人在打。",
+          "zh_source": "ai",
+          "reading": "ええ，たっきゅうをしたいときにいつでもできるんです。たまにこうえんのそばをとおることがあるんですが，かならずだれかがやっていますね。",
+          "ruby": [
+            {
+              "base": "卓球",
+              "reading": "たっきゅう"
+            },
+            {
+              "base": "時",
+              "reading": "とき"
+            },
+            {
+              "base": "公園",
+              "reading": "こうえん"
+            },
+            {
+              "base": "通",
+              "reading": "とお"
+            },
+            {
+              "base": "必",
+              "reading": "かなら"
+            }
+          ]
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson31-d7",
+      "page": 91,
+      "title": "应用课文 散歩",
+      "lines": [
+        {
+          "speaker": "馬",
+          "jp": "ここから300メートルほど行くと，スポーツセンターがあります。",
+          "zh": "从这儿走大约三百米，就有一个体育中心。",
+          "zh_source": "ai",
+          "reading": "ここからさんびゃくメートルほどいくと，スポーツセンターがあります。",
+          "ruby": [
+            {
+              "base": "300",
+              "reading": "さんびゃく"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "スポーツセンター？　だれでも自由に利用することができるんでしょうか。",
+          "zh": "体育中心？谁都可以自由使用吗？",
+          "zh_source": "ai",
+          "reading": "スポーツセンター？　だれでもじゆうにりようすることができるんでしょうか。",
+          "ruby": [
+            {
+              "base": "自由",
+              "reading": "じゆう"
+            },
+            {
+              "base": "利用",
+              "reading": "りよう"
+            }
+          ]
+        },
+        {
+          "speaker": "馬",
+          "jp": "ええ，だれでも利用することができます。ただし，有料ですが。",
+          "zh": "是的，谁都可以使用。不过，是收费的。",
+          "zh_source": "ai",
+          "reading": "ええ，だれでもりようすることができます。ただし，ゆうりょうですが。",
+          "ruby": [
+            {
+              "base": "利用",
+              "reading": "りよう"
+            },
+            {
+              "base": "有料",
+              "reading": "ゆうりょう"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "馬さんもよく利用するんですか。",
+          "zh": "小马，你也常去吗？",
+          "zh_source": "ai",
+          "reading": "ばさんもよくりようするんですか。",
+          "ruby": [
+            {
+              "base": "馬",
+              "reading": "ば"
+            },
+            {
+              "base": "利用",
+              "reading": "りよう"
+            }
+          ]
+        },
+        {
+          "speaker": "馬",
+          "jp": "たまにプールで泳ぐことがあります。でも，会員じゃないと夜8時以降は利用することができないんです。だから会員になろうと思っているんです。",
+          "zh": "我偶尔会去游泳池游泳。不过，不是会员的话，晚上八点以后就不能用了。所以我打算成为会员。",
+          "zh_source": "ai",
+          "reading": "たまにプールでおよぐことがあります。でも，かいいんじゃないとよるはちじいこうはりようすることができないんです。だからかいいんになろうとおもっているんです。",
+          "ruby": [
+            {
+              "base": "泳",
+              "reading": "およ"
+            },
+            {
+              "base": "会員",
+              "reading": "かいいん"
+            },
+            {
+              "base": "夜",
+              "reading": "よる"
+            },
+            {
+              "base": "8",
+              "reading": "はち"
+            },
+            {
+              "base": "時",
+              "reading": "じ"
+            },
+            {
+              "base": "以降",
+              "reading": "いこう"
+            },
+            {
+              "base": "利用",
+              "reading": "りよう"
+            },
+            {
+              "base": "会員",
+              "reading": "かいいん"
+            },
+            {
+              "base": "思",
+              "reading": "おも"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "会員になると，何かほかにも特典があるんですか。",
+          "zh": "成为会员后，还有什么其他优惠吗？",
+          "zh_source": "ai",
+          "reading": "かいいんになると，なにかほかにもとくてんがあるんですか。",
+          "ruby": [
+            {
+              "base": "会員",
+              "reading": "かいいん"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "特典",
+              "reading": "とくてん"
+            }
+          ]
+        },
+        {
+          "speaker": "馬",
+          "jp": "会員の家族も安く利用することができるんです。",
+          "zh": "会员的家属也能享受优惠价。",
+          "zh_source": "ai",
+          "reading": "かいいんのかぞくもやすくりようすることができるんです。",
+          "ruby": [
+            {
+              "base": "会員",
+              "reading": "かいいん"
+            },
+            {
+              "base": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "base": "安",
+              "reading": "やす"
+            },
+            {
+              "base": "利用",
+              "reading": "りよう"
+            }
+          ]
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": "lesson31-d8",
+      "page": 91,
+      "title": "应用课文 散歩",
+      "lines": [
+        {
+          "speaker": "森",
+          "jp": "今何時でしょうか。",
+          "zh": "现在几点了？",
+          "zh_source": "ai",
+          "reading": "いまなんじでしょうか。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "何時",
+              "reading": "なんじ"
+            }
+          ]
+        },
+        {
+          "speaker": "馬",
+          "jp": "もうすぐ1時15分になります。",
+          "zh": "快一点十五分了。",
+          "zh_source": "ai",
+          "reading": "もうすぐいちじじゅうごふんになります。",
+          "ruby": [
+            {
+              "base": "1",
+              "reading": "いち"
+            },
+            {
+              "base": "時",
+              "reading": "じ"
+            },
+            {
+              "base": "15",
+              "reading": "じゅうご"
+            },
+            {
+              "base": "分",
+              "reading": "ふん"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "じゃあ，早く帰らないと，午後の会議が始まりますね。",
+          "zh": "那咱们得赶紧回去了，下午的会就要开始了。",
+          "zh_source": "ai",
+          "reading": "じゃあ，はやくかえらないと，ごごのかいぎがはじまりますね。",
+          "ruby": [
+            {
+              "base": "早",
+              "reading": "はや"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            },
+            {
+              "base": "午後",
+              "reading": "ごご"
+            },
+            {
+              "base": "会議",
+              "reading": "かいぎ"
+            },
+            {
+              "base": "始",
+              "reading": "はじ"
+            }
+          ]
+        }
+      ],
+      "part": 3
+    }
+  ],
+  "words": [
+    {
+      "page": 88,
+      "word": "性格",
+      "reading": "せいかく",
+      "pos": null,
+      "meaning": "性格",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "明るい",
+      "reading": "あかるい",
+      "pos": null,
+      "meaning": "开朗",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "暗い",
+      "reading": "くらい",
+      "pos": null,
+      "meaning": "阴沉，不开朗",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "優しい",
+      "reading": "やさしい",
+      "pos": null,
+      "meaning": "和蔼",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "おとなしい",
+      "reading": "おとなしい",
+      "pos": null,
+      "meaning": "老实，温顺",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "冷たい",
+      "reading": "つめたい",
+      "pos": null,
+      "meaning": "冷淡",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "厳しい",
+      "reading": "きびしい",
+      "pos": null,
+      "meaning": "严厉",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "活発",
+      "reading": "かっぱつ",
+      "pos": null,
+      "meaning": "活泼",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "誠実",
+      "reading": "せいじつ",
+      "pos": null,
+      "meaning": "诚实",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "わがまま",
+      "reading": "わがまま",
+      "pos": null,
+      "meaning": "任性",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "まじめ",
+      "reading": "まじめ",
+      "pos": null,
+      "meaning": "认真",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "不まじめ",
+      "reading": "ふまじめ",
+      "pos": null,
+      "meaning": "不认真",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "頑固",
+      "reading": "がんこ",
+      "pos": null,
+      "meaning": "顽固",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "素直",
+      "reading": "すなお",
+      "pos": null,
+      "meaning": "率直",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "意地悪",
+      "reading": "いじわる",
+      "pos": null,
+      "meaning": "使坏，心地坏",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "（気が）強い",
+      "reading": "（きが）つよい",
+      "pos": null,
+      "meaning": "刚强",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "（気が）弱い",
+      "reading": "（きが）よわい",
+      "pos": null,
+      "meaning": "软弱",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "（気が）長い",
+      "reading": "（きが）ながい",
+      "pos": null,
+      "meaning": "慢性子",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "（気が）短い",
+      "reading": "（きが）みじかい",
+      "pos": null,
+      "meaning": "急脾气",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "気持ち",
+      "reading": "きもち",
+      "pos": null,
+      "meaning": "心情",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "うれしい",
+      "reading": "うれしい",
+      "pos": null,
+      "meaning": "高兴",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "楽しい",
+      "reading": "たのしい",
+      "pos": null,
+      "meaning": "愉快，快乐",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "寂しい",
+      "reading": "さびしい",
+      "pos": null,
+      "meaning": "寂寞",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "悲しい",
+      "reading": "かなしい",
+      "pos": null,
+      "meaning": "悲哀",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "おもしろい",
+      "reading": "おもしろい",
+      "pos": null,
+      "meaning": "有趣",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "うらやましい",
+      "reading": "うらやましい",
+      "pos": null,
+      "meaning": "羡慕",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "恥ずかしい",
+      "reading": "はずかしい",
+      "pos": null,
+      "meaning": "害羞",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "怖い",
+      "reading": "こわい",
+      "pos": null,
+      "meaning": "害怕",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "つまらない",
+      "reading": "つまらない",
+      "pos": null,
+      "meaning": "无聊",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "懐かしい",
+      "reading": "なつかしい",
+      "pos": null,
+      "meaning": "怀念",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "恐ろしい",
+      "reading": "おそろしい",
+      "pos": null,
+      "meaning": "恐怖",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "困ります",
+      "reading": "こまります",
+      "pos": null,
+      "meaning": "为难",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "びっくりします",
+      "reading": "びっくりします",
+      "pos": null,
+      "meaning": "吃惊",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "がっかりします",
+      "reading": "がっかりします",
+      "pos": null,
+      "meaning": "失望",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "うっとりします",
+      "reading": "うっとりします",
+      "pos": null,
+      "meaning": "发呆，出神",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "いらいらします",
+      "reading": "いらいらします",
+      "pos": null,
+      "meaning": "急躁不安",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "どきどきします",
+      "reading": "どきどきします",
+      "pos": null,
+      "meaning": "忐忑不安",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "わくわくします",
+      "reading": "わくわくします",
+      "pos": null,
+      "meaning": "兴奋得心里扑通扑通地跳",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 88,
+      "word": "はらはらします",
+      "reading": "はらはらします",
+      "pos": null,
+      "meaning": "捏一把汗",
+      "category": "表示性格和情绪的词"
+    },
+    {
+      "page": 90,
+      "word": "うまく",
+      "reading": "うまく",
+      "pos": null,
+      "meaning": "高明地，很好地",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "おいしく",
+      "reading": "おいしく",
+      "pos": null,
+      "meaning": "美味地",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "早く",
+      "reading": "はやく",
+      "pos": null,
+      "meaning": "早早地",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "遅く",
+      "reading": "おそく",
+      "pos": null,
+      "meaning": "晚，慢",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "長く",
+      "reading": "ながく",
+      "pos": null,
+      "meaning": "长",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "短く",
+      "reading": "みじかく",
+      "pos": null,
+      "meaning": "短",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "大きく",
+      "reading": "おおきく",
+      "pos": null,
+      "meaning": "大",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "小さく",
+      "reading": "ちいさく",
+      "pos": null,
+      "meaning": "小",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "高く",
+      "reading": "たかく",
+      "pos": null,
+      "meaning": "高",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "楽しく",
+      "reading": "たのしく",
+      "pos": null,
+      "meaning": "愉快地",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "上手に",
+      "reading": "じょうずに",
+      "pos": null,
+      "meaning": "擅长地",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "静かに",
+      "reading": "しずかに",
+      "pos": null,
+      "meaning": "安静地",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "簡単に",
+      "reading": "かんたんに",
+      "pos": null,
+      "meaning": "简单地",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "元気に",
+      "reading": "げんきに",
+      "pos": null,
+      "meaning": "精神地",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "きれいに",
+      "reading": "きれいに",
+      "pos": null,
+      "meaning": "干净地，漂亮地",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 90,
+      "word": "にぎやかに",
+      "reading": "にぎやかに",
+      "pos": null,
+      "meaning": "热闹地",
+      "category": "形容词的副词性用法"
+    },
+    {
+      "page": 95,
+      "word": "ボタン",
+      "reading": "ボタン",
+      "pos": "名",
+      "meaning": "按钮；纽扣",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "ブローチ",
+      "reading": "ブローチ",
+      "pos": "名",
+      "meaning": "胸针",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "カーテン",
+      "reading": "カーテン",
+      "pos": "名",
+      "meaning": "窗帘，帘子",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "コンクリート",
+      "reading": "コンクリート",
+      "pos": "名",
+      "meaning": "混凝土，水泥",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "プラスチック",
+      "reading": "プラスチック",
+      "pos": "名",
+      "meaning": "塑胶，塑料",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "ひすい",
+      "reading": "ひすい",
+      "pos": "名",
+      "meaning": "翡翠",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "サービスセンター",
+      "reading": "サービスセンター",
+      "pos": "名",
+      "meaning": "维修服务中心",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "会員",
+      "reading": "かいいん",
+      "pos": "名",
+      "meaning": "会员",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "特典",
+      "reading": "とくてん",
+      "pos": "名",
+      "meaning": "优惠",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "お手洗い",
+      "reading": "おてあらい",
+      "pos": "名",
+      "meaning": "洗手间，厕所",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "階段",
+      "reading": "かいだん",
+      "pos": "名",
+      "meaning": "楼梯，台阶",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "以降",
+      "reading": "いこう",
+      "pos": "名",
+      "meaning": "以后",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "そば",
+      "reading": "そば",
+      "pos": "名",
+      "meaning": "旁边",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "卓球台",
+      "reading": "たっきゅうだい",
+      "pos": "名",
+      "meaning": "乒乓球台",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "サイズ",
+      "reading": "サイズ",
+      "pos": "名",
+      "meaning": "大小，尺寸",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "人間",
+      "reading": "にんげん",
+      "pos": "名",
+      "meaning": "人，人类",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "白鳥",
+      "reading": "はくちょう",
+      "pos": "名",
+      "meaning": "天鹅",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "電源",
+      "reading": "でんげん",
+      "pos": "名",
+      "meaning": "电源",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "スイカ",
+      "reading": "スイカ",
+      "pos": "名",
+      "meaning": "西瓜",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "押します",
+      "reading": "おします",
+      "pos": "动1",
+      "meaning": "按，推，挤",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "つきます",
+      "reading": "つきます",
+      "pos": "动1",
+      "meaning": "灯亮，灯开",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "下がります",
+      "reading": "さがります",
+      "pos": "动1",
+      "meaning": "下降，降低",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "怒ります",
+      "reading": "おこります",
+      "pos": "动1",
+      "meaning": "生气",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "回します",
+      "reading": "まわします",
+      "pos": "动1",
+      "meaning": "转，传送，传递",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "動きます",
+      "reading": "うごきます",
+      "pos": "动1",
+      "meaning": "运转，转动",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "生きます",
+      "reading": "いきます",
+      "pos": "动2",
+      "meaning": "活，生存",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "下ります",
+      "reading": "おります",
+      "pos": "动2",
+      "meaning": "下，下来",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "まとめます",
+      "reading": "まとめます",
+      "pos": "动2",
+      "meaning": "总结，整理；汇集",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "フリーズします",
+      "reading": "フリーズします",
+      "pos": "动3",
+      "meaning": "死机",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "故障します",
+      "reading": "こしょうします",
+      "pos": "动3",
+      "meaning": "故障",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "美しい",
+      "reading": "うつくしい",
+      "pos": "形1",
+      "meaning": "美丽",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "うまい",
+      "reading": "うまい",
+      "pos": "形1",
+      "meaning": "高明，好吃，可口",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "詳しい",
+      "reading": "くわしい",
+      "pos": "形1",
+      "meaning": "详细",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "自由",
+      "reading": "じゆう",
+      "pos": "形2",
+      "meaning": "随便，自由",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "丁寧",
+      "reading": "ていねい",
+      "pos": "形2",
+      "meaning": "精心，细心，恭敬",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "きちんと",
+      "reading": "きちんと",
+      "pos": "副",
+      "meaning": "好好地；正经地",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "ただし",
+      "reading": "ただし",
+      "pos": "连",
+      "meaning": "不过，只是",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "しかし",
+      "reading": "しかし",
+      "pos": "连",
+      "meaning": "可是，但是",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "気持ち悪い",
+      "reading": "きもちわるい",
+      "pos": null,
+      "meaning": "不舒服",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "～メートル",
+      "reading": "～メートル",
+      "pos": null,
+      "meaning": "～米",
+      "category": "生词表"
+    },
+    {
+      "page": 95,
+      "word": "～つ目",
+      "reading": "～つめ",
+      "pos": null,
+      "meaning": "第～个",
+      "category": "生词表"
+    }
+  ],
+  "readings": [
+    {
+      "page": 95,
+      "title": "健身俱乐部",
+      "text": "“スポーツセンター（体育中心）”是为开展各种体育活动建造的综合设施，汇集游泳池、体育馆、高尔夫练习场、网球场、运动场等各种体育设施。只要支付使用费，谁都可以利用。有的体育中心还兼备住宿、餐厅、会议厅等设施，也可以作为培训、开会的场所。\n在事务工作较多、容易缺乏运动的工薪族中间，“フィットネスクラブ（健身俱乐部）”非常受欢迎。大多有健身房、体操房、游泳池等。在健身房用训练器械增加肌肉，在体操房做一些体操和瑜伽训练等，而在游泳池是通过游泳或走步训练增强体力，以保持身体健康。由于随时有健身教练，因此可以提供适合个人情况的增强体力、保持健康的训练和指导。\n健身俱乐部又称“スポーツクラブ（体育俱乐部）”“スポーツジム（体育健身俱乐部）”。会员制是其特色。入会费和月费是需要的，但原则上无论利用几次都无需另外付费。除了每天都能利用的会员以外，也有限时制的会员，如只能在节假日以外利用的、只限上午利用的、从中午到傍晚利用的以及只限晚间利用的等等，这些会员的会费比较便宜。尽管也有个人经营的健身俱乐部，但绝大多数为大企业所经营。"
+    }
+  ],
+  "grammar_ids": [
+    "to-conditional",
+    "koto-ga-arimasu-occasional",
+    "adjective-adverbial-use",
+    "deshou-ka-polite-question"
+  ],
+  "expression_ids": [
+    "kichinto",
+    "takkyuu-kouen-de",
+    "de-dekita",
+    "hodo-and-gurai",
+    "tadashi"
+  ]
+}

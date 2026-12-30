@@ -1,0 +1,1074 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语初级下册（第二版）",
+    "lesson": "第33课 電車が急に止まりました",
+    "pdf_pages": [
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      121
+    ],
+    "generated_at": "2026-12-30"
+  },
+  "dialogues": [
+    {
+      "id": "lesson33-d1",
+      "page": 112,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "電車が急に止まりました。",
+          "zh": "电车突然停了下来。",
+          "zh_source": "ai",
+          "reading": "でんしゃがきゅうにとまりました。",
+          "ruby": [
+            {
+              "base": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "base": "急",
+              "reading": "きゅう"
+            },
+            {
+              "base": "止",
+              "reading": "と"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "部屋の電気が消えています。",
+          "zh": "房间里的灯关着。",
+          "zh_source": "ai",
+          "reading": "へやのでんきがきえています。",
+          "ruby": [
+            {
+              "base": "部屋",
+              "reading": "へや"
+            },
+            {
+              "base": "電気",
+              "reading": "でんき"
+            },
+            {
+              "base": "消",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "森さんはボーナスを全部使ってしまいました。",
+          "zh": "森先生把奖金全花光了。",
+          "zh_source": "ai",
+          "reading": "もりさんはボーナスをぜんぶつかってしまいました。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "全部",
+              "reading": "ぜんぶ"
+            },
+            {
+              "base": "使",
+              "reading": "つか"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "このケーキはとてもおいしそうです。",
+          "zh": "这块蛋糕看起来很好吃。",
+          "zh_source": "ai",
+          "reading": "このケーキはとてもおいしそうです。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson33-d2",
+      "page": 112,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "あなたが窓を開けたんですか。",
+          "zh": "是你打开窗户的吗？",
+          "zh_source": "ai",
+          "reading": "あなたがまどをあけたんですか。",
+          "ruby": [
+            {
+              "base": "窓",
+              "reading": "まど"
+            },
+            {
+              "base": "開",
+              "reading": "あ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ，風で開いたんです。",
+          "zh": "不，是风吹开的。",
+          "zh_source": "ai",
+          "reading": "いいえ，かぜであいたんです。",
+          "ruby": [
+            {
+              "base": "風",
+              "reading": "かぜ"
+            },
+            {
+              "base": "開",
+              "reading": "あ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson33-d3",
+      "page": 112,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "はさみはどこですか。",
+          "zh": "剪刀在哪儿？",
+          "zh_source": "ai",
+          "reading": "はさみはどこですか。",
+          "ruby": []
+        },
+        {
+          "speaker": "乙",
+          "jp": "引き出しに入っていますよ。",
+          "zh": "在抽屉里呢。",
+          "zh_source": "ai",
+          "reading": "ひきだしにはいっていますよ。",
+          "ruby": [
+            {
+              "base": "引",
+              "reading": "ひ"
+            },
+            {
+              "base": "出",
+              "reading": "だ"
+            },
+            {
+              "base": "入",
+              "reading": "はい"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson33-d4",
+      "page": 112,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "おじいさんにもらった腕時計が壊れてしまいました。",
+          "zh": "爷爷送我的手表坏了。",
+          "zh_source": "ai",
+          "reading": "おじいさんにもらったうでどけいがこわれてしまいました。",
+          "ruby": [
+            {
+              "base": "腕時計",
+              "reading": "うでどけい"
+            },
+            {
+              "base": "壊",
+              "reading": "こわ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "それは残念ですね。",
+          "zh": "那真可惜啊。",
+          "zh_source": "ai",
+          "reading": "それはざんねんですね。",
+          "ruby": [
+            {
+              "base": "残念",
+              "reading": "ざんねん"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson33-d5",
+      "page": 112,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "雨が降りそうですね。",
+          "zh": "看起来要下雨了呢。",
+          "zh_source": "ai",
+          "reading": "あめがふりそうですね。",
+          "ruby": [
+            {
+              "base": "雨",
+              "reading": "あめ"
+            },
+            {
+              "base": "降",
+              "reading": "ふ"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "じゃあ，明日の運動会は中止かもしれませんね。",
+          "zh": "那么，明天的运动会可能要取消了。",
+          "zh_source": "ai",
+          "reading": "じゃあ，あしたのうんどうかいはちゅうしかもしれませんね。",
+          "ruby": [
+            {
+              "base": "明日",
+              "reading": "あした"
+            },
+            {
+              "base": "運動会",
+              "reading": "うんどうかい"
+            },
+            {
+              "base": "中止",
+              "reading": "ちゅうし"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson33-d6",
+      "page": 117,
+      "title": "应用课文 再会",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "ちょっと早く着いてしまったけど，森さんたちはもう来ているかしら。",
+          "zh": "我到得早了点儿，不知道森先生他们来了没有。",
+          "zh_source": "ai",
+          "reading": "ちょっとはやくついてしまったけど，もりさんたちはもうきているかしら。",
+          "ruby": [
+            {
+              "base": "早",
+              "reading": "はや"
+            },
+            {
+              "base": "着",
+              "reading": "つ"
+            },
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "それにしても，大勢並んでいるわね。",
+          "zh": "不过，排队的人还真多啊。",
+          "zh_source": "ai",
+          "reading": "それにしても，おおぜいならんでいるわね。",
+          "ruby": [
+            {
+              "base": "大勢",
+              "reading": "おおぜい"
+            },
+            {
+              "base": "並",
+              "reading": "なら"
+            }
+          ]
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson33-d7",
+      "page": 117,
+      "title": "应用课文 再会",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "李さん！",
+          "zh": "小李！",
+          "zh_source": "ai",
+          "reading": "りさん！",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "小野さん，お久しぶりです。",
+          "zh": "小野小姐，好久不见。",
+          "zh_source": "ai",
+          "reading": "おのさん，おひさしぶりです。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "久",
+              "reading": "ひさ"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "本当にお久しぶり。お元気そうですね。",
+          "zh": "真是好久不见了。你看起来气色不错啊。",
+          "zh_source": "ai",
+          "reading": "ほんとうにおひさしぶり。おげんきそうですね。",
+          "ruby": [
+            {
+              "base": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "base": "久",
+              "reading": "ひさ"
+            },
+            {
+              "base": "元気",
+              "reading": "げんき"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ええ，小野さんも。",
+          "zh": "是啊，小野小姐你也是。",
+          "zh_source": "ai",
+          "reading": "ええ，おのさんも。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            }
+          ]
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": "lesson33-d8",
+      "page": 117,
+      "title": "应用课文 再会",
+      "lines": [
+        {
+          "speaker": "森",
+          "jp": "すみません，小野さん。遅刻してしまいました。",
+          "zh": "对不起，小野小姐。我迟到了。",
+          "zh_source": "ai",
+          "reading": "すみません，おのさん。ちこくしてしまいました。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "遅刻",
+              "reading": "ちこく"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "相変わらずですね，森さん。でも，お元気そうで，何よりです。",
+          "zh": "森先生，你还是老样子啊。不过，看到你这么精神，真是太好了。",
+          "zh_source": "ai",
+          "reading": "あいかわらずですね，もりさん。でも，おげんきそうで，なによりです。",
+          "ruby": [
+            {
+              "base": "相",
+              "reading": "あい"
+            },
+            {
+              "base": "変",
+              "reading": "か"
+            },
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "元気",
+              "reading": "げんき"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            }
+          ]
+        }
+      ],
+      "part": 3
+    },
+    {
+      "id": "lesson33-d9",
+      "page": 117,
+      "title": "应用课文 再会",
+      "lines": [
+        {
+          "speaker": "森",
+          "jp": "小野さん，ずいぶん重そうなスーツケースですね。",
+          "zh": "小野小姐，这个旅行箱看起来挺重啊。",
+          "zh_source": "ai",
+          "reading": "おのさん，ずいぶんおもそうなスーツケースですね。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "重",
+              "reading": "おも"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "そうですか？服や小物が入っていますが，中はほとんど空ですよ。北京は初めてなので，お土産をたくさん買って，入れようと思っているんです。",
+          "zh": "是吗？虽然放了些衣服和小东西，但箱子里几乎是空的。我是第一次来北京，打算多买些特产装进去。",
+          "zh_source": "ai",
+          "reading": "そうですか？ふくやこものがはいっていますが，なかはほとんどからですよ。ペキンははじめてなので，おみやげをたくさんかって，いれようとおもっているんです。",
+          "ruby": [
+            {
+              "base": "服",
+              "reading": "ふく"
+            },
+            {
+              "base": "小物",
+              "reading": "こもの"
+            },
+            {
+              "base": "入",
+              "reading": "はい"
+            },
+            {
+              "base": "中",
+              "reading": "なか"
+            },
+            {
+              "base": "空",
+              "reading": "から"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "初",
+              "reading": "はじ"
+            },
+            {
+              "base": "土産",
+              "reading": "みやげ"
+            },
+            {
+              "base": "買",
+              "reading": "か"
+            },
+            {
+              "base": "入",
+              "reading": "い"
+            },
+            {
+              "base": "思",
+              "reading": "おも"
+            }
+          ]
+        }
+      ],
+      "part": 4
+    },
+    {
+      "id": "lesson33-d10",
+      "page": 117,
+      "title": "应用课文 再会",
+      "lines": [
+        {
+          "speaker": "森",
+          "jp": "あれっ，トランクが開いていないな。",
+          "zh": "咦，后备箱没打开啊。",
+          "zh_source": "ai",
+          "reading": "あれっ，トランクがあいていないな。",
+          "ruby": [
+            {
+              "base": "開",
+              "reading": "あ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "運転手さんに開けてもらいましょう。",
+          "zh": "请司机帮忙打开吧。",
+          "zh_source": "ai",
+          "reading": "うんてんしゅさんにあけてもらいましょう。",
+          "ruby": [
+            {
+              "base": "運転手",
+              "reading": "うんてんしゅ"
+            },
+            {
+              "base": "開",
+              "reading": "あ"
+            }
+          ]
+        }
+      ],
+      "part": 5
+    }
+  ],
+  "words": [
+    {
+      "page": 116,
+      "word": "ホテル",
+      "reading": "ホテル",
+      "pos": null,
+      "meaning": "宾馆",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "ロビー",
+      "reading": "ロビー",
+      "pos": null,
+      "meaning": "大厅",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "フロント",
+      "reading": "フロント",
+      "pos": null,
+      "meaning": "总服务台，前台",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "チェックイン",
+      "reading": "チェックイン",
+      "pos": null,
+      "meaning": "办理入住手续",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "チェックアウト",
+      "reading": "チェックアウト",
+      "pos": null,
+      "meaning": "办理退房手续",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "コンシェルジュ",
+      "reading": "コンシェルジュ",
+      "pos": null,
+      "meaning": "迎宾，门童",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "送迎バス",
+      "reading": "そうげいバス",
+      "pos": null,
+      "meaning": "接送专车",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "チップ",
+      "reading": "チップ",
+      "pos": null,
+      "meaning": "小费",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "シングルルーム",
+      "reading": "シングルルーム",
+      "pos": null,
+      "meaning": "单人房间",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "ツインルーム",
+      "reading": "ツインルーム",
+      "pos": null,
+      "meaning": "（单人床）双人房间",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "ダブルルーム",
+      "reading": "ダブルルーム",
+      "pos": null,
+      "meaning": "（双人床）双人房间",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "スイートルーム",
+      "reading": "スイートルーム",
+      "pos": null,
+      "meaning": "套间",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "ルームサービス",
+      "reading": "ルームサービス",
+      "pos": null,
+      "meaning": "送餐到房间的服务",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "モーニングコール",
+      "reading": "モーニングコール",
+      "pos": null,
+      "meaning": "叫醒服务",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "～号室",
+      "reading": "～ごうしつ",
+      "pos": null,
+      "meaning": "～号房",
+      "category": "宾馆"
+    },
+    {
+      "page": 116,
+      "word": "～泊",
+      "reading": "～はく",
+      "pos": null,
+      "meaning": "～宿",
+      "category": "宾馆"
+    },
+    {
+      "page": 121,
+      "word": "スーツケース",
+      "reading": "スーツケース",
+      "pos": "名",
+      "meaning": "旅行箱",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "トランク",
+      "reading": "トランク",
+      "pos": "名",
+      "meaning": "后备箱；手提箱，皮箱",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "スーツ",
+      "reading": "スーツ",
+      "pos": "名",
+      "meaning": "西服，女套装",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "ズボン",
+      "reading": "ズボン",
+      "pos": "名",
+      "meaning": "裤子",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "Tシャツ",
+      "reading": "ティーシャツ",
+      "pos": "名",
+      "meaning": "T恤衫",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "サンダル",
+      "reading": "サンダル",
+      "pos": "名",
+      "meaning": "凉鞋",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "帽子",
+      "reading": "ぼうし",
+      "pos": "名",
+      "meaning": "帽子",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "腕時計",
+      "reading": "うでどけい",
+      "pos": "名",
+      "meaning": "手表",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "小物",
+      "reading": "こもの",
+      "pos": "名",
+      "meaning": "小东西，细小的附件",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "運転手",
+      "reading": "うんてんしゅ",
+      "pos": "名",
+      "meaning": "司机",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "空",
+      "reading": "から",
+      "pos": "名",
+      "meaning": "空",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "運動会",
+      "reading": "うんどうかい",
+      "pos": "名",
+      "meaning": "运动会",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "チーム",
+      "reading": "チーム",
+      "pos": "名",
+      "meaning": "队，团体",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "最後",
+      "reading": "さいご",
+      "pos": "名",
+      "meaning": "最后",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "再会",
+      "reading": "さいかい",
+      "pos": "名",
+      "meaning": "重逢，再会",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "久しぶり",
+      "reading": "ひさしぶり",
+      "pos": "名",
+      "meaning": "好久不见",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "カキ",
+      "reading": "カキ",
+      "pos": "名",
+      "meaning": "柿子",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "清涼飲料水",
+      "reading": "せいりょういんりょうすい",
+      "pos": "名",
+      "meaning": "清凉饮料",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "閉まります",
+      "reading": "しまります",
+      "pos": "动1",
+      "meaning": "关闭，关",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "壊します",
+      "reading": "こわします",
+      "pos": "动1",
+      "meaning": "弄坏",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "割ります",
+      "reading": "わります",
+      "pos": "动1",
+      "meaning": "割开，打破，打坏",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "付きます",
+      "reading": "つきます",
+      "pos": "动1",
+      "meaning": "附带，附加",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "掛かります",
+      "reading": "かかります",
+      "pos": "动1",
+      "meaning": "挂，悬挂",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "汚します",
+      "reading": "よごします",
+      "pos": "动1",
+      "meaning": "弄脏",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "やみます",
+      "reading": "やみます",
+      "pos": "动1",
+      "meaning": "停，停息，停止",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "建ちます",
+      "reading": "たちます",
+      "pos": "动1",
+      "meaning": "盖，建",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "並びます",
+      "reading": "ならびます",
+      "pos": "动1",
+      "meaning": "排队，排，列队",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "着きます",
+      "reading": "つきます",
+      "pos": "动1",
+      "meaning": "到，到达",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "かぶります",
+      "reading": "かぶります",
+      "pos": "动1",
+      "meaning": "戴",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "はきます",
+      "reading": "はきます",
+      "pos": "动1",
+      "meaning": "穿（鞋、裤子）",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "飼います",
+      "reading": "かいます",
+      "pos": "动1",
+      "meaning": "饲养",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "消えます",
+      "reading": "きえます",
+      "pos": "动2",
+      "meaning": "熄灭，消失",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "掛けます",
+      "reading": "かけます",
+      "pos": "动2",
+      "meaning": "挂",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "落ちます",
+      "reading": "おちます",
+      "pos": "动2",
+      "meaning": "落下，掉",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "割れます",
+      "reading": "われます",
+      "pos": "动2",
+      "meaning": "裂开，破裂",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "建てます",
+      "reading": "たてます",
+      "pos": "动2",
+      "meaning": "盖，建造",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "負けます",
+      "reading": "まけます",
+      "pos": "动2",
+      "meaning": "输，败",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "汚れます",
+      "reading": "よごれます",
+      "pos": "动2",
+      "meaning": "脏",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "偉い",
+      "reading": "えらい",
+      "pos": "形1",
+      "meaning": "了不起，伟大",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "楽",
+      "reading": "らく",
+      "pos": "形2",
+      "meaning": "容易，简单；快乐，轻松",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "残念",
+      "reading": "ざんねん",
+      "pos": "形2",
+      "meaning": "可惜，遗憾",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "急に",
+      "reading": "きゅうに",
+      "pos": "副",
+      "meaning": "突然",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "全部",
+      "reading": "ぜんぶ",
+      "pos": "副",
+      "meaning": "全部",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "相変わらず",
+      "reading": "あいかわらず",
+      "pos": "副",
+      "meaning": "照旧，依然",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "うっかり",
+      "reading": "うっかり",
+      "pos": "副",
+      "meaning": "不留神，不注意",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "それにしても",
+      "reading": "それにしても",
+      "pos": "连",
+      "meaning": "即便那样，话虽如此",
+      "category": "生词表"
+    },
+    {
+      "page": 121,
+      "word": "お久しぶりです",
+      "reading": "おひさしぶりです",
+      "pos": null,
+      "meaning": "好久不见",
+      "category": "生词表"
+    }
+  ],
+  "readings": [
+    {
+      "page": 121,
+      "title": "乘飞机旅行",
+      "text": "乘坐飞机旅行时需要注意的是一种称做“エコノミークラス症候群（经济舱综合症）”的病。“经济舱”即是指飞机普通座席。由于长时间坐在狭小的座椅上，导致腿部产生静脉血栓，流到肺部发生阻塞，引起呼吸困难、心肺功能停止等症状，严重的有时还会刚下飞机就倒下。为了预防，需要补充足够的水分和腿部做适当的运动。\n有人说乘飞机旅行的乐趣之一是积攒“マイレージ（里程数）”。所谓“里程数”服务是航空公司给予反复乘坐该公司航班旅客的一种服务，即根据搭乘飞行距离的累计数，免费提供机票。比如成田到北京的飞行距离是1 313英里（1英里=1.609公里），坐一个往返积分英里数就应是2 626点。如果积攒了20 000点积分就可换取一张成田到北京之间的经济舱往返机票。"
+    }
+  ],
+  "grammar_ids": [
+    "intransitive-transitive-verb-pairs",
+    "jido-verb-teimasu-result-state",
+    "te-shimaimasu",
+    "sou-desu-appearance-inference"
+  ],
+  "expression_ids": [
+    "intransitive-transitive-verb-usage",
+    "kashira",
+    "sore-ni-shitemo",
+    "ohisashiburi-desu",
+    "aikawarazudesune",
+    "ogenkisoude-naniyoridesu"
+  ]
+}

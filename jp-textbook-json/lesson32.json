@@ -1,0 +1,1168 @@
+{
+  "meta": {
+    "textbook": "新版中日交流标准日本语初级下册（第二版）",
+    "lesson": "第32课 今度の日曜日に遊園地へ行くつもりです",
+    "pdf_pages": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      105
+    ],
+    "generated_at": "2026-12-30"
+  },
+  "dialogues": [
+    {
+      "id": "lesson32-d1",
+      "page": 96,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "今度の日曜日に遊園地へ行くつもりです。",
+          "zh": "我打算这个星期天去游乐园。",
+          "zh_source": "ai",
+          "reading": "こんどのにちようびにゆうえんちへいくつもりです。",
+          "ruby": [
+            {
+              "base": "今度",
+              "reading": "こんど"
+            },
+            {
+              "base": "日曜日",
+              "reading": "にちようび"
+            },
+            {
+              "base": "遊園地",
+              "reading": "ゆうえんち"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "明日，友達と映画を見に行くことにしました。",
+          "zh": "我决定明天和朋友去看电影。",
+          "zh_source": "ai",
+          "reading": "あした，ともだちとえいがをみにいくことにしました。",
+          "ruby": [
+            {
+              "base": "明日",
+              "reading": "あした"
+            },
+            {
+              "base": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "base": "映画",
+              "reading": "えいが"
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "来月から給料が上がることになりました。",
+          "zh": "从下个月起要涨工资了。",
+          "zh_source": "ai",
+          "reading": "らいげつからきゅうりょうがあがることになりました。",
+          "ruby": [
+            {
+              "base": "来月",
+              "reading": "らいげつ"
+            },
+            {
+              "base": "給料",
+              "reading": "きゅうりょう"
+            },
+            {
+              "base": "上",
+              "reading": "あ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "馬さんの息子さんは今年小学校に入学するそうです。",
+          "zh": "听说老马的儿子今年要上小学了。",
+          "zh_source": "ai",
+          "reading": "ばさんのむすこさんはことししょうがっこうににゅうがくするそうです。",
+          "ruby": [
+            {
+              "base": "馬",
+              "reading": "ば"
+            },
+            {
+              "base": "息子",
+              "reading": "むすこ"
+            },
+            {
+              "base": "今年",
+              "reading": "ことし"
+            },
+            {
+              "base": "小学校",
+              "reading": "しょうがっこう"
+            },
+            {
+              "base": "入学",
+              "reading": "にゅうがく"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson32-d2",
+      "page": 96,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "今度のボーナスで車を買うつもりです。",
+          "zh": "我打算用这次的奖金买辆车。",
+          "zh_source": "ai",
+          "reading": "こんどのボーナスでくるまをかうつもりです。",
+          "ruby": [
+            {
+              "base": "今度",
+              "reading": "こんど"
+            },
+            {
+              "base": "車",
+              "reading": "くるま"
+            },
+            {
+              "base": "買",
+              "reading": "か"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "へえ，いいですね。",
+          "zh": "哇，真不错啊。",
+          "zh_source": "ai",
+          "reading": "へえ，いいですね。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson32-d3",
+      "page": 96,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "広州へは列車で行くんですか。",
+          "zh": "去广州是坐火车去吗？",
+          "zh_source": "ai",
+          "reading": "こうしゅうへはれっしゃでいくんですか。",
+          "ruby": [
+            {
+              "base": "広州",
+              "reading": "こうしゅう"
+            },
+            {
+              "base": "列車",
+              "reading": "れっしゃ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ，飛行機で行くことにしました。",
+          "zh": "不，我决定坐飞机去。",
+          "zh_source": "ai",
+          "reading": "いいえ，ひこうきでいくことにしました。",
+          "ruby": [
+            {
+              "base": "飛行機",
+              "reading": "ひこうき"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson32-d4",
+      "page": 96,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "李さん，出張ですか。",
+          "zh": "小李，你要出差吗？",
+          "zh_source": "ai",
+          "reading": "りさん，しゅっちょうですか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "出張",
+              "reading": "しゅっちょう"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ，月曜から３日間，香港へ行くことになりました。",
+          "zh": "是的，安排我从星期一开始去香港三天。",
+          "zh_source": "ai",
+          "reading": "ええ，げつようからみっかかん，ホンコンへいくことになりました。",
+          "ruby": [
+            {
+              "base": "月曜",
+              "reading": "げつよう"
+            },
+            {
+              "base": "３日間",
+              "reading": "みっかかん"
+            },
+            {
+              "base": "香港",
+              "reading": "ホンコン"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson32-d5",
+      "page": 96,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "ニュースによると，今年の冬はインフルエンザが流行するそうです。",
+          "zh": "据新闻报道，今年冬天流感会流行。",
+          "zh_source": "ai",
+          "reading": "ニュースによると，ことしのふゆはインフルエンザがりゅうこうするそうです。",
+          "ruby": [
+            {
+              "base": "今年",
+              "reading": "ことし"
+            },
+            {
+              "base": "冬",
+              "reading": "ふゆ"
+            },
+            {
+              "base": "流行",
+              "reading": "りゅうこう"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "そうですか。気をつけましょうね。",
+          "zh": "是吗？咱们可得注意啊。",
+          "zh_source": "ai",
+          "reading": "そうですか。きをつけましょうね。",
+          "ruby": [
+            {
+              "base": "気",
+              "reading": "き"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson32-d6",
+      "page": 101,
+      "title": "应用课文 連休",
+      "lines": [
+        {
+          "speaker": "森",
+          "jp": "李さん，今度の連休の予定は？",
+          "zh": "小李，这次连休有什么安排？",
+          "zh_source": "ai",
+          "reading": "りさん，こんどのれんきゅうのよていは？",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "今度",
+              "reading": "こんど"
+            },
+            {
+              "base": "連休",
+              "reading": "れんきゅう"
+            },
+            {
+              "base": "予定",
+              "reading": "よてい"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "小野さんを北京のいろんな所へ案内するつもりです。",
+          "zh": "我打算带小野女士到北京各处逛逛。",
+          "zh_source": "ai",
+          "reading": "おのさんをペキンのいろんなところへあんないするつもりです。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "所",
+              "reading": "ところ"
+            },
+            {
+              "base": "案内",
+              "reading": "あんない"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "天気は大丈夫でしょうか。",
+          "zh": "天气会不会有问题呢？",
+          "zh_source": "ai",
+          "reading": "てんきはだいじょうぶでしょうか。",
+          "ruby": [
+            {
+              "base": "天気",
+              "reading": "てんき"
+            },
+            {
+              "base": "大丈夫",
+              "reading": "だいじょうぶ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "天気予報によると，連休中はずっと晴れだそうですよ。",
+          "zh": "据天气预报，连休期间一直都是晴天。",
+          "zh_source": "ai",
+          "reading": "てんきよほうによると，れんきゅうちゅうはずっとはれだそうですよ。",
+          "ruby": [
+            {
+              "base": "天気予報",
+              "reading": "てんきよほう"
+            },
+            {
+              "base": "連休中",
+              "reading": "れんきゅうちゅう"
+            },
+            {
+              "base": "晴",
+              "reading": "は"
+            }
+          ]
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson32-d7",
+      "page": 101,
+      "title": "应用课文 連休",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "小野さんは，友達の太田さんの家に行くそうです。わたしもいっしょに行くことになったんですが，森さんは？",
+          "zh": "听说小野女士要去朋友太田先生家。我也要一起去，森先生呢？",
+          "zh_source": "ai",
+          "reading": "おのさんは，ともだちのおおたさんのいえにいくそうです。わたしもいっしょにいくことになったんですが，もりさんは？",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "base": "太田",
+              "reading": "おおた"
+            },
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            },
+            {
+              "base": "森",
+              "reading": "もり"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ぼくにもメールがあって，いっしょにお邪魔することにしましたよ。",
+          "zh": "我也收到了邮件，决定一起去拜访。",
+          "zh_source": "ai",
+          "reading": "ぼくにもメールがあって，いっしょにおじゃますることにしましたよ。",
+          "ruby": [
+            {
+              "base": "邪魔",
+              "reading": "じゃま"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "小野さんのメールによると，太田さんの家で餃子パーティーをするそうです。だから，わたしにも手伝ってほしいって言っていました。",
+          "zh": "小野女士在邮件里说，要在太田先生家办饺子宴。所以她说希望我也帮忙。",
+          "zh_source": "ai",
+          "reading": "おのさんのメールによると，おおたさんのいえでギョーザパーティーをするそうです。だから，わたしにもてつだってほしいっていっていました。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "太田",
+              "reading": "おおた"
+            },
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "餃子",
+              "reading": "ギョーザ"
+            },
+            {
+              "base": "手伝",
+              "reading": "てつだ"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "餃子パーティー？　それはいいですね。",
+          "zh": "饺子宴？那太好了。",
+          "zh_source": "ai",
+          "reading": "ギョーザパーティー？　それはいいですね。",
+          "ruby": [
+            {
+              "base": "餃子",
+              "reading": "ギョーザ"
+            }
+          ]
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": "lesson32-d8",
+      "page": 101,
+      "title": "应用课文 連休",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "ところで，太田さんって，どんな人ですか。",
+          "zh": "对了，太田先生是个什么样的人？",
+          "zh_source": "ai",
+          "reading": "ところで，おおたさんって，どんなひとですか。",
+          "ruby": [
+            {
+              "base": "太田",
+              "reading": "おおた"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "北京に来てから一度会ったことがありますが，とても気さくな人ですよ。スポーツ用品の会社で，宣伝を担当しているそうです。",
+          "zh": "我来北京后见过他一次，他很随和。听说他在一家体育用品公司负责宣传。",
+          "zh_source": "ai",
+          "reading": "ペキンにきてからいちどあったことがありますが，とてもきさくなひとですよ。スポーツようひんのかいしゃで，せんでんをたんとうしているそうです。",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "来",
+              "reading": "き"
+            },
+            {
+              "base": "一度",
+              "reading": "いちど"
+            },
+            {
+              "base": "会",
+              "reading": "あ"
+            },
+            {
+              "base": "気",
+              "reading": "き"
+            },
+            {
+              "base": "人",
+              "reading": "ひと"
+            },
+            {
+              "base": "用品",
+              "reading": "ようひん"
+            },
+            {
+              "base": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "base": "宣伝",
+              "reading": "せんでん"
+            },
+            {
+              "base": "担当",
+              "reading": "たんとう"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "じゃあ，これからいっしょに仕事をすることになるかもしれませんね。",
+          "zh": "那么，以后说不定会一起工作呢。",
+          "zh_source": "ai",
+          "reading": "じゃあ，これからいっしょにしごとをすることになるかもしれませんね。",
+          "ruby": [
+            {
+              "base": "仕事",
+              "reading": "しごと"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ええ。だから，できるだけ連絡を取ろうと思っています。",
+          "zh": "是啊。所以我想尽量多跟他联系。",
+          "zh_source": "ai",
+          "reading": "ええ。だから，できるだけれんらくをとろうとおもっています。",
+          "ruby": [
+            {
+              "base": "連絡",
+              "reading": "れんらく"
+            },
+            {
+              "base": "取",
+              "reading": "と"
+            },
+            {
+              "base": "思",
+              "reading": "おも"
+            }
+          ]
+        }
+      ],
+      "part": 3
+    }
+  ],
+  "words": [
+    {
+      "page": 98,
+      "word": "m",
+      "reading": "メートル",
+      "pos": null,
+      "meaning": "米",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "km",
+      "reading": "キロメートル／キロ",
+      "pos": null,
+      "meaning": "千米，公里",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "cm",
+      "reading": "センチメートル／センチ",
+      "pos": null,
+      "meaning": "厘米，公分",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "mm",
+      "reading": "ミリメートル／ミリ",
+      "pos": null,
+      "meaning": "毫米",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "g",
+      "reading": "グラム",
+      "pos": null,
+      "meaning": "克",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "kg",
+      "reading": "キログラム／キロ",
+      "pos": null,
+      "meaning": "千克，公斤",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "t",
+      "reading": "トン",
+      "pos": null,
+      "meaning": "吨",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "mg",
+      "reading": "ミリグラム",
+      "pos": null,
+      "meaning": "毫克",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "l",
+      "reading": "リットル",
+      "pos": null,
+      "meaning": "升",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "dl",
+      "reading": "デシリットル",
+      "pos": null,
+      "meaning": "分升",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "ml",
+      "reading": "ミリリットル",
+      "pos": null,
+      "meaning": "毫升",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "cc",
+      "reading": "シーシー",
+      "pos": null,
+      "meaning": "毫升",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "m²",
+      "reading": "へいほうメートル",
+      "pos": null,
+      "meaning": "平方米",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "km²",
+      "reading": "へいほうキロメートル",
+      "pos": null,
+      "meaning": "平方千米",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "m³",
+      "reading": "りっぽうメートル",
+      "pos": null,
+      "meaning": "立方米",
+      "category": "表示单位的词"
+    },
+    {
+      "page": 98,
+      "word": "都道府県",
+      "reading": "とどうふけん",
+      "pos": null,
+      "meaning": "都道府县",
+      "category": "行政、居住区划用语"
+    },
+    {
+      "page": 98,
+      "word": "市町村",
+      "reading": "しちょうそん",
+      "pos": null,
+      "meaning": "市町村",
+      "category": "行政、居住区划用语"
+    },
+    {
+      "page": 98,
+      "word": "県",
+      "reading": "けん",
+      "pos": null,
+      "meaning": "县",
+      "category": "行政、居住区划用语"
+    },
+    {
+      "page": 98,
+      "word": "郡",
+      "reading": "ぐん",
+      "pos": null,
+      "meaning": "郡",
+      "category": "行政、居住区划用语"
+    },
+    {
+      "page": 98,
+      "word": "市",
+      "reading": "し",
+      "pos": null,
+      "meaning": "市",
+      "category": "行政、居住区划用语"
+    },
+    {
+      "page": 98,
+      "word": "区",
+      "reading": "く",
+      "pos": null,
+      "meaning": "区",
+      "category": "行政、居住区划用语"
+    },
+    {
+      "page": 98,
+      "word": "～町",
+      "reading": "ちょう",
+      "pos": null,
+      "meaning": "町〔日本市以下，村以上的行政区划〕",
+      "category": "行政、居住区划用语"
+    },
+    {
+      "page": 98,
+      "word": "～丁目",
+      "reading": "ちょうめ",
+      "pos": null,
+      "meaning": "巷，条〔“町”内的街道，巷子〕",
+      "category": "行政、居住区划用语"
+    },
+    {
+      "page": 98,
+      "word": "～番地",
+      "reading": "ばんち",
+      "pos": null,
+      "meaning": "门牌",
+      "category": "行政、居住区划用语"
+    },
+    {
+      "page": 98,
+      "word": "～号",
+      "reading": "ごう",
+      "pos": null,
+      "meaning": "门牌号",
+      "category": "行政、居住区划用语"
+    },
+    {
+      "page": 105,
+      "word": "列車",
+      "reading": "れっしゃ",
+      "pos": "名",
+      "meaning": "火车，列车",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "高速バス",
+      "reading": "こうそくバス",
+      "pos": "名",
+      "meaning": "高速公共汽车",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "出発時刻",
+      "reading": "しゅっぱつじこく",
+      "pos": "名",
+      "meaning": "出发时间",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "旅行予定",
+      "reading": "りょこうよてい",
+      "pos": "名",
+      "meaning": "旅行计划",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "天気予報",
+      "reading": "てんきよほう",
+      "pos": "名",
+      "meaning": "天气预报",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "台風",
+      "reading": "たいふう",
+      "pos": "名",
+      "meaning": "台风",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "うわさ",
+      "reading": "うわさ",
+      "pos": "名",
+      "meaning": "传说，风言风语",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "宣伝",
+      "reading": "せんでん",
+      "pos": "名",
+      "meaning": "宣传",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "番組",
+      "reading": "ばんぐみ",
+      "pos": "名",
+      "meaning": "节目",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "新型",
+      "reading": "しんがた",
+      "pos": "名",
+      "meaning": "新型",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "ボーナス",
+      "reading": "ボーナス",
+      "pos": "名",
+      "meaning": "奖金",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "ラーメン",
+      "reading": "ラーメン",
+      "pos": "名",
+      "meaning": "面条",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "牛乳",
+      "reading": "ぎゅうにゅう",
+      "pos": "名",
+      "meaning": "牛奶",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "餃子パーティー",
+      "reading": "ギョーザパーティー",
+      "pos": "名",
+      "meaning": "饺子宴",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "正月休み",
+      "reading": "しょうがつやすみ",
+      "pos": "名",
+      "meaning": "新年假日",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "スポーツ用品",
+      "reading": "スポーツようひん",
+      "pos": "名",
+      "meaning": "体育用品",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "インフルエンザ",
+      "reading": "インフルエンザ",
+      "pos": "名",
+      "meaning": "流感，流行性感冒",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "支店",
+      "reading": "してん",
+      "pos": "名",
+      "meaning": "分店，分公司",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "小学校",
+      "reading": "しょうがっこう",
+      "pos": "名",
+      "meaning": "小学",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "遊園地",
+      "reading": "ゆうえんち",
+      "pos": "名",
+      "meaning": "游乐园",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "首相",
+      "reading": "しゅしょう",
+      "pos": "名",
+      "meaning": "首相",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "歴史",
+      "reading": "れきし",
+      "pos": "名",
+      "meaning": "历史",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "彼女",
+      "reading": "かのじょ",
+      "pos": "代",
+      "meaning": "她",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "行います",
+      "reading": "おこないます",
+      "pos": "动1",
+      "meaning": "开，举行",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "上がります",
+      "reading": "あがります",
+      "pos": "动1",
+      "meaning": "提高，涨",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "乗り換えます",
+      "reading": "のりかえます",
+      "pos": "动2",
+      "meaning": "换乘",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "辞めます",
+      "reading": "やめます",
+      "pos": "动2",
+      "meaning": "辞去",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "留学します",
+      "reading": "りゅうがくします",
+      "pos": "动3",
+      "meaning": "留学",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "入学します",
+      "reading": "にゅうがくします",
+      "pos": "动3",
+      "meaning": "入学",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "流行します",
+      "reading": "りゅうこうします",
+      "pos": "动3",
+      "meaning": "流行",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "入院します",
+      "reading": "にゅういんします",
+      "pos": "动3",
+      "meaning": "住院",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "お邪魔します",
+      "reading": "おじゃまします",
+      "pos": "动3",
+      "meaning": "打扰，拜访",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "担当します",
+      "reading": "たんとうします",
+      "pos": "动3",
+      "meaning": "承担",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "強い",
+      "reading": "つよい",
+      "pos": "形1",
+      "meaning": "强，坚强",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "気さく",
+      "reading": "きさく",
+      "pos": "形2",
+      "meaning": "爽快，坦率",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "いろんな",
+      "reading": "いろんな",
+      "pos": "连体",
+      "meaning": "各种各样的",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "ずっと",
+      "reading": "ずっと",
+      "pos": "副",
+      "meaning": "一直，始终",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "劉英",
+      "reading": "りゅうえい",
+      "pos": "专",
+      "meaning": "刘英",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "タイ",
+      "reading": "タイ",
+      "pos": "专",
+      "meaning": "泰国",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "京都ホテル",
+      "reading": "きょうとホテル",
+      "pos": "专",
+      "meaning": "京都宾馆",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "お邪魔しました",
+      "reading": "おじゃましました",
+      "pos": null,
+      "meaning": "打扰了",
+      "category": "生词表"
+    },
+    {
+      "page": 105,
+      "word": "風が強い",
+      "reading": "かぜがつよい",
+      "pos": null,
+      "meaning": "风大",
+      "category": "生词表"
+    }
+  ],
+  "readings": [
+    {
+      "page": 105,
+      "title": "「快乐星期一法」",
+      "text": "在日本，四月末到五月初期间有一段长时间休假，称作“ゴールデンウィーク（黄金周）”。据说这个说法源于电影界，因为电影曾经大受欢迎的时候，五月连休期间的观众曾是一年中最多的。\n2000年起实施了“ハッピーマンデー法（快乐星期一法）”以后，“成人の日（成人节）”由原来的1月15日改为1月的第二个星期一，“体育の日（体育节）”也由10月10日改为10月的第二个星期一。这样对以往周末休息两天的人来说，如节假日和周末重叠就会少休息一天，“快乐星期一法”的实行，三天连休日就得以保证。从2003年起，7月20日的“海の日（海之日）”变为7月的第三个星期一，9月15日的“敬老の日（敬老日）”变为9月的第三个星期一，这样一来，对周末休息两天的人来说，一年四次的三连休就有了保证。\n在日本，几乎所有的挂历都是从星期日开始的，但这也不一定表示一个星期是从星期日开始的。周末一般指从星期六（或星期五）到星期日的时间，所以也可以理解为新的一周是从星期一开始的，由于“今週の日曜日（这个星期日）”“来週の日曜日（下个星期日）”的说法表示的内容不够明确，有时也使用“次の日曜日（下一个星期日）”“前の日曜日（前一个星期日）”的说法。"
+    }
+  ],
+  "grammar_ids": [
+    "tsumori-intention",
+    "koto-ni-suru-personal-decision",
+    "koto-ni-naru-external-decision",
+    "sou-desu-hearsay"
+  ],
+  "expression_ids": [
+    "kondo-no-nichiyoubi",
+    "bonus-pay",
+    "zutto-duration",
+    "mail-ga-atte",
+    "ojama-suru",
+    "te-hoshii-wish-for-others",
+    "tte-quotation-contraction"
+  ]
+}
