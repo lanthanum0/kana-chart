@@ -1,0 +1,1307 @@
+{
+  "meta": {
+    "lesson": "第34课 壁にカレンダーが掛けてあります",
+    "textbook": "新版中日交流标准日本语初级下册（第二版）",
+    "pdf_pages": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      131
+    ],
+    "generated_at": "2026-12-31"
+  },
+  "dialogues": [
+    {
+      "id": "lesson34-d1",
+      "page": 122,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "壁にカレンダーが掛けてあります。",
+          "zh": "墙上挂着挂历。",
+          "zh_source": "ai",
+          "reading": "かべにカレンダーがかけてあります。",
+          "ruby": [
+            {
+              "base": "壁",
+              "reading": "かべ"
+            },
+            {
+              "base": "掛",
+              "reading": "か"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "お客さんが来る前に，部屋を掃除しておきます。",
+          "zh": "客人来之前，我会先把房间打扫好。",
+          "zh_source": "ai",
+          "reading": "おきゃくさんがくるまえに，へやをそうじしておきます。",
+          "ruby": [
+            {
+              "base": "客",
+              "reading": "きゃく"
+            },
+            {
+              "base": "来",
+              "reading": "く"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            },
+            {
+              "base": "部屋",
+              "reading": "へや"
+            },
+            {
+              "base": "掃除",
+              "reading": "そうじ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "太田さんは中国語で手紙を書いてみました。",
+          "zh": "太田先生试着用中文写了一封信。",
+          "zh_source": "ai",
+          "reading": "おおたさんはちゅうごくごでてがみをかいてみました。",
+          "ruby": [
+            {
+              "base": "太田",
+              "reading": "おおた"
+            },
+            {
+              "base": "中国語",
+              "reading": "ちゅうごくご"
+            },
+            {
+              "base": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "base": "書",
+              "reading": "か"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "日本へ留学するために，お金をためています。",
+          "zh": "为了去日本留学，我正在攒钱。",
+          "zh_source": "ai",
+          "reading": "にほんへりゅうがくするために，おかねをためています。",
+          "ruby": [
+            {
+              "base": "日本",
+              "reading": "にほん"
+            },
+            {
+              "base": "留学",
+              "reading": "りゅうがく"
+            },
+            {
+              "base": "金",
+              "reading": "かね"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson34-d2",
+      "page": 122,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "森さん，車をどこに止めましたか。",
+          "zh": "森先生，你把车停在哪儿了？",
+          "zh_source": "ai",
+          "reading": "もりさん，くるまをどこにとめましたか。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "車",
+              "reading": "くるま"
+            },
+            {
+              "base": "止",
+              "reading": "と"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "公園の前に止めてあります。",
+          "zh": "停在公园前面了。",
+          "zh_source": "ai",
+          "reading": "こうえんのまえにとめてあります。",
+          "ruby": [
+            {
+              "base": "公園",
+              "reading": "こうえん"
+            },
+            {
+              "base": "前",
+              "reading": "まえ"
+            },
+            {
+              "base": "止",
+              "reading": "と"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson34-d3",
+      "page": 122,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "森さん，会議の資料はどうしますか。",
+          "zh": "森先生，会议资料怎么处理？",
+          "zh_source": "ai",
+          "reading": "もりさん，かいぎのしりょうはどうしますか。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "会議",
+              "reading": "かいぎ"
+            },
+            {
+              "base": "資料",
+              "reading": "しりょう"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "10部コピーしておいてください。",
+          "zh": "请事先复印好十份。",
+          "zh_source": "ai",
+          "reading": "じゅうぶコピーしておいてください。",
+          "ruby": [
+            {
+              "base": "10",
+              "reading": "じゅう"
+            },
+            {
+              "base": "部",
+              "reading": "ぶ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson34-d4",
+      "page": 122,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "カレーライスを作ってみました。食べてみてください。",
+          "zh": "我试着做了咖喱饭。请尝尝看。",
+          "zh_source": "ai",
+          "reading": "カレーライスをつくってみました。たべてみてください。",
+          "ruby": [
+            {
+              "base": "作",
+              "reading": "つく"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ああ，おいしそうですね。いただきます。",
+          "zh": "啊，看起来真好吃。那我开动了。",
+          "zh_source": "ai",
+          "reading": "ああ，おいしそうですね。いただきます。",
+          "ruby": []
+        }
+      ]
+    },
+    {
+      "id": "lesson34-d5",
+      "page": 122,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "太田さん，タバコをやめたんですか。",
+          "zh": "太田先生，你戒烟了吗？",
+          "zh_source": "ai",
+          "reading": "おおたさん，タバコをやめたんですか。",
+          "ruby": [
+            {
+              "base": "太田",
+              "reading": "おおた"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "ええ，健康のためにやめました。",
+          "zh": "嗯，为了健康戒了。",
+          "zh_source": "ai",
+          "reading": "ええ，けんこうのためにやめました。",
+          "ruby": [
+            {
+              "base": "健康",
+              "reading": "けんこう"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson34-d6",
+      "page": 127,
+      "title": "应用课文 北京ダック",
+      "lines": [
+        {
+          "speaker": "森",
+          "jp": "小野さんを歓迎するために，とっておきのお店を予約しておきましたよ。",
+          "zh": "为了欢迎小野女士，我们提前订了一家特别好的餐馆。",
+          "zh_source": "ai",
+          "reading": "おのさんをかんげいするために，とっておきのおみせをよやくしておきましたよ。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "歓迎",
+              "reading": "かんげい"
+            },
+            {
+              "base": "店",
+              "reading": "みせ"
+            },
+            {
+              "base": "予約",
+              "reading": "よやく"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "本当に！？　ありがとうございます。",
+          "zh": "真的吗？太谢谢了。",
+          "zh_source": "ai",
+          "reading": "ほんとうに！？　ありがとうございます。",
+          "ruby": [
+            {
+              "base": "本当",
+              "reading": "ほんとう"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "北京ダックがおいしいお店なんですよ。",
+          "zh": "这家餐馆的北京烤鸭可好吃了。",
+          "zh_source": "ai",
+          "reading": "ペキンダックがおいしいおみせなんですよ。",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "店",
+              "reading": "みせ"
+            }
+          ]
+        }
+      ],
+      "part": 1,
+      "scene": "傍晚，森和小李去宾馆接小野",
+      "intro": "森和小李为了祝贺与小野的重逢，预订了北京有名的烤鸭店。小野到北京的第二天，三个人一起去吃饭。"
+    },
+    {
+      "id": "lesson34-d7",
+      "page": 127,
+      "title": "应用课文 北京ダック",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "うわあ，きれいに焼いてありますね。",
+          "zh": "哇，烤得真漂亮啊。",
+          "zh_source": "ai",
+          "reading": "うわあ，きれいにやいてありますね。",
+          "ruby": [
+            {
+              "base": "焼",
+              "reading": "や"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ええ。おいしそうな色でしょう。",
+          "zh": "是啊，这色泽看起来就很美味吧。",
+          "zh_source": "ai",
+          "reading": "ええ。おいしそうないろでしょう。",
+          "ruby": [
+            {
+              "base": "色",
+              "reading": "いろ"
+            }
+          ]
+        }
+      ],
+      "part": 2,
+      "scene": "在餐厅，烤鸭端了上来"
+    },
+    {
+      "id": "lesson34-d8",
+      "page": 127,
+      "title": "应用课文 北京ダック",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "おいしい！ 今まで，こんなにおいしいの食べたことありません。",
+          "zh": "太好吃了！我从来没吃过这么好吃的。",
+          "zh_source": "ai",
+          "reading": "おいしい！ いままで，こんなにおいしいのたべたことありません。",
+          "ruby": [
+            {
+              "base": "今",
+              "reading": "いま"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            }
+          ],
+          "action": "尝了一口"
+        },
+        {
+          "speaker": "森",
+          "jp": "本場の料理は最高でしょう？",
+          "zh": "正宗的菜最棒了吧？",
+          "zh_source": "ai",
+          "reading": "ほんばのりょうりはさいこうでしょう？",
+          "ruby": [
+            {
+              "base": "本場",
+              "reading": "ほんば"
+            },
+            {
+              "base": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "base": "最高",
+              "reading": "さいこう"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "ええ，最高！ 今度は自分で包んでみます。",
+          "zh": "嗯，太棒了！这次我自己卷卷看。",
+          "zh_source": "ai",
+          "reading": "ええ，さいこう！ こんどはじぶんでつつんでみます。",
+          "ruby": [
+            {
+              "base": "最高",
+              "reading": "さいこう"
+            },
+            {
+              "base": "今度",
+              "reading": "こんど"
+            },
+            {
+              "base": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "base": "包",
+              "reading": "つつ"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ほかにも料理はたくさん頼んでありますからね。",
+          "zh": "我们还点了很多别的菜呢。",
+          "zh_source": "ai",
+          "reading": "ほかにもりょうりはたくさんたのんでありますからね。",
+          "ruby": [
+            {
+              "base": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "base": "頼",
+              "reading": "たの"
+            }
+          ]
+        }
+      ],
+      "part": 3,
+      "scene": "厨师在身边削着烤鸭，服务员小姐把削好的烤鸭卷在薄饼里递给小野"
+    },
+    {
+      "id": "lesson34-d9",
+      "page": 127,
+      "title": "应用课文 北京ダック",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "小野さん，今日はしっかり食べておいてください。明日からハードスケジュールで，あちこち行きますからね。",
+          "zh": "小野女士，今天请多吃点。从明天起日程很紧，要去好多地方呢。",
+          "zh_source": "ai",
+          "reading": "おのさん，きょうはしっかりたべておいてください。あしたからハードスケジュールで，あちこちいきますからね。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            },
+            {
+              "base": "明日",
+              "reading": "あした"
+            },
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ],
+      "part": 4,
+      "scene": "其后，又有菜端上来"
+    },
+    {
+      "id": "lesson34-d10",
+      "page": 127,
+      "title": "应用课文 北京ダック",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "こんなに残ってしまいました。もったいないですね。",
+          "zh": "还剩了这么多，真可惜啊。",
+          "zh_source": "ai",
+          "reading": "こんなにのこってしまいました。もったいないですね。",
+          "ruby": [
+            {
+              "base": "残",
+              "reading": "のこ"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "本当ですね。じゃあ，持ち帰りにしましょう。",
+          "zh": "就是啊。那我们打包带走吧。",
+          "zh_source": "ai",
+          "reading": "ほんとうですね。じゃあ，もちかえりにしましょう。",
+          "ruby": [
+            {
+              "base": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "base": "持",
+              "reading": "も"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "小野さん，カラオケも予約してあるんですが，どうしますか。",
+          "zh": "小野女士，我们还订了卡拉OK，你想去吗？",
+          "zh_source": "ai",
+          "reading": "おのさん，カラオケもよやくしてあるんですが，どうしますか。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "予約",
+              "reading": "よやく"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "もちろん行きますよ。",
+          "zh": "当然要去了。",
+          "zh_source": "ai",
+          "reading": "もちろんいきますよ。",
+          "ruby": [
+            {
+              "base": "行",
+              "reading": "い"
+            }
+          ]
+        }
+      ],
+      "part": 5,
+      "scene": "吃完后，看到很多剩下的菜肴"
+    }
+  ],
+  "words": [
+    {
+      "page": 124,
+      "word": "植物",
+      "reading": "しょくぶつ",
+      "meaning": "植物",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "花",
+      "reading": "はな",
+      "meaning": "花",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "草",
+      "reading": "くさ",
+      "meaning": "草",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "木",
+      "reading": "き",
+      "meaning": "树",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "枝",
+      "reading": "えだ",
+      "meaning": "树枝",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "幹",
+      "reading": "みき",
+      "meaning": "树干",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "茎",
+      "reading": "くき",
+      "meaning": "茎",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "根",
+      "reading": "ね",
+      "meaning": "根",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "葉",
+      "reading": "は",
+      "meaning": "叶",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "つぼみ",
+      "reading": "つぼみ",
+      "meaning": "花蕾",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "実",
+      "reading": "み",
+      "meaning": "果实",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "カエデ",
+      "reading": "カエデ",
+      "meaning": "枫树",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "松",
+      "reading": "まつ",
+      "meaning": "松树",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "杉",
+      "reading": "すぎ",
+      "meaning": "杉树",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "ポプラ",
+      "reading": "ポプラ",
+      "meaning": "杨树",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "イチョウ",
+      "reading": "イチョウ",
+      "meaning": "银杏树",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "柳",
+      "reading": "やなぎ",
+      "meaning": "柳树",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "竹",
+      "reading": "たけ",
+      "meaning": "竹子",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "桜",
+      "reading": "さくら",
+      "meaning": "樱花树，樱花",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "梅",
+      "reading": "うめ",
+      "meaning": "梅树",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "桃",
+      "reading": "もも",
+      "meaning": "桃树",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "朝顔",
+      "reading": "あさがお",
+      "meaning": "牵牛花",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "バラ",
+      "reading": "バラ",
+      "meaning": "蔷薇",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "ヒマワリ",
+      "reading": "ヒマワリ",
+      "meaning": "向日葵",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "ボタン",
+      "reading": "ボタン",
+      "meaning": "牡丹",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "ハスの花",
+      "reading": "ハスのはな",
+      "meaning": "莲花",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "モクレン",
+      "reading": "モクレン",
+      "meaning": "木兰花",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "キンモクセイ",
+      "reading": "キンモクセイ",
+      "meaning": "金桂",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "菜の花",
+      "reading": "なのはな",
+      "meaning": "油菜花",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "菊",
+      "reading": "きく",
+      "meaning": "菊花",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "ラン",
+      "reading": "ラン",
+      "meaning": "兰花",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "アジサイ",
+      "reading": "アジサイ",
+      "meaning": "绣球花",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 124,
+      "word": "コスモス",
+      "reading": "コスモス",
+      "meaning": "大波斯菊",
+      "pos": null,
+      "category": "关于植物"
+    },
+    {
+      "page": 131,
+      "word": "カレンダー",
+      "reading": "カレンダー",
+      "meaning": "挂历，日历",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "ポスター",
+      "reading": "ポスター",
+      "meaning": "宣传画，海报",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "ハードスケジュール",
+      "reading": "ハードスケジュール",
+      "meaning": "紧张的日程",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "カレーライス",
+      "reading": "カレーライス",
+      "meaning": "咖喱饭",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "とっておき",
+      "reading": "とっておき",
+      "meaning": "珍藏，私藏",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "本場",
+      "reading": "ほんば",
+      "meaning": "原产地，发源地",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "玄関",
+      "reading": "げんかん",
+      "meaning": "门口，玄关",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "ロッカー",
+      "reading": "ロッカー",
+      "meaning": "橱柜，文件柜",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "バッグ",
+      "reading": "バッグ",
+      "meaning": "包，手提包",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "旅行社",
+      "reading": "りょこうしゃ",
+      "meaning": "旅行社",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "視察団",
+      "reading": "しさつだん",
+      "meaning": "视察团",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "到着",
+      "reading": "とうちゃく",
+      "meaning": "到达，抵达",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "帰り",
+      "reading": "かえり",
+      "meaning": "回程，返回，回家",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "持ち帰り",
+      "reading": "もちかえり",
+      "meaning": "打包，带回",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "事故",
+      "reading": "じこ",
+      "meaning": "事故",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "花束",
+      "reading": "はなたば",
+      "meaning": "花束",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "発表会",
+      "reading": "はっぴょうかい",
+      "meaning": "发布会",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "論文",
+      "reading": "ろんぶん",
+      "meaning": "论文",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "ダイエット",
+      "reading": "ダイエット",
+      "meaning": "减肥",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "オリンピック",
+      "reading": "オリンピック",
+      "meaning": "奥运会，奥林匹克",
+      "pos": "名",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "あちこち／あっちこっち",
+      "reading": "あちこち／あっちこっち",
+      "meaning": "到处，处处",
+      "pos": "代",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "焼きます",
+      "reading": "やきます",
+      "meaning": "烤，烧，烧毁",
+      "pos": "动1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "稼ぎます",
+      "reading": "かせぎます",
+      "meaning": "挣钱，赚钱",
+      "pos": "动1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "残ります",
+      "reading": "のこります",
+      "meaning": "剩余，剩下",
+      "pos": "动1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "包みます",
+      "reading": "つつみます",
+      "meaning": "卷，包裹",
+      "pos": "动1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "頼みます",
+      "reading": "たのみます",
+      "meaning": "点（菜）；请求；托付",
+      "pos": "动1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "はります",
+      "reading": "はります",
+      "meaning": "粘，贴",
+      "pos": "动1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "飾ります",
+      "reading": "かざります",
+      "meaning": "装饰",
+      "pos": "动1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "しまいます",
+      "reading": "しまいます",
+      "meaning": "收拾起来，放到～里边",
+      "pos": "动1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "合います",
+      "reading": "あいます",
+      "meaning": "合适，适合",
+      "pos": "动1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "戻します",
+      "reading": "もどします",
+      "meaning": "放回，返还，返回",
+      "pos": "动1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "ためます",
+      "reading": "ためます",
+      "meaning": "积攒，储存",
+      "pos": "动2",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "並べます",
+      "reading": "ならべます",
+      "meaning": "排列",
+      "pos": "动2",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "預けます",
+      "reading": "あずけます",
+      "meaning": "寄存，托付",
+      "pos": "动2",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "続けます",
+      "reading": "つづけます",
+      "meaning": "继续，持续",
+      "pos": "动2",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "やせます",
+      "reading": "やせます",
+      "meaning": "瘦",
+      "pos": "动2",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "訪問します",
+      "reading": "ほうもんします",
+      "meaning": "拜访，访问",
+      "pos": "动3",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "貯金します",
+      "reading": "ちょきんします",
+      "meaning": "存钱，储蓄",
+      "pos": "动3",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "歓迎します",
+      "reading": "かんげいします",
+      "meaning": "欢迎",
+      "pos": "动3",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "用意します",
+      "reading": "よういします",
+      "meaning": "准备",
+      "pos": "动3",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "おかしい",
+      "reading": "おかしい",
+      "meaning": "奇怪，可笑，不正常",
+      "pos": "形1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "ひどい",
+      "reading": "ひどい",
+      "meaning": "严重，厉害",
+      "pos": "形1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "もったいない",
+      "reading": "もったいない",
+      "meaning": "可惜，浪费，过分",
+      "pos": "形1",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "優秀",
+      "reading": "ゆうしゅう",
+      "meaning": "优秀，优异",
+      "pos": "形2",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "最高",
+      "reading": "さいこう",
+      "meaning": "最好，最高",
+      "pos": "形2",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "しっかり",
+      "reading": "しっかり",
+      "meaning": "充分，充足",
+      "pos": "副",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "非常に",
+      "reading": "ひじょうに",
+      "meaning": "非常",
+      "pos": "副",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "こんなに",
+      "reading": "こんなに",
+      "meaning": "这么，这样地",
+      "pos": "副",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "一生懸命",
+      "reading": "いっしょうけんめい",
+      "meaning": "拼命地，努力地",
+      "pos": "副",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "うわあ",
+      "reading": "うわあ",
+      "meaning": "哇",
+      "pos": "叹",
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "このまま",
+      "reading": "このまま",
+      "meaning": "就这样，照这样，如此",
+      "pos": null,
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "いただきます",
+      "reading": "いただきます",
+      "meaning": "我吃了，（我）开始吃了",
+      "pos": null,
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "遠慮なく",
+      "reading": "えんりょなく",
+      "meaning": "不客气",
+      "pos": null,
+      "category": "生词表"
+    },
+    {
+      "page": 131,
+      "word": "～部",
+      "reading": "～ぶ",
+      "meaning": "～份",
+      "pos": null,
+      "category": "生词表"
+    }
+  ],
+  "readings": [
+    {
+      "page": 131,
+      "title": "日本常见的中国饭菜",
+      "text": "在日本，很多食品都是从中国传去的。传到日本的中国食品为迎合日本人的口味已经发生了微妙的变化，现已融入日本饮食文化之中。\n日本常见的中国饭菜当中，最具代表性的当数“餃子”。无论男女老少都很喜欢，可以说是已深深扎根于日本人心中。不过在日本所说的“餃子”通常指“锅贴”，尽管日本也有“水餃子（水饺）”，但“锅贴”更为普遍，一般家庭中也经常做。它是中餐馆菜单中的保留项目，回家途中的工薪族边吃“餃子”边喝啤酒，消除一天疲劳的光景随处可见。“ラーメン（面条）”原来也是中国的食品，现在已经完全演变为日本的独特食品，无论视觉、味觉已经面目全非。专卖面条的店鳞次栉比，已经成为日本饮食文化的代表性食品。“チャーハン（炒饭）”也深受欢迎，不仅仅是中餐馆的保留项目，一般家庭也经常利用剩余的米饭做“チャーハン”。",
+      "ruby": [
+        {
+          "base": "餃子",
+          "reading": "ギョーザ"
+        },
+        {
+          "base": "水餃子",
+          "reading": "すいギョーザ"
+        }
+      ]
+    }
+  ],
+  "grammar_ids": [
+    "te-aru-resulting-state",
+    "te-oku-preparation",
+    "te-miru-try",
+    "tame-ni-purpose"
+  ],
+  "expression_ids": [
+    "totteoki-no-omise",
+    "uwaa",
+    "shikkari",
+    "hard-schedule",
+    "achikochi",
+    "mottainai",
+    "dining-customs"
+  ]
+}

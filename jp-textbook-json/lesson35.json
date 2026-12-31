@@ -1,0 +1,975 @@
+{
+  "meta": {
+    "lesson": "第35课 明日雨が降ったら，マラソン大会は中止です",
+    "textbook": "新版中日交流标准日本语初级下册（第二版）",
+    "pdf_pages": [
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      141
+    ],
+    "generated_at": "2026-12-31"
+  },
+  "dialogues": [
+    {
+      "id": "lesson35-d1",
+      "page": 132,
+      "title": "基本课文",
+      "lines": [
+        {
+          "speaker": null,
+          "jp": "明日雨が降ったら，マラソン大会は中止です。",
+          "zh": "明天要是下雨，马拉松大赛就取消。",
+          "zh_source": "ai",
+          "reading": "あしたあめがふったら，マラソンたいかいはちゅうしです。",
+          "ruby": [
+            {
+              "base": "明日",
+              "reading": "あした"
+            },
+            {
+              "base": "雨",
+              "reading": "あめ"
+            },
+            {
+              "base": "降",
+              "reading": "ふ"
+            },
+            {
+              "base": "大会",
+              "reading": "たいかい"
+            },
+            {
+              "base": "中止",
+              "reading": "ちゅうし"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "日本へ帰っても，中国語の勉強を続けてください。",
+          "zh": "即使回到日本，也请继续学习中文。",
+          "zh_source": "ai",
+          "reading": "にほんへかえっても，ちゅうごくごのべんきょうをつづけてください。",
+          "ruby": [
+            {
+              "base": "日本",
+              "reading": "にほん"
+            },
+            {
+              "base": "帰",
+              "reading": "かえ"
+            },
+            {
+              "base": "中国語",
+              "reading": "ちゅうごくご"
+            },
+            {
+              "base": "勉強",
+              "reading": "べんきょう"
+            },
+            {
+              "base": "続",
+              "reading": "つづ"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "今年の夏休みは3日だけです。",
+          "zh": "今年的暑假只有三天。",
+          "zh_source": "ai",
+          "reading": "ことしのなつやすみはみっかだけです。",
+          "ruby": [
+            {
+              "base": "今年",
+              "reading": "ことし"
+            },
+            {
+              "base": "夏休",
+              "reading": "なつやす"
+            },
+            {
+              "base": "3日",
+              "reading": "みっか"
+            }
+          ]
+        },
+        {
+          "speaker": null,
+          "jp": "会議室には李さんしかいません。",
+          "zh": "会议室里只有小李一个人。",
+          "zh_source": "ai",
+          "reading": "かいぎしつにはりさんしかいません。",
+          "ruby": [
+            {
+              "base": "会議室",
+              "reading": "かいぎしつ"
+            },
+            {
+              "base": "李",
+              "reading": "り"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson35-d2",
+      "page": 132,
+      "title": "基本课文 A",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "大学を卒業したらどうしますか。",
+          "zh": "大学毕业后你打算做什么？",
+          "zh_source": "ai",
+          "reading": "だいがくをそつぎょうしたらどうしますか。",
+          "ruby": [
+            {
+              "base": "大学",
+              "reading": "だいがく"
+            },
+            {
+              "base": "卒業",
+              "reading": "そつぎょう"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "外国で働きたいです。",
+          "zh": "我想去国外工作。",
+          "zh_source": "ai",
+          "reading": "がいこくではたらきたいです。",
+          "ruby": [
+            {
+              "base": "外国",
+              "reading": "がいこく"
+            },
+            {
+              "base": "働",
+              "reading": "はたら"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson35-d3",
+      "page": 132,
+      "title": "基本课文 B",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "馬さんは元気がないね。何かあったのかな。",
+          "zh": "小马没什么精神啊。是不是出了什么事？",
+          "zh_source": "ai",
+          "reading": "ばさんはげんきがないね。なにかあったのかな。",
+          "ruby": [
+            {
+              "base": "馬",
+              "reading": "ば"
+            },
+            {
+              "base": "元気",
+              "reading": "げんき"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いくら聞いても何も言わないんだよ。",
+          "zh": "不管怎么问，他都什么也不说。",
+          "zh_source": "ai",
+          "reading": "いくらきいてもなにもいわないんだよ。",
+          "ruby": [
+            {
+              "base": "聞",
+              "reading": "き"
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "言",
+              "reading": "い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson35-d4",
+      "page": 132,
+      "title": "基本课文 C",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "李さん，資料はまだできませんか。",
+          "zh": "小李，资料还没准备好吗？",
+          "zh_source": "ai",
+          "reading": "りさん，しりょうはまだできませんか。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "資料",
+              "reading": "しりょう"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "すみません，あと少しだけ待ってください。",
+          "zh": "对不起，请再等一小会儿。",
+          "zh_source": "ai",
+          "reading": "すみません，あとすこしだけまってください。",
+          "ruby": [
+            {
+              "base": "少",
+              "reading": "すこ"
+            },
+            {
+              "base": "待",
+              "reading": "ま"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson35-d5",
+      "page": 132,
+      "title": "基本课文 D",
+      "lines": [
+        {
+          "speaker": "甲",
+          "jp": "このゴーカートは大人でも乗ることができますか。",
+          "zh": "这辆游戏汽车大人也能坐吗？",
+          "zh_source": "ai",
+          "reading": "このゴーカートはおとなでものることができますか。",
+          "ruby": [
+            {
+              "base": "大人",
+              "reading": "おとな"
+            },
+            {
+              "base": "乗",
+              "reading": "の"
+            }
+          ]
+        },
+        {
+          "speaker": "乙",
+          "jp": "いいえ，子供しか乗ることができません。",
+          "zh": "不行，只有孩子能坐。",
+          "zh_source": "ai",
+          "reading": "いいえ，こどもしかのることができません。",
+          "ruby": [
+            {
+              "base": "子供",
+              "reading": "こども"
+            },
+            {
+              "base": "乗",
+              "reading": "の"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson35-d6",
+      "page": 137,
+      "title": "应用课文 ホームパーティー",
+      "lines": [
+        {
+          "speaker": "李",
+          "jp": "あのう，お酒があったら，少し入れてくれませんか。",
+          "zh": "那个，如果有酒的话，能帮我加一点儿吗？",
+          "zh_source": "ai",
+          "reading": "あのう，おさけがあったら，すこしいれてくれませんか。",
+          "ruby": [
+            {
+              "base": "酒",
+              "reading": "さけ"
+            },
+            {
+              "base": "少",
+              "reading": "すこ"
+            },
+            {
+              "base": "入",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "夫人",
+          "jp": "1杯だけでいいですか。",
+          "zh": "只加一勺就行吗？",
+          "zh_source": "ai",
+          "reading": "いっぱいだけでいいですか。",
+          "ruby": [
+            {
+              "base": "1杯",
+              "reading": "いっぱい"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "いえ，3杯ぐらい入れてください。",
+          "zh": "不，请加三勺左右。",
+          "zh_source": "ai",
+          "reading": "いえ，さんばいぐらいいれてください。",
+          "ruby": [
+            {
+              "base": "3杯",
+              "reading": "さんばい"
+            },
+            {
+              "base": "入",
+              "reading": "い"
+            }
+          ]
+        },
+        {
+          "speaker": "夫人",
+          "jp": "李さん，餃子を作るのが上手ですね。",
+          "zh": "小李，你真会包饺子啊。",
+          "zh_source": "ai",
+          "reading": "りさん，ギョーザをつくるのがじょうずですね。",
+          "ruby": [
+            {
+              "base": "李",
+              "reading": "り"
+            },
+            {
+              "base": "餃子",
+              "reading": "ギョーザ"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            },
+            {
+              "base": "上手",
+              "reading": "じょうず"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "ええ。北京では，餃子はどの家でも，自分たちで作って食べます。小さな子供でも上手ですよ。",
+          "zh": "是啊。在北京，家家户户都自己包饺子吃。连小孩子也包得很好呢。",
+          "zh_source": "ai",
+          "reading": "ええ。ペキンでは，ギョーザはどのいえでも，じぶんたちでつくってたべます。ちいさなこどもでもじょうずですよ。",
+          "ruby": [
+            {
+              "base": "北京",
+              "reading": "ペキン"
+            },
+            {
+              "base": "餃子",
+              "reading": "ギョーザ"
+            },
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            },
+            {
+              "base": "小",
+              "reading": "ちい"
+            },
+            {
+              "base": "子供",
+              "reading": "こども"
+            },
+            {
+              "base": "上手",
+              "reading": "じょうず"
+            }
+          ]
+        },
+        {
+          "speaker": "夫人",
+          "jp": "わたし，本のとおりに作っても，なかなかうまくできないんですが，どうやったらおいしくなるんでしょうか。",
+          "zh": "我照着书做也总是做不好，怎么做才能好吃呢？",
+          "zh_source": "ai",
+          "reading": "わたし，ほんのとおりにつくっても，なかなかうまくできないんですが，どうやったらおいしくなるんでしょうか。",
+          "ruby": [
+            {
+              "base": "本",
+              "reading": "ほん"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            }
+          ]
+        },
+        {
+          "speaker": "小野",
+          "jp": "何度も作ると，だんだん上手になりますよ。",
+          "zh": "多做几次，慢慢就会做得好了。",
+          "zh_source": "ai",
+          "reading": "なんどもつくると，だんだんじょうずになりますよ。",
+          "ruby": [
+            {
+              "base": "何度",
+              "reading": "なんど"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            },
+            {
+              "base": "上手",
+              "reading": "じょうず"
+            }
+          ]
+        },
+        {
+          "speaker": "李",
+          "jp": "もし時間があったら，またいっしょに作りましょう。",
+          "zh": "要是有时间，我们下次再一起包吧。",
+          "zh_source": "ai",
+          "reading": "もしじかんがあったら，またいっしょにつくりましょう。",
+          "ruby": [
+            {
+              "base": "時間",
+              "reading": "じかん"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            }
+          ]
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "lesson35-d7",
+      "page": 137,
+      "title": "应用课文 ホームパーティー",
+      "lines": [
+        {
+          "speaker": "太田",
+          "jp": "準備ができたら，乾杯しますよ。",
+          "zh": "准备好了就干杯吧。",
+          "zh_source": "ai",
+          "reading": "じゅんびができたら，かんぱいしますよ。",
+          "ruby": [
+            {
+              "base": "準備",
+              "reading": "じゅんび"
+            },
+            {
+              "base": "乾杯",
+              "reading": "かんぱい"
+            }
+          ]
+        },
+        {
+          "speaker": "太田",
+          "jp": "皆さんの健康を祝って，カンパーイ！",
+          "zh": "为大家的健康，干杯！",
+          "zh_source": "ai",
+          "reading": "みなさんのけんこうをいわって，カンパーイ！",
+          "ruby": [
+            {
+              "base": "皆",
+              "reading": "みな"
+            },
+            {
+              "base": "健康",
+              "reading": "けんこう"
+            },
+            {
+              "base": "祝",
+              "reading": "いわ"
+            }
+          ]
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": "lesson35-d8",
+      "page": 137,
+      "title": "应用课文 ホームパーティー",
+      "lines": [
+        {
+          "speaker": "小野",
+          "jp": "森さん，たくさん食べますね。わたしはいくら頑張っても，20個ぐらいしか食べることができません。",
+          "zh": "森先生，你真能吃啊。我再怎么努力，也只能吃二十个左右。",
+          "zh_source": "ai",
+          "reading": "もりさん，たくさんたべますね。わたしはいくらがんばっても，にじゅっこぐらいしかたべることができません。",
+          "ruby": [
+            {
+              "base": "森",
+              "reading": "もり"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            },
+            {
+              "base": "頑張",
+              "reading": "がんば"
+            },
+            {
+              "base": "20個",
+              "reading": "にじゅっこ"
+            },
+            {
+              "base": "食",
+              "reading": "た"
+            }
+          ]
+        },
+        {
+          "speaker": "森",
+          "jp": "ぼくは，小野さんが作った餃子だったら，30個は大丈夫ですよ。",
+          "zh": "要是小野你包的饺子，我吃三十个也没问题。",
+          "zh_source": "ai",
+          "reading": "ぼくは，おのさんがつくったギョーザだったら，さんじゅっこはだいじょうぶですよ。",
+          "ruby": [
+            {
+              "base": "小野",
+              "reading": "おの"
+            },
+            {
+              "base": "作",
+              "reading": "つく"
+            },
+            {
+              "base": "餃子",
+              "reading": "ギョーザ"
+            },
+            {
+              "base": "30個",
+              "reading": "さんじゅっこ"
+            },
+            {
+              "base": "大丈夫",
+              "reading": "だいじょうぶ"
+            }
+          ]
+        }
+      ],
+      "part": 3
+    }
+  ],
+  "words": [
+    {
+      "page": 141,
+      "word": "マラソン大会",
+      "reading": "マラソンたいかい",
+      "pos": "名",
+      "meaning": "马拉松大赛",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "ホームパーティー",
+      "reading": "ホームパーティー",
+      "pos": "名",
+      "meaning": "家庭聚会",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "ゴーカート",
+      "reading": "ゴーカート",
+      "pos": "名",
+      "meaning": "游戏汽车，玩具汽车",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "テレビゲーム",
+      "reading": "テレビゲーム",
+      "pos": "名",
+      "meaning": "电子游戏",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "中止",
+      "reading": "ちゅうし",
+      "pos": "名",
+      "meaning": "中止，中顿",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "表現",
+      "reading": "ひょうげん",
+      "pos": "名",
+      "meaning": "表达，表现",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "反対",
+      "reading": "はんたい",
+      "pos": "名",
+      "meaning": "反对",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "営業",
+      "reading": "えいぎょう",
+      "pos": "名",
+      "meaning": "营业",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "在庫",
+      "reading": "ざいこ",
+      "pos": "名",
+      "meaning": "库存，存货",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "大人",
+      "reading": "おとな",
+      "pos": "名",
+      "meaning": "大人，成人",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "おじ",
+      "reading": "おじ",
+      "pos": "名",
+      "meaning": "叔叔，伯伯，舅舅",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "小学生",
+      "reading": "しょうがくせい",
+      "pos": "名",
+      "meaning": "小学生",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "宇宙飛行士",
+      "reading": "うちゅうひこうし",
+      "pos": "名",
+      "meaning": "宇航员",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "カタログ",
+      "reading": "カタログ",
+      "pos": "名",
+      "meaning": "目录",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "宝くじ",
+      "reading": "たからくじ",
+      "pos": "名",
+      "meaning": "彩票",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "成績",
+      "reading": "せいせき",
+      "pos": "名",
+      "meaning": "成绩",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "計算",
+      "reading": "けいさん",
+      "pos": "名",
+      "meaning": "计算",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "消しゴム",
+      "reading": "けしゴム",
+      "pos": "名",
+      "meaning": "橡皮",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "葉",
+      "reading": "は",
+      "pos": "名",
+      "meaning": "叶子",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "ビタミン剤",
+      "reading": "ビタミンざい",
+      "pos": "名",
+      "meaning": "维生素片剂",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "中古",
+      "reading": "ちゅうこ",
+      "pos": "名",
+      "meaning": "二手货，旧货",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "機会",
+      "reading": "きかい",
+      "pos": "名",
+      "meaning": "机会",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "休日",
+      "reading": "きゅうじつ",
+      "pos": "名",
+      "meaning": "休息日，假日",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "今回",
+      "reading": "こんかい",
+      "pos": "名",
+      "meaning": "这次，这回",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "今月",
+      "reading": "こんげつ",
+      "pos": "名",
+      "meaning": "这个月",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "最終点検",
+      "reading": "さいしゅうてんけん",
+      "pos": "名",
+      "meaning": "最终检查",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "効きます",
+      "reading": "ききます",
+      "pos": "动1",
+      "meaning": "有效，起作用",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "祝います",
+      "reading": "いわいます",
+      "pos": "动1",
+      "meaning": "祝贺",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "当たります",
+      "reading": "あたります",
+      "pos": "动1",
+      "meaning": "中(彩)，抽中",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "空きます",
+      "reading": "あきます",
+      "pos": "动1",
+      "meaning": "空，有空",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "腐ります",
+      "reading": "くさります",
+      "pos": "动1",
+      "meaning": "腐烂，腐败",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "見つけます",
+      "reading": "みつけます",
+      "pos": "动2",
+      "meaning": "寻找，看见",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "晴れます",
+      "reading": "はれます",
+      "pos": "动2",
+      "meaning": "晴朗，天晴",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "訪ねます",
+      "reading": "たずねます",
+      "pos": "动2",
+      "meaning": "访问，拜访",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "滞在します",
+      "reading": "たいざいします",
+      "pos": "动3",
+      "meaning": "停留，滞留",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "休憩します",
+      "reading": "きゅうけいします",
+      "pos": "动3",
+      "meaning": "休息",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "参加します",
+      "reading": "さんかします",
+      "pos": "动3",
+      "meaning": "参加",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "乾杯します",
+      "reading": "かんぱいします",
+      "pos": "动3",
+      "meaning": "干杯",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "変",
+      "reading": "へん",
+      "pos": "形2",
+      "meaning": "不恰当，奇怪，反常",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "完全",
+      "reading": "かんぜん",
+      "pos": "形2",
+      "meaning": "充分，完全",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "必要",
+      "reading": "ひつよう",
+      "pos": "形2",
+      "meaning": "必要，必须",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "だんだん",
+      "reading": "だんだん",
+      "pos": "副",
+      "meaning": "渐渐地，逐渐地",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "もし",
+      "reading": "もし",
+      "pos": "副",
+      "meaning": "如果，假如",
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "あと～",
+      "reading": "あと～",
+      "pos": null,
+      "meaning": null,
+      "category": "生词表"
+    },
+    {
+      "page": 141,
+      "word": "～曲",
+      "reading": "～きょく",
+      "pos": null,
+      "meaning": null,
+      "category": "生词表"
+    }
+  ],
+  "readings": [
+    {
+      "page": 141,
+      "title": "「干杯」在日本",
+      "text": "在日本，结婚仪式、欢迎会、欢送会等很多场合都有“乾杯”的机会，但它和中国的“干杯”却有所不同。\n比如结婚典礼中必定设有“乾杯”的仪式。一般从新郎或新娘的主宾中指定1人举杯祝酒，被指定的主宾先致祝酒辞，这期间与会者的杯中倒入香槟酒或啤酒，以做好干杯的准备，与会者单手举杯等待干杯的指令。祝酒辞结束了，主宾就举杯说一声“乾杯”。与会者全体也随之举杯一起说“カンパーイ！”，之后再喝杯中的酒。这时不需要把杯中的酒全部喝干，即使嘴碰一下杯子也未尝不可。然后放下杯子大家一起拍手。\n这种形式的干杯在一次宴会上一般只有一次。但在有些宴会中也有反复举杯的情况，比如在年末聚会、职工旅行等的宴会上偶尔会有这种情况。这种情况大多是上司强求部下喝酒，这种行为最近被认为是“アルハラ（酒精骚扰）”，成了一种社会问题。"
+    }
+  ],
+  "grammar_ids": [
+    "conditional-tara",
+    "concessive-temo",
+    "noun-dake-only",
+    "shika-negative",
+    "noun-demo-extreme-example"
+  ],
+  "expression_ids": [
+    "nanika-atta",
+    "ato-remaining-quantity",
+    "dono-ie-demo",
+    "hon-no-toori-ni",
+    "nakanaka-negative",
+    "dandan-gradual-change",
+    "quantity-wa-minimum",
+    "visiting-acquaintances-at-home"
+  ]
+}

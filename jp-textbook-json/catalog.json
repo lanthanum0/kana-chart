@@ -261,6 +261,16 @@
               "id": "lesson33",
               "file": "lesson33.json",
               "title": "第33课 電車が急に止まりました"
+            },
+            {
+              "id": "lesson34",
+              "file": "lesson34.json",
+              "title": "第34课 壁にカレンダーが掛けてあります"
+            },
+            {
+              "id": "lesson35",
+              "file": "lesson35.json",
+              "title": "第35课 明日雨が降ったら，マラソン大会は中止です"
             }
           ]
         }
