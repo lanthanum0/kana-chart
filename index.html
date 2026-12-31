@@ -978,6 +978,20 @@ async function loadTextbookData() {
     lessonMap[l.id] = await r.json();
   }));
 
+  const learned = new Map();
+  for (const { id } of lessons) {
+    const lesson = lessonMap[id];
+    lesson.reviewGrammar = [...learned].filter(([, gid]) => gid !== null);
+    for (const gid of lesson.grammar_ids || []) {
+      for (const word of grammarMap[gid]?.hit_words || []) {
+        if (!word) continue;
+        // 多个语法点共用的触发词不能单凭字面确定旧课讲解。
+        if (learned.has(word) && learned.get(word) !== gid) learned.set(word, null);
+        else learned.set(word, gid);
+      }
+    }
+  }
+
   // 汇总全部单词，供歌曲歌词跨课匹配
   const seen = new Set();
   allWords = [];
@@ -1722,11 +1736,7 @@ document.getElementById("grammarAllBtn").addEventListener("click", grammarAll);
 document.getElementById("wordAllBtn").addEventListener("click", wordAll);
 document.getElementById("clearAllBtn").addEventListener("click", clearAll);
 
-function activeGrammarIds() {
-  if (currentSongId != null) return Object.keys(grammarMap);
-  const lesson = lessonMap[currentLessonId];
-  return (lesson && lesson.grammar_ids) || Object.keys(grammarMap);
-}
+const japaneseWords = Intl.Segmenter && new Intl.Segmenter("ja", { granularity: "word" });
 
 function activeWords() {
   if (currentSongId != null) return allWords;
@@ -1735,20 +1745,25 @@ function activeWords() {
 }
 
 function findMatches(jp) {
-  const gids = activeGrammarIds();
+  const lesson = currentSongId == null ? lessonMap[currentLessonId] : null;
+  const gids = lesson ? lesson.grammar_ids || [] : Object.keys(grammarMap);
   const all = [];
-  gids.forEach((gid) => {
-    const g = grammarMap[gid];
-    if (!g) return;
-    (g.hit_words || []).forEach((word) => {
-      let idx = jp.indexOf(word);
-      while (idx !== -1) {
-        all.push({ start: idx, end: idx + word.length, gid });
-        idx = jp.indexOf(word, idx + 1);
-      }
-    });
-  });
-  all.sort((a, b) => (b.end - b.start) - (a.end - a.start) || a.start - b.start);
+  if (!jp) return [];
+  const segments = lesson && japaneseWords?.segment(jp);
+  function collect(word, gid, review) {
+    if (!word || (review && !segments && word.length === 1)) return;
+    for (let start = jp.indexOf(word); start !== -1; start = jp.indexOf(word, start + 1)) {
+      const end = start + word.length;
+      if (segments && (review || /^[ぁ-ん]$/.test(word)) && (segments.containing(start).index !== start ||
+          (end < jp.length && segments.containing(end).index !== end))) continue;
+      all.push({ start, end, gid, review });
+    }
+  }
+  for (const gid of gids) {
+    for (const word of grammarMap[gid]?.hit_words || []) collect(word, gid, false);
+  }
+  for (const [word, gid] of lesson?.reviewGrammar || []) collect(word, gid, true);
+  all.sort((a, b) => a.review - b.review || (b.end - b.start) - (a.end - a.start) || a.start - b.start);
   const picked = [];
   const used = new Set();
   for (const m of all) {
